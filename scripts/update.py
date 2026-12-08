@@ -231,20 +231,18 @@ def us_year(st, upto):
     # total do mercado: pagina de resumo anual; se nao der, mantem-se o valor anterior
     tot = None
     try:
-        mp = get('https://www.the-numbers.com/market/').decode('utf-8', 'replace')
-        for tb in tables(mp):
-            if not tb or 'Year' not in tb[0]:
-                continue
-            hh = tb[0]
-            for r in tb[1:]:
-                if r and r[0] == str(y) and len(r) == len(hh):
-                    gcol = [i for i, c in enumerate(hh) if 'Box Office' in c and 'Inflation' not in c]
-                    tcol = [i for i, c in enumerate(hh) if 'Tickets' in c]
-                    if gcol and tcol:
-                        tot = (num(r[gcol[0]]), num(r[tcol[0]]))
-                        say('EUA total anual (resumo):', dict(zip(hh, r)))
+        mp = get('https://www.the-numbers.com/market/%d/summary' % y).decode('utf-8', 'replace')
+        tbs = [tb for tb in tables(mp) if tb]
+        for tb in tbs:
+            for r in tb:
+                line = ' '.join(r)
+                if re.search(r'total (domestic )?(box office|gross)', line, re.I):
+                    vals = [num(c) for c in r if num(c) and num(c) > 1e9]
+                    if vals and not tot:
+                        tot = (vals[0], vals[0] / ticket_price(st))
+                        say('EUA total anual (resumo):', r[:6])
         if not tot:
-            say('EUA total anual: tabelas vistas', [tb[0][:8] for tb in tables(mp) if tb][:6], [r[:8] for tb in tables(mp) for r in tb[1:3]][:6])
+            say('EUA total anual: resumo sem total;', txt(mp)[:200], [tb[0][:6] for tb in tbs][:5], [r[:6] for tb in tbs for r in tb[-2:]][:8])
     except Exception as e:
         say('EUA total anual: resumo indisponivel,', repr(e)[:120])
     st.drop_market(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
