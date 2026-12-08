@@ -7,19 +7,23 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch each source and report status
+      - name: Save sources
         run: |
           UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          for u in \
-            'https://www.the-numbers.com/weekend-box-office-chart' \
-            'https://www.the-numbers.com/market/2026/top-grossing-movies' \
-            'https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026' \
-            'https://www.ica-ip.pt/fotos/downloads/rankings_2026_2071628816b168c0932d40.xlsx' \
-            'https://www.ica-ip.pt/pt/exibicao-e-distribuicao/box-office/' \
-            'https://www.ica-ip.pt/' \
-            'https://www.boxofficemojo.com/weekend/chart/' ; do
-            code=$(curl -sS -L -m 40 -A "$UA" -o /tmp/out -w '%{http_code} %{size_download} %{content_type}' "$u" || echo "curl-failed")
-            echo "$code  $u"
-            head -c 300 /tmp/out | tr '\n' ' ' | cut -c1-200; echo; echo ---
+          mkdir src && cd src
+          curl -sS -L -m 60 -A "$UA" -o us_weekend.html 'https://www.the-numbers.com/weekend-box-office-chart'
+          curl -sS -L -m 60 -A "$UA" -o us_year.html 'https://www.the-numbers.com/market/2026/top-grossing-movies'
+          curl -sS -L -m 60 -A "$UA" -o ww_year.html 'https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026'
+          curl -sS -L -m 60 -A "$UA" -o ica_home.html 'https://www.ica-ip.pt/'
+          curl -sS -L -m 90 -A "$UA" -o ica.xlsx 'https://www.ica-ip.pt/fotos/downloads/rankings_2026_2071628816b168c0932d40.xlsx'
+          grep -o 'href="[^"]*"' ica_home.html | sort -u | grep -i -E 'box|rank|exib|estat|downloads' | head -60 || true
+          for u in $(grep -o 'href="[^"]*"' ica_home.html | sed 's/href="//;s/"$//' | grep -i -E 'box|rank|exib|estat' | sort -u | head -12); do
+            case "$u" in http*) full="$u";; *) full="https://www.ica-ip.pt/${u#/}";; esac
+            n=$(echo "$u" | tr -c 'A-Za-z0-9' '_' | cut -c1-80)
+            curl -sS -L -m 40 -A "$UA" -o "page_$n.html" "$full" || true
+            echo "== $full"; grep -o '[^"]*rankings[^"]*\.xlsx' "page_$n.html" | sort -u | head -5 || true
           done
-          grep -o 'rankings_[0-9A-Za-z_]*\.xlsx' /tmp/out | sort -u | head || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: src
+          path: src
