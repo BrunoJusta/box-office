@@ -336,6 +336,9 @@ def pt_title(st, pt, orig='', iso='', usix=None):
     orig = clean(orig)
     first = (iso or '').replace(' ', '').split(',')[0].upper()
     u = None
+    if usix and not orig and first != 'PT':
+        # titulo igual ao da tabela dos EUA: e o mesmo filme
+        u = usix.get(key_us(pt))
     if usix and orig and first != 'PT':
         u = usix.get(key_us(orig))
         if not u:
@@ -510,7 +513,8 @@ def portugal(st):
         st.add_market('PT', 'year', ylab, yg, ya, 0)
         say('Portugal ano:', ylab, len(rows), 'filmes,', int(ya), 'espectadores,', int(yg), 'euros')
     pend = sorted(v['pt'] for v in st.titles.values() if v.get('auto') == 'pt')
-    say('Titulos que ficaram em portugues por falta de titulo ingles:', len(pend))
+    same = sum(1 for v in st.titles.values() if v.get('auto') == 'original' and v['title'] == v['pt'])
+    say('Titulos: %d em portugues por falta de titulo ingles, %d iguais nas duas linguas' % (len(pend), same))
 
 
 def main():
