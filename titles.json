@@ -1,0 +1,430 @@
+{
+ "a-bola-negra": {
+  "film": "la-bola-negra",
+  "pt": "A Bola Negra",
+  "title": "La bola negra"
+ },
+ "a-criada": {
+  "film": "the-housemaid",
+  "pt": "A Criada",
+  "title": "The Housemaid"
+ },
+ "a-mumia-de-lee-cronin": {
+  "film": "lee-cronin-s-the-mummy",
+  "pt": "A Múmia, de Lee Cronin",
+  "title": "Lee Cronin's The Mummy"
+ },
+ "a-odisseia": {
+  "film": "the-odyssey",
+  "pt": "A Odisseia",
+  "title": "The Odyssey"
+ },
+ "a-peso-de-ouro": {
+  "auto": "pt",
+  "film": "a-peso-de-ouro",
+  "pt": "A Peso de Ouro",
+  "title": "A Peso de Ouro"
+ },
+ "as-novas-desventuras-de-cliff-booth": {
+  "film": "cliff-booth",
+  "pt": "As Novas Desventuras de Cliff Booth",
+  "title": "The Further Mis-Adventures of Cliff Booth"
+ },
+ "asterix-o-reino-da-nubia": {
+  "film": "asterix-the-kingdom-of-nubia",
+  "pt": "Astérix: O Reino da Núbia",
+  "title": "Asterix: The Kingdom of Nubia"
+ },
+ "avatar-fogo-e-cinzas": {
+  "film": "avatar-fire-and-ash",
+  "pt": "Avatar: Fogo e Cinzas",
+  "title": "Avatar: Fire and Ash"
+ },
+ "backrooms-o-labirinto": {
+  "film": "backrooms",
+  "pt": "Backrooms - O Labirinto",
+  "title": "Backrooms"
+ },
+ "barry-lyndon": {
+  "auto": "original",
+  "film": "barry-lyndon",
+  "pt": "Barry Lyndon",
+  "title": "Barry Lyndon"
+ },
+ "behemoth-uma-vida-em-pedacos": {
+  "film": "behemoth",
+  "pt": "Behemoth! - Uma Vida em Pedaços",
+  "title": "Behemoth!"
+ },
+ "cavalo-selvagem-nove": {
+  "film": "wild-horse-nine",
+  "pt": "Cavalo Selvagem Nove",
+  "title": "Wild Horse Nine"
+ },
+ "chungking-express": {
+  "auto": "pt",
+  "film": "chungking-express",
+  "pt": "Chungking Express",
+  "title": "Chungking Express"
+ },
+ "clayface": {
+  "auto": "original",
+  "film": "clayface",
+  "pt": "Clayface",
+  "title": "Clayface"
+ },
+ "club-kid": {
+  "auto": "original",
+  "film": "club-kid",
+  "pt": "Club Kid",
+  "title": "Club Kid"
+ },
+ "como-roubar-um-banco": {
+  "film": "how-to-rob-a-bank",
+  "pt": "Como Roubar Um Banco",
+  "title": "How to Rob a Bank"
+ },
+ "congo-boy": {
+  "auto": "pt",
+  "film": "congo-boy",
+  "pt": "Congo Boy",
+  "title": "Congo Boy"
+ },
+ "conversa-acorda": {
+  "auto": "nacional",
+  "film": "conversa-acorda",
+  "pt": "Conversa Açorda",
+  "title": "Conversa Açorda"
+ },
+ "de-gaulle-liberdade": {
+  "auto": "original",
+  "film": "la-bataille-de-gaulle-j-ecris-ton-nom",
+  "pt": "De Gaulle: Liberdade",
+  "title": "La bataille de Gaulle: J'écris ton nom"
+ },
+ "de-gaulle-resistencia-filme-1": {
+  "auto": "original",
+  "film": "la-bataille-de-gaulle-l-age-de-fer",
+  "pt": "De Gaulle: Resistência (Filme 1)",
+  "title": "La bataille de Gaulle: L'âge de fer"
+ },
+ "ebenezer-um-conto-de-natal": {
+  "film": "ebenezer",
+  "pt": "Ebenezer - Um Conto de Natal",
+  "title": "Ebenezer"
+ },
+ "eetha": {
+  "auto": "pt",
+  "film": "eetha",
+  "pt": "Eetha",
+  "title": "Eetha"
+ },
+ "eu-sou-rocky": {
+  "film": "i-play-rocky",
+  "pt": "Eu Sou Rocky",
+  "title": "I Play Rocky"
+ },
+ "fatherland": {
+  "auto": "original",
+  "film": "fatherland",
+  "pt": "Fatherland",
+  "title": "Fatherland"
+ },
+ "floresta-magica": {
+  "auto": "pt",
+  "film": "floresta-magica",
+  "pt": "Floresta Mágica",
+  "title": "Floresta Mágica"
+ },
+ "goat-o-maior-de-todos": {
+  "film": "goat",
+  "pt": "GOAT: O Maior de Todos",
+  "title": "GOAT"
+ },
+ "godzilla-minus-zero": {
+  "auto": "original",
+  "film": "godzilla-minus-zero",
+  "pt": "Godzilla Minus Zero",
+  "title": "Godzilla Minus Zero"
+ },
+ "gritos-7": {
+  "film": "scream-7",
+  "pt": "Gritos 7",
+  "title": "Scream 7"
+ },
+ "hamnet": {
+  "auto": "pt",
+  "film": "hamnet",
+  "pt": "Hamnet",
+  "title": "Hamnet"
+ },
+ "heart-of-the-beast-herois-inseparaveis": {
+  "film": "heart-of-the-beast",
+  "pt": "Heart of the Beast: Heróis Inseparáveis",
+  "title": "Heart of the Beast"
+ },
+ "hexe-o-reino-da-magia": {
+  "film": "hexed",
+  "pt": "HEXE: O Reino da Magia",
+  "title": "Disney's Hexed"
+ },
+ "homem-aranha-um-novo-dia": {
+  "film": "spider-man-bnd",
+  "pt": "Homem-Aranha: Um Novo Dia",
+  "title": "Spider-Man: Brand New Day"
+ },
+ "insidious-o-longinquo": {
+  "film": "insidious-out-of-the-further",
+  "pt": "Insidious: O Longínquo",
+  "title": "Insidious: Out of the Further"
+ },
+ "marty-supreme": {
+  "auto": "pt",
+  "film": "marty-supreme",
+  "pt": "Marty Supreme",
+  "title": "Marty Supreme"
+ },
+ "memoria-de-rapariga": {
+  "auto": "pt",
+  "film": "memoria-de-rapariga",
+  "pt": "Memória de Rapariga",
+  "title": "Memória de Rapariga"
+ },
+ "michael": {
+  "auto": "pt",
+  "film": "michael",
+  "pt": "Michael",
+  "title": "Michael"
+ },
+ "minimos-e-monstros": {
+  "film": "minions-monsters",
+  "pt": "Mínimos e Monstros",
+  "title": "Minions & Monsters"
+ },
+ "mutiny-codigo-vinganca": {
+  "film": "mutiny",
+  "pt": "Mutiny - Código Vingança",
+  "title": "Mutiny"
+ },
+ "noite-violenta-2": {
+  "film": "violent-night-2",
+  "pt": "Noite Violenta 2",
+  "title": "Violent Night 2"
+ },
+ "o-convite": {
+  "film": "the-invite",
+  "pt": "O Convite",
+  "title": "The Invite"
+ },
+ "o-dia-da-revelacao": {
+  "film": "disclosure-day",
+  "pt": "O Dia da Revelação",
+  "title": "Disclosure Day"
+ },
+ "o-diabo-veste-prada-2": {
+  "film": "prada-2",
+  "pt": "O Diabo Veste Prada 2",
+  "title": "The Devil Wears Prada 2"
+ },
+ "o-drama": {
+  "film": "the-drama",
+  "pt": "O Drama",
+  "title": "The Drama"
+ },
+ "o-gato-do-chapeu": {
+  "film": "the-cat-in-the-hat",
+  "pt": "O Gato do Chapéu",
+  "title": "The Cat in the Hat"
+ },
+ "o-monte-dos-vendavais": {
+  "film": "wuthering-heights",
+  "pt": "O Monte dos Vendavais",
+  "title": "Wuthering Heights"
+ },
+ "o-pecado-mora-em-cima": {
+  "auto": "pt",
+  "film": "o-pecado-mora-em-cima",
+  "pt": "O Pecado Mora em Cima",
+  "title": "O Pecado Mora em Cima"
+ },
+ "obsession-a-felicidade-e-relativa": {
+  "film": "obsession",
+  "pt": "Obsession - A Felicidade é Relativa",
+  "title": "Obsession"
+ },
+ "os-christophers": {
+  "film": "the-christophers",
+  "pt": "Os Christophers",
+  "title": "The Christophers"
+ },
+ "os-novos-sogros-do-pior": {
+  "film": "focker-in-law",
+  "pt": "Os Novos Sogros do Pior",
+  "title": "Focker In-Law"
+ },
+ "patrulha-pata-o-filme-dos-dinossauros": {
+  "film": "paw-patrol-the-dino-movie",
+  "pt": "Patrulha Pata: O Filme dos Dinossauros",
+  "title": "PAW Patrol: The Dino Movie"
+ },
+ "perdidos-no-infinito": {
+  "film": "above-the-below",
+  "pt": "Perdidos no Infinito",
+  "title": "Above the Below"
+ },
+ "playback": {
+  "auto": "pt",
+  "film": "playback",
+  "pt": "Playback",
+  "title": "Playback"
+ },
+ "por-mais-um-dia": {
+  "auto": "nacional",
+  "film": "por-mais-um-dia",
+  "pt": "Por Mais Um Dia",
+  "title": "Por Mais Um Dia"
+ },
+ "primetime": {
+  "auto": "original",
+  "film": "primetime",
+  "pt": "Primetime",
+  "title": "Primetime"
+ },
+ "projeto-hail-mary": {
+  "film": "project-hail-mary",
+  "pt": "Projeto Hail Mary",
+  "title": "Project Hail Mary"
+ },
+ "puella-magi-madoka-magica-o-filme-walpurgisnacht-o-regresso": {
+  "film": "puella-magi-madoka-magica-the-movie-walpurgisnacht-rising",
+  "pt": "Puella Magi Madoka Mágica - O Filme: Walpurgisnacht - O Regresso",
+  "title": "Puella Magi Madoka Magica the Movie: Walpurgisnacht: Rising"
+ },
+ "raios-e-sombras": {
+  "auto": "pt",
+  "film": "raios-e-sombras",
+  "pt": "Raios e Sombras",
+  "title": "Raios e Sombras"
+ },
+ "resident-evil": {
+  "auto": "pt",
+  "film": "resident-evil",
+  "pt": "Resident Evil",
+  "title": "Resident Evil"
+ },
+ "saltitoes": {
+  "film": "hoppers",
+  "pt": "Saltitões",
+  "title": "Hoppers"
+ },
+ "santo-antonio-o-casamenteiro-de-lisboa": {
+  "auto": "nacional",
+  "film": "santo-antonio-o-casamenteiro-de-lisboa",
+  "pt": "Santo António - O Casamenteiro de Lisboa",
+  "title": "Santo António - O Casamenteiro de Lisboa"
+ },
+ "scary-movie-what-s-up": {
+  "film": "scary-movie",
+  "pt": "Scary Movie: What's Up?",
+  "title": "Scary Movie"
+ },
+ "sensibilidade-e-bom-senso": {
+  "film": "sense-and-sensibility",
+  "pt": "Sensibilidade e Bom Senso",
+  "title": "Sense and Sensibility"
+ },
+ "shelter-sem-limites": {
+  "film": "shelter",
+  "pt": "Shelter - Sem Limites",
+  "title": "Shelter"
+ },
+ "soldado-fantasma": {
+  "film": "ghost-soldier",
+  "pt": "Soldado Fantasma",
+  "title": "Ghost Soldier"
+ },
+ "star-wars-o-mandaloriano-e-o-grogu": {
+  "film": "mandalorian-grogu",
+  "pt": "Star Wars: O Mandaloriano e o Grogu",
+  "title": "Star Wars: The Mandalorian and Grogu"
+ },
+ "star-wars-the-mandalorian-and-grogu": {
+  "auto": "pt",
+  "film": "mandalorian-grogu",
+  "pt": "Star Wars: The Mandalorian and Grogu",
+  "title": "Star Wars: The Mandalorian and Grogu"
+ },
+ "super-mario-galaxy-o-filme": {
+  "film": "super-mario-galaxy",
+  "pt": "Super Mario Galaxy: O Filme",
+  "title": "The Super Mario Galaxy Movie"
+ },
+ "the-hunger-games-amanhecer-na-ceifa": {
+  "film": "hunger-games-sunrise",
+  "pt": "The Hunger Games: Amanhecer na Ceifa",
+  "title": "The Hunger Games: Sunrise on the Reaping"
+ },
+ "the-loneliest-man-in-town": {
+  "auto": "pt",
+  "film": "the-loneliest-man-in-town",
+  "pt": "The Loneliest Man in Town",
+  "title": "The Loneliest Man in Town"
+ },
+ "toy-story-5": {
+  "auto": "pt",
+  "film": "toy-story-5",
+  "pt": "Toy Story 5",
+  "title": "Toy Story 5"
+ },
+ "trainspotting": {
+  "auto": "pt",
+  "film": "trainspotting",
+  "pt": "Trainspotting",
+  "title": "Trainspotting"
+ },
+ "tudo-me-lembra-de-ti": {
+  "film": "reminders-of-him",
+  "pt": "Tudo Me Lembra de Ti",
+  "title": "Reminders of Him"
+ },
+ "vaiana": {
+  "film": "moana",
+  "pt": "Vaiana",
+  "title": "Moana"
+ },
+ "verity": {
+  "auto": "original",
+  "film": "verity",
+  "pt": "Verity",
+  "title": "Verity"
+ },
+ "viana-a-lenda-dos-coracoes-de-ouro": {
+  "auto": "nacional",
+  "film": "viana-a-lenda-dos-coracoes-de-ouro",
+  "pt": "Viana: A Lenda dos Corações de Ouro",
+  "title": "Viana: A Lenda dos Corações de Ouro"
+ },
+ "yalda-a-noite-do-perdao": {
+  "auto": "pt",
+  "film": "yalda-a-noite-do-perdao",
+  "pt": "Yalda - A Noite do Perdão",
+  "title": "Yalda - A Noite do Perdão"
+ },
+ "you-can-see-everything": {
+  "auto": "pt",
+  "film": "you-can-see-everything",
+  "pt": "You Can See Everything",
+  "title": "You Can See Everything"
+ },
+ "you-can-see-everytinhg": {
+  "auto": "original",
+  "film": "you-can-see-everything",
+  "pt": "You Can See Everytinhg",
+  "title": "You Can See Everything"
+ },
+ "zootropolis-2": {
+  "film": "zootopia-2",
+  "pt": "Zootrópolis 2",
+  "title": "Zootopia 2"
+ }
+}
