@@ -1,23 +1,269 @@
 {
+ "13-dias-13-noites": {
+  "auto": "pt",
+  "film": "13-dias-13-noites",
+  "pt": "13 Dias, 13 Noites",
+  "title": "13 Dias, 13 Noites"
+ },
+ "18-buracos-para-o-paraiso": {
+  "auto": "nacional",
+  "film": "18-buracos-para-o-paraiso",
+  "pt": "18 Buracos Para o Paraíso",
+  "title": "18 Buracos Para o Paraíso"
+ },
+ "200-lobo": {
+  "auto": "pt",
+  "film": "200-lobo",
+  "pt": "200% Lobo",
+  "title": "200% Lobo"
+ },
+ "2001-uma-odisseia-no-espaco": {
+  "auto": "pt",
+  "film": "2001-uma-odisseia-no-espaco",
+  "pt": "2001: Uma Odisseia no Espaço",
+  "title": "2001: Uma Odisseia no Espaço"
+ },
+ "28-anos-depois-o-templo-dos-ossos": {
+  "auto": "pt",
+  "film": "28-anos-depois-o-templo-dos-ossos",
+  "pt": "28 Anos Depois: O Templo dos Ossos",
+  "title": "28 Anos Depois: O Templo dos Ossos"
+ },
+ "a-amiga-silenciosa": {
+  "auto": "pt",
+  "film": "a-amiga-silenciosa",
+  "pt": "A Amiga Silenciosa",
+  "title": "A Amiga Silenciosa"
+ },
+ "a-baleia-cantora": {
+  "auto": "pt",
+  "film": "a-baleia-cantora",
+  "pt": "A Baleia Cantora",
+  "title": "A Baleia Cantora"
+ },
  "a-bola-negra": {
   "film": "la-bola-negra",
   "pt": "A Bola Negra",
   "title": "La bola negra"
+ },
+ "a-casa-encantada": {
+  "auto": "pt",
+  "film": "a-casa-encantada",
+  "pt": "A Casa Encantada",
+  "title": "A Casa Encantada"
+ },
+ "a-comedia-de-deus": {
+  "auto": "pt",
+  "film": "a-comedia-de-deus",
+  "pt": "A Comédia de Deus",
+  "title": "A Comédia de Deus"
+ },
+ "a-comedia-francesa": {
+  "auto": "pt",
+  "film": "a-comedia-francesa",
+  "pt": "A Comédia Francesa",
+  "title": "A Comédia Francesa"
+ },
+ "a-conspiracao-amina": {
+  "auto": "pt",
+  "film": "a-conspiracao-amina",
+  "pt": "A Conspiração Amina",
+  "title": "A Conspiração Amina"
+ },
+ "a-corda": {
+  "auto": "pt",
+  "film": "a-corda",
+  "pt": "A Corda",
+  "title": "A Corda"
  },
  "a-criada": {
   "film": "the-housemaid",
   "pt": "A Criada",
   "title": "The Housemaid"
  },
+ "a-cronologia-da-agua": {
+  "auto": "pt",
+  "film": "a-cronologia-da-agua",
+  "pt": "A Cronologia da Água",
+  "title": "A Cronologia da Água"
+ },
+ "a-danca-das-raposas": {
+  "auto": "pt",
+  "film": "a-danca-das-raposas",
+  "pt": "A Dança das Raposas",
+  "title": "A Dança das Raposas"
+ },
+ "a-dancarina": {
+  "auto": "pt",
+  "film": "a-dancarina",
+  "pt": "A Dançarina",
+  "title": "A Dançarina"
+ },
+ "a-desconhecida": {
+  "auto": "pt",
+  "film": "a-desconhecida",
+  "pt": "A Desconhecida",
+  "title": "A Desconhecida"
+ },
+ "a-doce-vida": {
+  "auto": "pt",
+  "film": "a-doce-vida",
+  "pt": "A Doce Vida",
+  "title": "A Doce Vida"
+ },
+ "a-escola-dos-animais-magicos-4": {
+  "auto": "pt",
+  "film": "a-escola-dos-animais-magicos-4",
+  "pt": "A Escola Dos Animais Mágicos 4",
+  "title": "A Escola Dos Animais Mágicos 4"
+ },
+ "a-felicidade": {
+  "auto": "pt",
+  "film": "a-felicidade",
+  "pt": "A Felicidade",
+  "title": "A Felicidade"
+ },
+ "a-festa-de-anos": {
+  "auto": "pt",
+  "film": "a-festa-de-anos",
+  "pt": "A Festa de Anos",
+  "title": "A Festa de Anos"
+ },
+ "a-flor-do-mar": {
+  "auto": "pt",
+  "film": "a-flor-do-mar",
+  "pt": "À Flor do Mar",
+  "title": "À Flor do Mar"
+ },
+ "a-grande-eleanor": {
+  "auto": "pt",
+  "film": "a-grande-eleanor",
+  "pt": "A Grande Eleanor",
+  "title": "A Grande Eleanor"
+ },
+ "a-historia-de-adele-h": {
+  "auto": "pt",
+  "film": "a-historia-de-adele-h",
+  "pt": "A História de Adèle H.",
+  "title": "A História de Adèle H."
+ },
+ "a-hora-da-estrela": {
+  "auto": "pt",
+  "film": "a-hora-da-estrela",
+  "pt": "A Hora da Estrela",
+  "title": "A Hora da Estrela"
+ },
+ "a-hora-silenciosa": {
+  "auto": "pt",
+  "film": "a-hora-silenciosa",
+  "pt": "A Hora Silenciosa",
+  "title": "A Hora Silenciosa"
+ },
+ "a-idade-da-inocencia": {
+  "auto": "pt",
+  "film": "a-idade-da-inocencia",
+  "pt": "A Idade da Inocência",
+  "title": "A Idade da Inocência"
+ },
+ "a-ilha-esquecida": {
+  "auto": "pt",
+  "film": "a-ilha-esquecida",
+  "pt": "A Ilha Esquecida",
+  "title": "A Ilha Esquecida"
+ },
+ "a-influencia-dos-raios-gama-no-comportamento-das-margaridas": {
+  "auto": "pt",
+  "film": "a-influencia-dos-raios-gama-no-comportamento-das-margaridas",
+  "pt": "A Influência dos Raios Gama no Comportamento das Margaridas",
+  "title": "A Influência dos Raios Gama no Comportamento das Margaridas"
+ },
+ "a-janela-indiscreta": {
+  "auto": "pt",
+  "film": "a-janela-indiscreta",
+  "pt": "A Janela Indiscreta",
+  "title": "A Janela Indiscreta"
+ },
+ "a-loja-da-esquina": {
+  "auto": "pt",
+  "film": "a-loja-da-esquina",
+  "pt": "A Loja da Esquina",
+  "title": "A Loja da Esquina"
+ },
+ "a-magia-da-arvore-longinqua": {
+  "auto": "pt",
+  "film": "a-magia-da-arvore-longinqua",
+  "pt": "A Magia Da Árvore Longínqua",
+  "title": "A Magia Da Árvore Longínqua"
+ },
+ "a-memoria-das-borboletas": {
+  "auto": "nacional",
+  "film": "a-memoria-das-borboletas",
+  "pt": "A Memória das Borboletas",
+  "title": "A Memória das Borboletas"
+ },
+ "a-morte-de-robin-hood": {
+  "auto": "pt",
+  "film": "a-morte-de-robin-hood",
+  "pt": "A Morte de Robin Hood",
+  "title": "A Morte de Robin Hood"
+ },
+ "a-mulher-do-lado": {
+  "auto": "pt",
+  "film": "a-mulher-do-lado",
+  "pt": "A Mulher do Lado",
+  "title": "A Mulher do Lado"
+ },
+ "a-mulher-mais-rica-do-mundo": {
+  "auto": "pt",
+  "film": "a-mulher-mais-rica-do-mundo",
+  "pt": "A Mulher Mais Rica do Mundo",
+  "title": "A Mulher Mais Rica do Mundo"
+ },
+ "a-mulher-que-viveu-duas-vezes": {
+  "auto": "pt",
+  "film": "a-mulher-que-viveu-duas-vezes",
+  "pt": "A Mulher Que Viveu Duas Vezes",
+  "title": "A Mulher Que Viveu Duas Vezes"
+ },
  "a-mumia-de-lee-cronin": {
   "film": "lee-cronin-s-the-mummy",
   "pt": "A Múmia, de Lee Cronin",
   "title": "Lee Cronin's The Mummy"
  },
+ "a-noite-de-alaide": {
+  "auto": "pt",
+  "film": "a-noite-de-alaide",
+  "pt": "A Noite de Alaíde",
+  "title": "A Noite de Alaíde"
+ },
+ "a-noiva": {
+  "auto": "pt",
+  "film": "a-noiva",
+  "pt": "A Noiva!",
+  "title": "A Noiva!"
+ },
+ "a-noiva-estava-de-luto": {
+  "auto": "pt",
+  "film": "a-noiva-estava-de-luto",
+  "pt": "A Noiva Estava De Luto",
+  "title": "A Noiva Estava De Luto"
+ },
  "a-odisseia": {
   "film": "the-odyssey",
   "pt": "A Odisseia",
   "title": "The Odyssey"
+ },
+ "a-ovelha-chone-trapalhada-na-quinta": {
+  "auto": "pt",
+  "film": "a-ovelha-chone-trapalhada-na-quinta",
+  "pt": "A Ovelha Choné: Trapalhada na Quinta",
+  "title": "A Ovelha Choné: Trapalhada na Quinta"
+ },
+ "a-pequena-amelie": {
+  "auto": "pt",
+  "film": "a-pequena-amelie",
+  "pt": "A Pequena Amélie",
+  "title": "A Pequena Amélie"
  },
  "a-peso-de-ouro": {
   "auto": "pt",
@@ -25,25 +271,367 @@
   "pt": "A Peso de Ouro",
   "title": "A Peso de Ouro"
  },
+ "a-pianista": {
+  "auto": "pt",
+  "film": "a-pianista",
+  "pt": "A Pianista",
+  "title": "A Pianista"
+ },
+ "a-piscina": {
+  "auto": "pt",
+  "film": "a-piscina",
+  "pt": "A Piscina",
+  "title": "A Piscina"
+ },
+ "a-pousada-da-jamaica": {
+  "auto": "pt",
+  "film": "a-pousada-da-jamaica",
+  "pt": "A Pousada da Jamaica",
+  "title": "A Pousada da Jamaica"
+ },
+ "a-praga": {
+  "auto": "pt",
+  "film": "a-praga",
+  "pt": "A Praga",
+  "title": "A Praga"
+ },
+ "a-prodigiosa-transformacao-da-classe-operaria-em-estrangeiros": {
+  "auto": "pt",
+  "film": "a-prodigiosa-transformacao-da-classe-operaria-em-estrangeiros",
+  "pt": "A Prodigiosa Transformação da Classe Operária em Estrangeiros",
+  "title": "A Prodigiosa Transformação da Classe Operária em Estrangeiros"
+ },
+ "a-providencia-e-a-guitarra": {
+  "auto": "pt",
+  "film": "a-providencia-e-a-guitarra",
+  "pt": "A Providência e a Guitarra",
+  "title": "A Providência e a Guitarra"
+ },
+ "a-qualquer-custo": {
+  "auto": "pt",
+  "film": "a-qualquer-custo",
+  "pt": "A Qualquer Custo",
+  "title": "A Qualquer Custo"
+ },
+ "a-queda-da-baleia": {
+  "auto": "pt",
+  "film": "a-queda-da-baleia",
+  "pt": "A Queda da Baleia",
+  "title": "A Queda da Baleia"
+ },
+ "a-quinta-dos-animais": {
+  "auto": "pt",
+  "film": "a-quinta-dos-animais",
+  "pt": "A Quinta dos Animais",
+  "title": "A Quinta dos Animais"
+ },
+ "a-rapariga-que-sabia-demais": {
+  "auto": "pt",
+  "film": "a-rapariga-que-sabia-demais",
+  "pt": "A Rapariga que Sabia Demais",
+  "title": "A Rapariga que Sabia Demais"
+ },
+ "a-revolta": {
+  "auto": "pt",
+  "film": "a-revolta",
+  "pt": "A Revolta",
+  "title": "A Revolta"
+ },
+ "a-saga-de-anatahan": {
+  "auto": "pt",
+  "film": "a-saga-de-anatahan",
+  "pt": "A Saga De Anatahan",
+  "title": "A Saga De Anatahan"
+ },
+ "a-sereia-do-mississipi": {
+  "auto": "pt",
+  "film": "a-sereia-do-mississipi",
+  "pt": "A Sereia do Mississípi",
+  "title": "A Sereia do Mississípi"
+ },
+ "a-vida-de-chuck": {
+  "auto": "pt",
+  "film": "a-vida-de-chuck",
+  "pt": "A Vida de Chuck",
+  "title": "A Vida de Chuck"
+ },
+ "a-voz-de-hind-rajab": {
+  "auto": "pt",
+  "film": "a-voz-de-hind-rajab",
+  "pt": "A Voz de Hind Rajab",
+  "title": "A Voz de Hind Rajab"
+ },
+ "acreditamos-em-ti": {
+  "auto": "pt",
+  "film": "acreditamos-em-ti",
+  "pt": "Acreditamos em Ti",
+  "title": "Acreditamos em Ti"
+ },
+ "adolescencia-sexo-e-morte-no-acampamento-miasma": {
+  "auto": "pt",
+  "film": "adolescencia-sexo-e-morte-no-acampamento-miasma",
+  "pt": "Adolescência, Sexo e Morte no Acampamento Miasma",
+  "title": "Adolescência, Sexo e Morte no Acampamento Miasma"
+ },
+ "aguas-profundas": {
+  "auto": "pt",
+  "film": "aguas-profundas",
+  "pt": "Águas Profundas",
+  "title": "Águas Profundas"
+ },
+ "ainda-funciona": {
+  "auto": "pt",
+  "film": "ainda-funciona",
+  "pt": "Ainda Funciona?",
+  "title": "Ainda Funciona?"
+ },
+ "alem-do-horizonte-a-travessia": {
+  "auto": "pt",
+  "film": "alem-do-horizonte-a-travessia",
+  "pt": "Além do Horizonte - A Travessia",
+  "title": "Além do Horizonte - A Travessia"
+ },
+ "algo-velho-algo-novo-algo-emprestado": {
+  "auto": "pt",
+  "film": "algo-velho-algo-novo-algo-emprestado",
+  "pt": "Algo velho, algo novo, algo emprestado",
+  "title": "Algo velho, algo novo, algo emprestado"
+ },
+ "ali-aqui": {
+  "auto": "pt",
+  "film": "ali-aqui",
+  "pt": "Ali, Aqui",
+  "title": "Ali, Aqui"
+ },
+ "alpha": {
+  "auto": "original",
+  "film": "alpha",
+  "pt": "Alpha",
+  "title": "Alpha"
+ },
+ "always-lalisa": {
+  "auto": "pt",
+  "film": "always-lalisa",
+  "pt": "Always Lalisa",
+  "title": "Always Lalisa"
+ },
+ "ama-das": {
+  "auto": "pt",
+  "film": "ama-das",
+  "pt": "Ama-Das",
+  "title": "Ama-Das"
+ },
+ "amor": {
+  "auto": "pt",
+  "film": "amor",
+  "pt": "Amor",
+  "title": "Amor"
+ },
+ "amor-em-camas-separadas": {
+  "auto": "pt",
+  "film": "amor-em-camas-separadas",
+  "pt": "Amor em Camas Separadas",
+  "title": "Amor em Camas Separadas"
+ },
+ "amor-em-quatro-letras": {
+  "auto": "pt",
+  "film": "amor-em-quatro-letras",
+  "pt": "Amor em Quatro Letras",
+  "title": "Amor em Quatro Letras"
+ },
+ "anaconda": {
+  "auto": "original",
+  "film": "anaconda",
+  "pt": "Anaconda",
+  "title": "Anaconda"
+ },
+ "andrea-bocelli-30-a-celebracao": {
+  "auto": "pt",
+  "film": "andrea-bocelli-30-a-celebracao",
+  "pt": "Andrea Bocelli 30: A celebração",
+  "title": "Andrea Bocelli 30: A celebração"
+ },
+ "ange": {
+  "auto": "pt",
+  "film": "ange",
+  "pt": "Ange",
+  "title": "Ange"
+ },
+ "angelo-na-floresta-magica": {
+  "auto": "pt",
+  "film": "angelo-na-floresta-magica",
+  "pt": "Ângelo na Floresta Mágica",
+  "title": "Ângelo na Floresta Mágica"
+ },
+ "aniki-bobo": {
+  "auto": "pt",
+  "film": "aniki-bobo",
+  "pt": "Aniki Bóbó",
+  "title": "Aniki Bóbó"
+ },
+ "anjos-caidos": {
+  "auto": "pt",
+  "film": "anjos-caidos",
+  "pt": "Anjos Caídos",
+  "title": "Anjos Caídos"
+ },
+ "antes-do-amanhecer": {
+  "auto": "pt",
+  "film": "antes-do-amanhecer",
+  "pt": "Antes do Amanhecer",
+  "title": "Antes do Amanhecer"
+ },
+ "antes-do-anoitecer": {
+  "auto": "pt",
+  "film": "antes-do-anoitecer",
+  "pt": "Antes do Anoitecer",
+  "title": "Antes do Anoitecer"
+ },
+ "aos-nossos-amigos": {
+  "auto": "pt",
+  "film": "aos-nossos-amigos",
+  "pt": "Aos Nossos Amigos",
+  "title": "Aos Nossos Amigos"
+ },
+ "apenas-uma-noite": {
+  "auto": "pt",
+  "film": "apenas-uma-noite",
+  "pt": "Apenas Uma Noite",
+  "title": "Apenas Uma Noite"
+ },
+ "aprender": {
+  "auto": "pt",
+  "film": "aprender",
+  "pt": "Aprender",
+  "title": "Aprender"
+ },
+ "arco": {
+  "auto": "original",
+  "film": "arco",
+  "pt": "Arco",
+  "title": "Arco"
+ },
+ "ari": {
+  "auto": "pt",
+  "film": "ari",
+  "pt": "Ari",
+  "title": "Ari"
+ },
+ "as-aguias-da-republica": {
+  "auto": "pt",
+  "film": "as-aguias-da-republica",
+  "pt": "As Águias da República",
+  "title": "As Águias da República"
+ },
+ "as-asas-do-desejo": {
+  "auto": "pt",
+  "film": "as-asas-do-desejo",
+  "pt": "As Asas do Desejo",
+  "title": "As Asas do Desejo"
+ },
+ "as-aves": {
+  "auto": "pt",
+  "film": "as-aves",
+  "pt": "As Aves",
+  "title": "As Aves"
+ },
+ "as-bodas-de-deus": {
+  "auto": "pt",
+  "film": "as-bodas-de-deus",
+  "pt": "As Bodas de Deus",
+  "title": "As Bodas de Deus"
+ },
+ "as-cores-do-tempo": {
+  "auto": "pt",
+  "film": "as-cores-do-tempo",
+  "pt": "As Cores do Tempo",
+  "title": "As Cores do Tempo"
+ },
+ "as-correntes": {
+  "auto": "pt",
+  "film": "as-correntes",
+  "pt": "As Correntes",
+  "title": "As Correntes"
+ },
+ "as-criaturas": {
+  "auto": "pt",
+  "film": "as-criaturas",
+  "pt": "As Criaturas",
+  "title": "As Criaturas"
+ },
+ "as-duas-inglesas-e-o-continente": {
+  "auto": "pt",
+  "film": "as-duas-inglesas-e-o-continente",
+  "pt": "As Duas Inglesas e o Continente",
+  "title": "As Duas Inglesas e o Continente"
+ },
+ "as-meninas-exemplares": {
+  "auto": "pt",
+  "film": "as-meninas-exemplares",
+  "pt": "As Meninas Exemplares",
+  "title": "As Meninas Exemplares"
+ },
  "as-novas-desventuras-de-cliff-booth": {
   "film": "cliff-booth",
   "pt": "As Novas Desventuras de Cliff Booth",
   "title": "The Further Mis-Adventures of Cliff Booth"
+ },
+ "as-ovelhas-detetives": {
+  "auto": "pt",
+  "film": "as-ovelhas-detetives",
+  "pt": "As Ovelhas Detetives",
+  "title": "As Ovelhas Detetives"
+ },
+ "as-provadoras-de-hitler": {
+  "auto": "pt",
+  "film": "as-provadoras-de-hitler",
+  "pt": "As Provadoras de Hitler",
+  "title": "As Provadoras de Hitler"
  },
  "asterix-o-reino-da-nubia": {
   "film": "asterix-the-kingdom-of-nubia",
   "pt": "Astérix: O Reino da Núbia",
   "title": "Asterix: The Kingdom of Nubia"
  },
+ "ataque-implacavel": {
+  "auto": "pt",
+  "film": "ataque-implacavel",
+  "pt": "Ataque Implacável",
+  "title": "Ataque Implacável"
+ },
  "avatar-fogo-e-cinzas": {
   "film": "avatar-fire-and-ash",
   "pt": "Avatar: Fogo e Cinzas",
   "title": "Avatar: Fire and Ash"
  },
+ "awarapan-2": {
+  "auto": "pt",
+  "film": "awarapan-2",
+  "pt": "Awarapan 2",
+  "title": "Awarapan 2"
+ },
  "backrooms-o-labirinto": {
   "film": "backrooms",
   "pt": "Backrooms - O Labirinto",
   "title": "Backrooms"
+ },
+ "bad-apples": {
+  "auto": "pt",
+  "film": "bad-apples",
+  "pt": "Bad Apples",
+  "title": "Bad Apples"
+ },
+ "balane-3": {
+  "auto": "pt",
+  "film": "balane-3",
+  "pt": "Balane 3",
+  "title": "Balane 3"
+ },
+ "baleia-assassina": {
+  "auto": "pt",
+  "film": "baleia-assassina",
+  "pt": "Baleia Assassina",
+  "title": "Baleia Assassina"
  },
  "barry-lyndon": {
   "auto": "original",
@@ -51,21 +639,201 @@
   "pt": "Barry Lyndon",
   "title": "Barry Lyndon"
  },
+ "batalha-atras-de-batalha": {
+  "auto": "pt",
+  "film": "batalha-atras-de-batalha",
+  "pt": "Batalha Atrás de Batalha",
+  "title": "Batalha Atrás de Batalha"
+ },
  "behemoth-uma-vida-em-pedacos": {
   "film": "behemoth",
   "pt": "Behemoth! - Uma Vida em Pedaços",
   "title": "Behemoth!"
+ },
+ "belissima": {
+  "auto": "pt",
+  "film": "belissima",
+  "pt": "Belíssima",
+  "title": "Belíssima"
+ },
+ "besta": {
+  "auto": "pt",
+  "film": "besta",
+  "pt": "Besta",
+  "title": "Besta"
+ },
+ "bhooth-bangla": {
+  "auto": "original",
+  "film": "bhooth-bangla",
+  "pt": "Bhooth Bangla",
+  "title": "Bhooth Bangla"
+ },
+ "bichos-a-bordo": {
+  "auto": "pt",
+  "film": "bichos-a-bordo",
+  "pt": "Bichos a Bordo",
+  "title": "Bichos a Bordo"
+ },
+ "billie-eilish-hit-me-hard-and-soft": {
+  "auto": "pt",
+  "film": "billie-eilish-hit-me-hard-and-soft",
+  "pt": "Billie Eilish - Hit Me Hard and Soft",
+  "title": "Billie Eilish - Hit Me Hard and Soft"
+ },
+ "blue-moon": {
+  "auto": "original",
+  "film": "blue-moon",
+  "pt": "Blue Moon",
+  "title": "Blue Moon"
+ },
+ "bodyhackers": {
+  "auto": "pt",
+  "film": "bodyhackers",
+  "pt": "Bodyhackers",
+  "title": "Bodyhackers"
+ },
+ "boiuna-terror-no-amazonas": {
+  "auto": "pt",
+  "film": "boiuna-terror-no-amazonas",
+  "pt": "Boiúna: Terror no Amazonas",
+  "title": "Boiúna: Terror no Amazonas"
+ },
+ "branca-de-neve": {
+  "auto": "pt",
+  "film": "branca-de-neve",
+  "pt": "Branca de Neve",
+  "title": "Branca de Neve"
+ },
+ "brincadeiras-perigosas": {
+  "auto": "pt",
+  "film": "brincadeiras-perigosas",
+  "pt": "Brincadeiras Perigosas",
+  "title": "Brincadeiras Perigosas"
+ },
+ "broken-english": {
+  "auto": "pt",
+  "film": "broken-english",
+  "pt": "Broken English",
+  "title": "Broken English"
+ },
+ "broken-voices-segredos-de-um-coro": {
+  "auto": "pt",
+  "film": "broken-voices-segredos-de-um-coro",
+  "pt": "Broken Voices - Segredos de Um Coro",
+  "title": "Broken Voices - Segredos de Um Coro"
+ },
+ "bugonia": {
+  "auto": "pt",
+  "film": "bugonia",
+  "pt": "Bugonia",
+  "title": "Bugonia"
+ },
+ "bulakna": {
+  "auto": "pt",
+  "film": "bulakna",
+  "pt": "Bulakna",
+  "title": "Bulakna"
+ },
+ "caga-no-dia-dos-namorados": {
+  "auto": "pt",
+  "film": "caga-no-dia-dos-namorados",
+  "pt": "Caga no Dia dos Namorados",
+  "title": "Caga no Dia dos Namorados"
+ },
+ "calle-malaga": {
+  "auto": "pt",
+  "film": "calle-malaga",
+  "pt": "Calle Málaga",
+  "title": "Calle Málaga"
+ },
+ "campo-de-batalha": {
+  "auto": "pt",
+  "film": "campo-de-batalha",
+  "pt": "Campo de Batalha",
+  "title": "Campo de Batalha"
+ },
+ "capitao-dentes-de-sabre-e-a-condessa-de-gral": {
+  "auto": "pt",
+  "film": "capitao-dentes-de-sabre-e-a-condessa-de-gral",
+  "pt": "Capitão Dentes de Sabre e a Condessa de Gral",
+  "title": "Capitão Dentes de Sabre e a Condessa de Gral"
+ },
+ "caronte": {
+  "auto": "nacional",
+  "film": "caronte",
+  "pt": "Caronte",
+  "title": "Caronte"
+ },
+ "carry-on-jatta-4": {
+  "auto": "pt",
+  "film": "carry-on-jatta-4",
+  "pt": "Carry on Jatta 4",
+  "title": "Carry on Jatta 4"
+ },
+ "cartas-amarelas": {
+  "auto": "pt",
+  "film": "cartas-amarelas",
+  "pt": "Cartas Amarelas",
+  "title": "Cartas Amarelas"
+ },
+ "casa-pequena": {
+  "auto": "nacional",
+  "film": "casa-pequena",
+  "pt": "Casa Pequena",
+  "title": "Casa Pequena"
+ },
+ "caso-137": {
+  "auto": "pt",
+  "film": "caso-137",
+  "pt": "Caso 137",
+  "title": "Caso 137"
  },
  "cavalo-selvagem-nove": {
   "film": "wild-horse-nine",
   "pt": "Cavalo Selvagem Nove",
   "title": "Wild Horse Nine"
  },
+ "cervantes-antes-de-dom-quixote": {
+  "auto": "pt",
+  "film": "cervantes-antes-de-dom-quixote",
+  "pt": "Cervantes: Antes de Dom Quixote",
+  "title": "Cervantes: Antes de Dom Quixote"
+ },
+ "chao-verde-de-passaros-escritos": {
+  "auto": "nacional",
+  "film": "chao-verde-de-passaros-escritos",
+  "pt": "Chão Verde de Pássaros Escritos",
+  "title": "Chão Verde de Pássaros Escritos"
+ },
+ "chardikala": {
+  "auto": "pt",
+  "film": "chardikala",
+  "pt": "Chardikala",
+  "title": "Chardikala"
+ },
+ "cherchez-la-femme": {
+  "auto": "pt",
+  "film": "cherchez-la-femme",
+  "pt": "Cherchez la Femme",
+  "title": "Cherchez la Femme"
+ },
+ "chopin-uma-sonata-em-paris": {
+  "auto": "pt",
+  "film": "chopin-uma-sonata-em-paris",
+  "pt": "Chopin - Uma Sonata em Paris",
+  "title": "Chopin - Uma Sonata em Paris"
+ },
  "chungking-express": {
   "auto": "pt",
   "film": "chungking-express",
   "pt": "Chungking Express",
   "title": "Chungking Express"
+ },
+ "cinco-segundos": {
+  "auto": "pt",
+  "film": "cinco-segundos",
+  "pt": "Cinco Segundos",
+  "title": "Cinco Segundos"
  },
  "clayface": {
   "auto": "original",
@@ -79,10 +847,40 @@
   "pt": "Club Kid",
   "title": "Club Kid"
  },
+ "cocktail-2": {
+  "auto": "pt",
+  "film": "cocktail-2",
+  "pt": "Cocktail 2",
+  "title": "Cocktail 2"
+ },
+ "codigo-desconhecido": {
+  "auto": "pt",
+  "film": "codigo-desconhecido",
+  "pt": "Código Desconhecido",
+  "title": "Código Desconhecido"
+ },
+ "cold-storage-ameaca-mortal": {
+  "auto": "pt",
+  "film": "cold-storage-ameaca-mortal",
+  "pt": "Cold Storage - Ameaça Mortal",
+  "title": "Cold Storage - Ameaça Mortal"
+ },
  "como-roubar-um-banco": {
   "film": "how-to-rob-a-bank",
   "pt": "Como Roubar Um Banco",
   "title": "How to Rob a Bank"
+ },
+ "confesso": {
+  "auto": "pt",
+  "film": "confesso",
+  "pt": "Confesso!",
+  "title": "Confesso!"
+ },
+ "confidente": {
+  "auto": "pt",
+  "film": "confidente",
+  "pt": "Confidente",
+  "title": "Confidente"
  },
  "congo-boy": {
   "auto": "pt",
@@ -90,11 +888,77 @@
   "pt": "Congo Boy",
   "title": "Congo Boy"
  },
+ "conta-comigo": {
+  "auto": "pt",
+  "film": "conta-comigo",
+  "pt": "Conta Comigo",
+  "title": "Conta Comigo"
+ },
  "conversa-acorda": {
   "auto": "nacional",
   "film": "conversa-acorda",
   "pt": "Conversa Açorda",
   "title": "Conversa Açorda"
+ },
+ "copeland": {
+  "auto": "pt",
+  "film": "copeland",
+  "pt": "Copeland",
+  "title": "Copeland"
+ },
+ "couture": {
+  "auto": "original",
+  "film": "couture",
+  "pt": "Couture",
+  "title": "Couture"
+ },
+ "coyote-vs-acme": {
+  "auto": "original",
+  "film": "coyote-vs-acme",
+  "pt": "Coyote vs. Acme",
+  "title": "Coyote vs. Acme"
+ },
+ "crash": {
+  "auto": "pt",
+  "film": "crash",
+  "pt": "Crash",
+  "title": "Crash"
+ },
+ "crawlers-bons-sonhos": {
+  "auto": "pt",
+  "film": "crawlers-bons-sonhos",
+  "pt": "Crawlers - Bons Sonhos",
+  "title": "Crawlers - Bons Sonhos"
+ },
+ "criancas-a-procura-de-mae": {
+  "auto": "pt",
+  "film": "criancas-a-procura-de-mae",
+  "pt": "Crianças à Procura de Mãe",
+  "title": "Crianças à Procura de Mãe"
+ },
+ "crime-101": {
+  "auto": "original",
+  "film": "crime-101",
+  "pt": "Crime 101",
+  "title": "Crime 101"
+ },
+ "crime-em-direto": {
+  "auto": "pt",
+  "film": "crime-em-direto",
+  "pt": "Crime em Direto",
+  "title": "Crime em Direto"
+ },
+ "damas": {
+  "auto": "pt",
+  "film": "damas",
+  "pt": "Damas",
+  "title": "Damas"
+ },
+ "david": {
+  "auto": "original",
+  "film": "david",
+  "pt": "David",
+  "title": "David"
  },
  "de-gaulle-liberdade": {
   "auto": "original",
@@ -108,6 +972,156 @@
   "pt": "De Gaulle: Resistência (Filme 1)",
   "title": "La bataille de Gaulle: L'âge de fer"
  },
+ "de-maos-atadas": {
+  "auto": "pt",
+  "film": "de-maos-atadas",
+  "pt": "De Mãos Atadas",
+  "title": "De Mãos Atadas"
+ },
+ "de-olhos-bem-fechados": {
+  "auto": "pt",
+  "film": "de-olhos-bem-fechados",
+  "pt": "De Olhos Bem Fechados",
+  "title": "De Olhos Bem Fechados"
+ },
+ "de-que-casa-eres": {
+  "auto": "nacional",
+  "film": "de-que-casa-eres",
+  "pt": "¿De qué casa eres?",
+  "title": "¿De qué casa eres?"
+ },
+ "dersu-uzala": {
+  "auto": "pt",
+  "film": "dersu-uzala",
+  "pt": "Dersu Uzala",
+  "title": "Dersu Uzala"
+ },
+ "desaparecida": {
+  "auto": "pt",
+  "film": "desaparecida",
+  "pt": "Desaparecida!",
+  "title": "Desaparecida!"
+ },
+ "deus-e-o-diabo-na-terra-do-sol": {
+  "auto": "pt",
+  "film": "deus-e-o-diabo-na-terra-do-sol",
+  "pt": "Deus e o Diabo na Terra do Sol",
+  "title": "Deus e o Diabo na Terra do Sol"
+ },
+ "dhurandhar": {
+  "auto": "pt",
+  "film": "dhurandhar",
+  "pt": "Dhurandhar",
+  "title": "Dhurandhar"
+ },
+ "dhurandhar-the-revenge": {
+  "auto": "original",
+  "film": "dhurandhar-the-revenge",
+  "pt": "Dhurandhar: The Revenge",
+  "title": "Dhurandhar: The Revenge"
+ },
+ "dia-d-sob-pressao": {
+  "auto": "pt",
+  "film": "dia-d-sob-pressao",
+  "pt": "Dia D: Sob Pressão",
+  "title": "Dia D: Sob Pressão"
+ },
+ "diario-dum-paroco-de-aldeia": {
+  "auto": "pt",
+  "film": "diario-dum-paroco-de-aldeia",
+  "pt": "Diário dum Pároco de Aldeia",
+  "title": "Diário dum Pároco de Aldeia"
+ },
+ "dias-selvagens": {
+  "auto": "pt",
+  "film": "dias-selvagens",
+  "pt": "Dias Selvagens",
+  "title": "Dias Selvagens"
+ },
+ "difamacao": {
+  "auto": "pt",
+  "film": "difamacao",
+  "pt": "Difamação",
+  "title": "Difamação"
+ },
+ "digger": {
+  "auto": "original",
+  "film": "digger",
+  "pt": "Digger",
+  "title": "Digger"
+ },
+ "disparem-sobre-o-pianista": {
+  "auto": "pt",
+  "film": "disparem-sobre-o-pianista",
+  "pt": "Disparem Sobre o Pianista",
+  "title": "Disparem Sobre o Pianista"
+ },
+ "disponivel-para-amar": {
+  "auto": "pt",
+  "film": "disponivel-para-amar",
+  "pt": "Disponível Para Amar",
+  "title": "Disponível Para Amar"
+ },
+ "divina-comedia": {
+  "auto": "pt",
+  "film": "divina-comedia",
+  "pt": "Divina Comédia",
+  "title": "Divina Comédia"
+ },
+ "dj-ahmet": {
+  "auto": "pt",
+  "film": "dj-ahmet",
+  "pt": "DJ Ahmet",
+  "title": "DJ Ahmet"
+ },
+ "documenteur": {
+  "auto": "pt",
+  "film": "documenteur",
+  "pt": "Documenteur",
+  "title": "Documenteur"
+ },
+ "dois-procuradores": {
+  "auto": "pt",
+  "film": "dois-procuradores",
+  "pt": "Dois Procuradores",
+  "title": "Dois Procuradores"
+ },
+ "doze-homens-em-furia": {
+  "auto": "pt",
+  "film": "doze-homens-em-furia",
+  "pt": "Doze Homens em Fúria",
+  "title": "Doze Homens em Fúria"
+ },
+ "dracula": {
+  "auto": "original",
+  "film": "dracula",
+  "pt": "Drácula",
+  "title": "Dracula"
+ },
+ "drive-my-car": {
+  "auto": "pt",
+  "film": "drive-my-car",
+  "pt": "Drive My Car",
+  "title": "Drive My Car"
+ },
+ "duas-estacoes-dois-desconhecidos": {
+  "auto": "pt",
+  "film": "duas-estacoes-dois-desconhecidos",
+  "pt": "Duas Estações, Dois Desconhecidos",
+  "title": "Duas Estações, Dois Desconhecidos"
+ },
+ "duas-horas-na-vida-de-uma-mulher": {
+  "auto": "pt",
+  "film": "duas-horas-na-vida-de-uma-mulher",
+  "pt": "Duas Horas Na Vida De Uma Mulher",
+  "title": "Duas Horas Na Vida De Uma Mulher"
+ },
+ "duas-vezes-joao-liberada": {
+  "auto": "nacional",
+  "film": "duas-vezes-joao-liberada",
+  "pt": "Duas Vezes João Liberada",
+  "title": "Duas Vezes João Liberada"
+ },
  "ebenezer-um-conto-de-natal": {
   "film": "ebenezer",
   "pt": "Ebenezer - Um Conto de Natal",
@@ -119,10 +1133,160 @@
   "pt": "Eetha",
   "title": "Eetha"
  },
+ "ela-olhava-sem-nada-ver": {
+  "auto": "pt",
+  "film": "ela-olhava-sem-nada-ver",
+  "pt": "Ela Olhava Sem Nada Ver",
+  "title": "Ela Olhava Sem Nada Ver"
+ },
+ "eles-matam-te": {
+  "auto": "pt",
+  "film": "eles-matam-te",
+  "pt": "Eles Matam-te",
+  "title": "Eles Matam-te"
+ },
+ "elisa": {
+  "auto": "pt",
+  "film": "elisa",
+  "pt": "Elisa",
+  "title": "Elisa"
+ },
+ "em-zona-cinzenta": {
+  "auto": "pt",
+  "film": "em-zona-cinzenta",
+  "pt": "Em Zona Cinzenta",
+  "title": "Em Zona Cinzenta"
+ },
+ "embriagado-de-amor": {
+  "auto": "pt",
+  "film": "embriagado-de-amor",
+  "pt": "Embriagado de Amor",
+  "title": "Embriagado de Amor"
+ },
+ "enterramos-os-mortos": {
+  "auto": "pt",
+  "film": "enterramos-os-mortos",
+  "pt": "Enterramos os Mortos",
+  "title": "Enterramos os Mortos"
+ },
+ "entroncamento": {
+  "auto": "nacional",
+  "film": "entroncamento",
+  "pt": "Entroncamento",
+  "title": "Entroncamento"
+ },
+ "epic-elvis-presley-in-concert": {
+  "auto": "original",
+  "film": "epic-elvis-presley-in-concert",
+  "pt": "EPiC: Elvis Presley in Concert",
+  "title": "EPiC: Elvis Presley in Concert"
+ },
+ "era-uma-vez-na-america": {
+  "auto": "pt",
+  "film": "era-uma-vez-na-america",
+  "pt": "Era Uma Vez Na América",
+  "title": "Era Uma Vez Na América"
+ },
+ "errando-pelo-caminho": {
+  "auto": "pt",
+  "film": "errando-pelo-caminho",
+  "pt": "Errando pelo Caminho",
+  "title": "Errando pelo Caminho"
+ },
+ "escapadelas": {
+  "auto": "pt",
+  "film": "escapadelas",
+  "pt": "Escapadelas",
+  "title": "Escapadelas"
+ },
+ "estrada-perdida": {
+  "auto": "pt",
+  "film": "estrada-perdida",
+  "pt": "Estrada Perdida",
+  "title": "Estrada Perdida"
+ },
+ "estrelas-vagas-de-ursa-sandra": {
+  "auto": "pt",
+  "film": "estrelas-vagas-de-ursa-sandra",
+  "pt": "Estrelas Vagas de Ursa Sandra",
+  "title": "Estrelas Vagas de Ursa Sandra"
+ },
+ "eternity-para-sempre": {
+  "auto": "pt",
+  "film": "eternity-para-sempre",
+  "pt": "Eternity - Para Sempre",
+  "title": "Eternity - Para Sempre"
+ },
+ "eu-sou-cuba": {
+  "auto": "pt",
+  "film": "eu-sou-cuba",
+  "pt": "Eu Sou Cuba",
+  "title": "Eu Sou Cuba"
+ },
+ "eu-sou-martin-parr": {
+  "auto": "pt",
+  "film": "eu-sou-martin-parr",
+  "pt": "Eu Sou Martin Parr",
+  "title": "Eu Sou Martin Parr"
+ },
  "eu-sou-rocky": {
   "film": "i-play-rocky",
   "pt": "Eu Sou Rocky",
   "title": "I Play Rocky"
+ },
+ "eva": {
+  "auto": "pt",
+  "film": "eva",
+  "pt": "Eva",
+  "title": "Eva"
+ },
+ "evil-dead-burn": {
+  "auto": "original",
+  "film": "evil-dead-burn",
+  "pt": "Evil Dead Burn",
+  "title": "Evil Dead Burn"
+ },
+ "exist-8": {
+  "auto": "pt",
+  "film": "exist-8",
+  "pt": "Exist 8",
+  "title": "Exist 8"
+ },
+ "explode-sao-paulo-gil": {
+  "auto": "pt",
+  "film": "explode-sao-paulo-gil",
+  "pt": "Explode São Paulo, Gil",
+  "title": "Explode São Paulo, Gil"
+ },
+ "fackham-hall": {
+  "auto": "pt",
+  "film": "fackham-hall",
+  "pt": "Fackham Hall",
+  "title": "Fackham Hall"
+ },
+ "falta-muito-para-amanha": {
+  "auto": "pt",
+  "film": "falta-muito-para-amanha",
+  "pt": "Falta Muito Para Amanhã",
+  "title": "Falta Muito Para Amanhã"
+ },
+ "familia-a-forca": {
+  "auto": "pt",
+  "film": "familia-a-forca",
+  "pt": "Família à Força",
+  "title": "Família à Força"
+ },
+ "familia-de-aluguer": {
+  "auto": "pt",
+  "film": "familia-de-aluguer",
+  "pt": "Família de Aluguer",
+  "title": "Família de Aluguer"
+ },
+ "fanny-e-alexandre": {
+  "auto": "pt",
+  "film": "fanny-e-alexandre",
+  "pt": "Fanny e Alexandre",
+  "title": "Fanny e Alexandre"
  },
  "fatherland": {
   "auto": "original",
@@ -130,11 +1294,125 @@
   "pt": "Fatherland",
   "title": "Fatherland"
  },
+ "felizes-juntos": {
+  "auto": "pt",
+  "film": "felizes-juntos",
+  "pt": "Felizes Juntos",
+  "title": "Felizes Juntos"
+ },
+ "filho-de-ninguem": {
+  "auto": "pt",
+  "film": "filho-de-ninguem",
+  "pt": "Filho de Ninguém",
+  "title": "Filho de Ninguém"
+ },
+ "fim-de-semana-no-ascensor": {
+  "auto": "pt",
+  "film": "fim-de-semana-no-ascensor",
+  "pt": "Fim-de-Semana no Ascensor",
+  "title": "Fim-de-Semana no Ascensor"
+ },
+ "finalmente-domingo": {
+  "auto": "pt",
+  "film": "finalmente-domingo",
+  "pt": "Finalmente Domingo",
+  "title": "Finalmente Domingo"
+ },
+ "finnik-criaturas-magicas": {
+  "auto": "pt",
+  "film": "finnik-criaturas-magicas",
+  "pt": "Finnik: Criaturas Mágicas",
+  "title": "Finnik: Criaturas Mágicas"
+ },
+ "five-nights-at-freddy-s-2": {
+  "auto": "original",
+  "film": "five-nights-at-freddy-s-2",
+  "pt": "Five Nights at Freddy's 2",
+  "title": "Five Nights at Freddy's 2"
+ },
  "floresta-magica": {
   "auto": "pt",
   "film": "floresta-magica",
   "pt": "Floresta Mágica",
   "title": "Floresta Mágica"
+ },
+ "fogo-do-vento": {
+  "auto": "nacional",
+  "film": "fogo-do-vento",
+  "pt": "Fogo do Vento",
+  "title": "Fogo do Vento"
+ },
+ "foi-so-um-acidente": {
+  "auto": "pt",
+  "film": "foi-so-um-acidente",
+  "pt": "Foi Só Um Acidente",
+  "title": "Foi Só Um Acidente"
+ },
+ "frankie-e-os-monstros": {
+  "auto": "pt",
+  "film": "frankie-e-os-monstros",
+  "pt": "Frankie e os Monstros",
+  "title": "Frankie e os Monstros"
+ },
+ "franz": {
+  "auto": "pt",
+  "film": "franz",
+  "pt": "Franz",
+  "title": "Franz"
+ },
+ "frenzy-perigo-na-noite": {
+  "auto": "pt",
+  "film": "frenzy-perigo-na-noite",
+  "pt": "Frenzy - Perigo na Noite",
+  "title": "Frenzy - Perigo na Noite"
+ },
+ "fuck-the-polis": {
+  "auto": "pt",
+  "film": "fuck-the-polis",
+  "pt": "Fuck the Polis",
+  "title": "Fuck the Polis"
+ },
+ "fuori": {
+  "auto": "pt",
+  "film": "fuori",
+  "pt": "Fuori",
+  "title": "Fuori"
+ },
+ "fuze-explosao-iminente": {
+  "auto": "pt",
+  "film": "fuze-explosao-iminente",
+  "pt": "Fuze - Explosão Iminente",
+  "title": "Fuze - Explosão Iminente"
+ },
+ "george-michael-the-faith-tour": {
+  "auto": "pt",
+  "film": "george-michael-the-faith-tour",
+  "pt": "George Michael: The Faith Tour",
+  "title": "George Michael: The Faith Tour"
+ },
+ "george-washington": {
+  "auto": "pt",
+  "film": "george-washington",
+  "pt": "George Washington",
+  "title": "George Washington"
+ },
+ "ghost-2-big-to-rig": {
+  "auto": "pt",
+  "film": "ghost-2-big-to-rig",
+  "pt": "GHOST: 2 Big to Rig",
+  "title": "GHOST: 2 Big to Rig"
+ },
+ "gigante": {
+  "auto": "pt",
+  "film": "gigante",
+  "pt": "Gigante",
+  "title": "Gigante"
+ },
+ "girls-on-wire": {
+  "auto": "pt",
+  "film": "girls-on-wire",
+  "pt": "Girls on Wire",
+  "title": "Girls on Wire"
  },
  "goat-o-maior-de-todos": {
   "film": "goat",
@@ -147,10 +1425,34 @@
   "pt": "Godzilla Minus Zero",
   "title": "Godzilla Minus Zero"
  },
+ "good-boy-terapia-de-choque": {
+  "auto": "pt",
+  "film": "good-boy-terapia-de-choque",
+  "pt": "Good Boy - Terapia de Choque",
+  "title": "Good Boy - Terapia de Choque"
+ },
+ "good-luck-have-fun-don-t-die-boa-sorte-diverte-te-nao-morras": {
+  "auto": "pt",
+  "film": "good-luck-have-fun-don-t-die-boa-sorte-diverte-te-nao-morras",
+  "pt": "Good Luck, Have Fun, Don't Die - Boa Sorte, Diverte-te, Não Morras",
+  "title": "Good Luck, Have Fun, Don't Die - Boa Sorte, Diverte-te, Não Morras"
+ },
+ "greenland-um-novo-comeco": {
+  "auto": "pt",
+  "film": "greenland-um-novo-comeco",
+  "pt": "Greenland Um Novo Começo",
+  "title": "Greenland Um Novo Começo"
+ },
  "gritos-7": {
   "film": "scream-7",
   "pt": "Gritos 7",
   "title": "Scream 7"
+ },
+ "guru": {
+  "auto": "pt",
+  "film": "guru",
+  "pt": "Guru",
+  "title": "Guru"
  },
  "hamnet": {
   "auto": "pt",
@@ -158,25 +1460,421 @@
   "pt": "Hamnet",
   "title": "Hamnet"
  },
+ "harry-potter-e-a-pedra-filosofal": {
+  "auto": "pt",
+  "film": "harry-potter-e-a-pedra-filosofal",
+  "pt": "Harry Potter e a Pedra Filosofal",
+  "title": "Harry Potter e a Pedra Filosofal"
+ },
+ "havera-sangue": {
+  "auto": "pt",
+  "film": "havera-sangue",
+  "pt": "Haverá Sangue",
+  "title": "Haverá Sangue"
+ },
  "heart-of-the-beast-herois-inseparaveis": {
   "film": "heart-of-the-beast",
   "pt": "Heart of the Beast: Heróis Inseparáveis",
   "title": "Heart of the Beast"
+ },
+ "her-private-hell": {
+  "auto": "original",
+  "film": "her-private-hell",
+  "pt": "Her Private Hell",
+  "title": "Her Private Hell"
  },
  "hexe-o-reino-da-magia": {
   "film": "hexed",
   "pt": "HEXE: O Reino da Magia",
   "title": "Disney's Hexed"
  },
+ "historias-do-vale-bom": {
+  "auto": "pt",
+  "film": "historias-do-vale-bom",
+  "pt": "Histórias do Vale Bom",
+  "title": "Histórias do Vale Bom"
+ },
+ "historias-paralelas": {
+  "auto": "pt",
+  "film": "historias-paralelas",
+  "pt": "Histórias Paralelas",
+  "title": "Histórias Paralelas"
+ },
+ "hitpig-o-heroi-da-bicharada": {
+  "auto": "pt",
+  "film": "hitpig-o-heroi-da-bicharada",
+  "pt": "Hitpig: O Herói da Bicharada",
+  "title": "Hitpig: O Herói da Bicharada"
+ },
+ "hockum-a-maldicao-oculta": {
+  "auto": "pt",
+  "film": "hockum-a-maldicao-oculta",
+  "pt": "Hockum - A Maldição Oculta",
+  "title": "Hockum - A Maldição Oculta"
+ },
  "homem-aranha-um-novo-dia": {
   "film": "spider-man-bnd",
   "pt": "Homem-Aranha: Um Novo Dia",
   "title": "Spider-Man: Brand New Day"
  },
+ "hope": {
+  "auto": "original",
+  "film": "hope",
+  "pt": "Hope",
+  "title": "Hope"
+ },
+ "hot-milk": {
+  "auto": "pt",
+  "film": "hot-milk",
+  "pt": "Hot Milk",
+  "title": "Hot Milk"
+ },
+ "hungarian-rhapsody-queen-ao-vivo-em-budapeste-86": {
+  "auto": "pt",
+  "film": "hungarian-rhapsody-queen-ao-vivo-em-budapeste-86",
+  "pt": "Hungarian Rhapsody: Queen ao Vivo em Budapeste '86",
+  "title": "Hungarian Rhapsody: Queen ao Vivo em Budapeste '86"
+ },
+ "hungry-4-toneladas-de-raiva": {
+  "auto": "pt",
+  "film": "hungry-4-toneladas-de-raiva",
+  "pt": "Hungry: 4 Toneladas de Raiva",
+  "title": "Hungry: 4 Toneladas de Raiva"
+ },
+ "i-want-your-sex": {
+  "auto": "original",
+  "film": "i-want-your-sex",
+  "pt": "I Want Your Sex",
+  "title": "I Want Your Sex"
+ },
+ "ice-cream-man": {
+  "auto": "original",
+  "film": "ice-cream-man",
+  "pt": "Ice Cream Man",
+  "title": "Ice Cream Man"
+ },
+ "icefall-cacada-no-gelo": {
+  "auto": "pt",
+  "film": "icefall-cacada-no-gelo",
+  "pt": "Icefall: Caçada no Gelo",
+  "title": "Icefall: Caçada no Gelo"
+ },
+ "incendies-a-mulher-que-canta": {
+  "auto": "pt",
+  "film": "incendies-a-mulher-que-canta",
+  "pt": "Incendies - A Mulher que Canta",
+  "title": "Incendies - A Mulher que Canta"
+ },
  "insidious-o-longinquo": {
   "film": "insidious-out-of-the-further",
   "pt": "Insidious: O Longínquo",
   "title": "Insidious: Out of the Further"
+ },
+ "intriga-internacional": {
+  "auto": "pt",
+  "film": "intriga-internacional",
+  "pt": "Intriga Internacional",
+  "title": "Intriga Internacional"
+ },
+ "iracema-uma-transa-amazonica": {
+  "auto": "pt",
+  "film": "iracema-uma-transa-amazonica",
+  "pt": "Iracema: Uma Transa Amazônica",
+  "title": "Iracema: Uma Transa Amazônica"
+ },
+ "iron-lung": {
+  "auto": "original",
+  "film": "iron-lung",
+  "pt": "Iron Lung",
+  "title": "Iron Lung"
+ },
+ "iron-maiden-burning-ambition": {
+  "auto": "pt",
+  "film": "iron-maiden-burning-ambition",
+  "pt": "Iron Maiden: Burning Ambition",
+  "title": "Iron Maiden: Burning Ambition"
+ },
+ "jackass-ultimo-shot-de-loucura": {
+  "auto": "pt",
+  "film": "jackass-ultimo-shot-de-loucura",
+  "pt": "Jackass: Último Shot de Loucura",
+  "title": "Jackass: Último Shot de Loucura"
+ },
+ "je-tu-il-elle": {
+  "auto": "pt",
+  "film": "je-tu-il-elle",
+  "pt": "Je tu il elle",
+  "title": "Je tu il elle"
+ },
+ "jeanne-dielman-23-quai-du-commerce-1080-bruxelles": {
+  "auto": "pt",
+  "film": "jeanne-dielman-23-quai-du-commerce-1080-bruxelles",
+  "pt": "Jeanne Dielman, 23, quai du commerce, 1080 Bruxelles",
+  "title": "Jeanne Dielman, 23, quai du commerce, 1080 Bruxelles"
+ },
+ "jogada-de-mestre": {
+  "auto": "pt",
+  "film": "jogada-de-mestre",
+  "pt": "Jogada de Mestre",
+  "title": "Jogada de Mestre"
+ },
+ "jogos-de-prazer": {
+  "auto": "pt",
+  "film": "jogos-de-prazer",
+  "pt": "Jogos de Prazer",
+  "title": "Jogos de Prazer"
+ },
+ "johnny-guitar": {
+  "auto": "pt",
+  "film": "johnny-guitar",
+  "pt": "Johnny Guitar",
+  "title": "Johnny Guitar"
+ },
+ "jujutsu-kaisen-execucao": {
+  "auto": "pt",
+  "film": "jujutsu-kaisen-execucao",
+  "pt": "Jujutsu Kaisen: Execução",
+  "title": "Jujutsu Kaisen: Execução"
+ },
+ "jules-e-jim": {
+  "auto": "pt",
+  "film": "jules-e-jim",
+  "pt": "Jules e Jim",
+  "title": "Jules e Jim"
+ },
+ "jungle-beat-2-viagem-ao-passado": {
+  "auto": "pt",
+  "film": "jungle-beat-2-viagem-ao-passado",
+  "pt": "Jungle Beat 2: Viagem ao Passado",
+  "title": "Jungle Beat 2: Viagem ao Passado"
+ },
+ "justa": {
+  "auto": "pt",
+  "film": "justa",
+  "pt": "Justa",
+  "title": "Justa"
+ },
+ "katseye-wild-hearts": {
+  "auto": "original",
+  "film": "katseye-wild-hearts",
+  "pt": "Katseye: Wild Hearts",
+  "title": "Katseye: Wild Hearts"
+ },
+ "kill-bill-toda-a-obra-sangrenta": {
+  "auto": "pt",
+  "film": "kill-bill-toda-a-obra-sangrenta",
+  "pt": "Kill Bill: Toda a Obra Sangrenta",
+  "title": "Kill Bill: Toda a Obra Sangrenta"
+ },
+ "kontinental-25": {
+  "auto": "original",
+  "film": "kontinental-25",
+  "pt": "Kontinental '25",
+  "title": "Kontinental '25"
+ },
+ "ku-handza": {
+  "auto": "pt",
+  "film": "ku-handza",
+  "pt": "Ku Handza",
+  "title": "Ku Handza"
+ },
+ "kung-fu-master": {
+  "auto": "pt",
+  "film": "kung-fu-master",
+  "pt": "Kung-fu Master",
+  "title": "Kung-fu Master"
+ },
+ "l-aventura": {
+  "auto": "pt",
+  "film": "l-aventura",
+  "pt": "L'Aventura",
+  "title": "L'Aventura"
+ },
+ "la-grazia": {
+  "auto": "original",
+  "film": "la-grazia",
+  "pt": "La Grazia",
+  "title": "La grazia"
+ },
+ "la-pointe-courte": {
+  "auto": "pt",
+  "film": "la-pointe-courte",
+  "pt": "La Pointe-Courte",
+  "title": "La Pointe-Courte"
+ },
+ "la-vie-de-maria-manuela": {
+  "auto": "pt",
+  "film": "la-vie-de-maria-manuela",
+  "pt": "La Vie de Maria Manuela",
+  "title": "La Vie de Maria Manuela"
+ },
+ "ladroes-da-treta": {
+  "auto": "pt",
+  "film": "ladroes-da-treta",
+  "pt": "Ladrões da Treta",
+  "title": "Ladrões da Treta"
+ },
+ "lagrimas-e-suspiros": {
+  "auto": "pt",
+  "film": "lagrimas-e-suspiros",
+  "pt": "Lágrimas e Suspiros",
+  "title": "Lágrimas e Suspiros"
+ },
+ "laguna": {
+  "auto": "pt",
+  "film": "laguna",
+  "pt": "Laguna",
+  "title": "Laguna"
+ },
+ "lawrence-da-arabia": {
+  "auto": "pt",
+  "film": "lawrence-da-arabia",
+  "pt": "Lawrence da Arábia",
+  "title": "Lawrence da Arábia"
+ },
+ "leibniz-cronica-de-uma-pintura-perdida": {
+  "auto": "pt",
+  "film": "leibniz-cronica-de-uma-pintura-perdida",
+  "pt": "Leibniz - Crónica de Uma Pintura Perdida",
+  "title": "Leibniz - Crónica de Uma Pintura Perdida"
+ },
+ "letras-roubadas": {
+  "auto": "pt",
+  "film": "letras-roubadas",
+  "pt": "Letras Roubadas",
+  "title": "Letras Roubadas"
+ },
+ "leviticus": {
+  "auto": "original",
+  "film": "leviticus",
+  "pt": "Leviticus",
+  "title": "Leviticus"
+ },
+ "licorice-pizza": {
+  "auto": "pt",
+  "film": "licorice-pizza",
+  "pt": "Licorice Pizza",
+  "title": "Licorice Pizza"
+ },
+ "lindo": {
+  "auto": "pt",
+  "film": "lindo",
+  "pt": "Lindo",
+  "title": "Lindo"
+ },
+ "linguagem-universal": {
+  "auto": "pt",
+  "film": "linguagem-universal",
+  "pt": "Linguagem Universal",
+  "title": "Linguagem Universal"
+ },
+ "linha-fantasma": {
+  "auto": "pt",
+  "film": "linha-fantasma",
+  "pt": "Linha Fantasma",
+  "title": "Linha Fantasma"
+ },
+ "little-trouble-girls": {
+  "auto": "original",
+  "film": "little-trouble-girls",
+  "pt": "Little Trouble Girls",
+  "title": "Little Trouble Girls"
+ },
+ "living-the-land-o-vento-e-imparavel": {
+  "auto": "pt",
+  "film": "living-the-land-o-vento-e-imparavel",
+  "pt": "Living the Land - O Vento é Imparável",
+  "title": "Living the Land - O Vento é Imparável"
+ },
+ "livros-restantes": {
+  "auto": "pt",
+  "film": "livros-restantes",
+  "pt": "Livros Restantes",
+  "title": "Livros Restantes"
+ },
+ "liza-minnelli-a-incrivel-e-absolutamente-verdadeira-historia": {
+  "auto": "pt",
+  "film": "liza-minnelli-a-incrivel-e-absolutamente-verdadeira-historia",
+  "pt": "Liza Minnelli: A Incrível e Absolutamente Verdadeira História",
+  "title": "Liza Minnelli: A Incrível e Absolutamente Verdadeira História"
+ },
+ "louca-mente": {
+  "auto": "pt",
+  "film": "louca-mente",
+  "pt": "Louca-Mente",
+  "title": "Louca-Mente"
+ },
+ "lubo": {
+  "auto": "pt",
+  "film": "lubo",
+  "pt": "Lubo",
+  "title": "Lubo"
+ },
+ "m-butterfly": {
+  "auto": "pt",
+  "film": "m-butterfly",
+  "pt": "M. Butterfly",
+  "title": "M. Butterfly"
+ },
+ "magalhaes": {
+  "auto": "nacional",
+  "film": "magalhaes",
+  "pt": "Magalhães",
+  "title": "Magalhães"
+ },
+ "magia-e-seducao-segredos-de-familia": {
+  "auto": "pt",
+  "film": "magia-e-seducao-segredos-de-familia",
+  "pt": "Magia e Sedução: Segredos de Família",
+  "title": "Magia e Sedução: Segredos de Família"
+ },
+ "magnolia": {
+  "auto": "pt",
+  "film": "magnolia",
+  "pt": "Magnolia",
+  "title": "Magnolia"
+ },
+ "mais-forte-do-que-eu": {
+  "auto": "pt",
+  "film": "mais-forte-do-que-eu",
+  "pt": "Mais Forte do Que Eu",
+  "title": "Mais Forte do Que Eu"
+ },
+ "mais-uma-epoca-de-caca": {
+  "auto": "pt",
+  "film": "mais-uma-epoca-de-caca",
+  "pt": "Mais Uma Época de Caça",
+  "title": "Mais Uma Época de Caça"
+ },
+ "marama": {
+  "auto": "original",
+  "film": "marama",
+  "pt": "Mãrama",
+  "title": "Mārama"
+ },
+ "marcel-et-monsieur-pagnol": {
+  "auto": "pt",
+  "film": "marcel-et-monsieur-pagnol",
+  "pt": "Marcel et Monsieur Pagnol",
+  "title": "Marcel et Monsieur Pagnol"
+ },
+ "maria-vitoria": {
+  "auto": "nacional",
+  "film": "maria-vitoria",
+  "pt": "Maria Vitória",
+  "title": "Maria Vitória"
+ },
+ "marnie": {
+  "auto": "pt",
+  "film": "marnie",
+  "pt": "Marnie",
+  "title": "Marnie"
+ },
+ "marsupilami": {
+  "auto": "pt",
+  "film": "marsupilami",
+  "pt": "Marsupilami",
+  "title": "Marsupilami"
  },
  "marty-supreme": {
   "auto": "pt",
@@ -184,11 +1882,71 @@
   "pt": "Marty Supreme",
   "title": "Marty Supreme"
  },
+ "masters-of-the-universe": {
+  "auto": "original",
+  "film": "masters-of-the-universe",
+  "pt": "Masters of the Universe",
+  "title": "Masters of the Universe"
+ },
+ "mata-te-amor": {
+  "auto": "pt",
+  "film": "mata-te-amor",
+  "pt": "Mata-te, Amor",
+  "title": "Mata-te, Amor"
+ },
+ "mektoub-meu-amor-canto-segundo": {
+  "auto": "pt",
+  "film": "mektoub-meu-amor-canto-segundo",
+  "pt": "Mektoub, Meu Amor: Canto Segundo",
+  "title": "Mektoub, Meu Amor: Canto Segundo"
+ },
+ "melania": {
+  "auto": "original",
+  "film": "melania",
+  "pt": "Melania",
+  "title": "Melania"
+ },
  "memoria-de-rapariga": {
   "auto": "pt",
   "film": "memoria-de-rapariga",
   "pt": "Memória de Rapariga",
   "title": "Memória de Rapariga"
+ },
+ "memorias-do-carcere": {
+  "auto": "nacional",
+  "film": "memorias-do-carcere",
+  "pt": "Memórias do Cárcere",
+  "title": "Memórias do Cárcere"
+ },
+ "memorias-do-teatro-da-cornucopia": {
+  "auto": "pt",
+  "film": "memorias-do-teatro-da-cornucopia",
+  "pt": "Memórias do Teatro da Cornucópia",
+  "title": "Memórias do Teatro da Cornucópia"
+ },
+ "mentira": {
+  "auto": "pt",
+  "film": "mentira",
+  "pt": "Mentira",
+  "title": "Mentira"
+ },
+ "mercy-prova-de-culpa": {
+  "auto": "pt",
+  "film": "mercy-prova-de-culpa",
+  "pt": "Mercy: Prova de Culpa",
+  "title": "Mercy: Prova de Culpa"
+ },
+ "mestres-da-ilusao-nada-e-o-que-parece": {
+  "auto": "pt",
+  "film": "mestres-da-ilusao-nada-e-o-que-parece",
+  "pt": "Mestres da Ilusão: Nada é o Que Parece",
+  "title": "Mestres da Ilusão: Nada é o Que Parece"
+ },
+ "meu-semba": {
+  "auto": "pt",
+  "film": "meu-semba",
+  "pt": "Meu Semba",
+  "title": "Meu Semba"
  },
  "michael": {
   "auto": "pt",
@@ -201,20 +1959,284 @@
   "pt": "Mínimos e Monstros",
   "title": "Minions & Monsters"
  },
+ "miroirs-no-3": {
+  "auto": "original",
+  "film": "miroirs-no-3",
+  "pt": "Miroirs No. 3",
+  "title": "Miroirs No. 3"
+ },
+ "mirzapur": {
+  "auto": "pt",
+  "film": "mirzapur",
+  "pt": "Mirzapur",
+  "title": "Mirzapur"
+ },
+ "mogwai-se-as-estrelas-tivessem-som": {
+  "auto": "pt",
+  "film": "mogwai-se-as-estrelas-tivessem-som",
+  "pt": "Mogwai: Se as Estrelas Tivessem Som",
+  "title": "Mogwai: Se as Estrelas Tivessem Som"
+ },
+ "morangos-silvestres": {
+  "auto": "pt",
+  "film": "morangos-silvestres",
+  "pt": "Morangos Silvestres",
+  "title": "Morangos Silvestres"
+ },
+ "mortal-kombat-ii": {
+  "auto": "original",
+  "film": "mortal-kombat-ii",
+  "pt": "Mortal Kombat II",
+  "title": "Mortal Kombat II"
+ },
+ "morte-e-vida-madalena": {
+  "auto": "pt",
+  "film": "morte-e-vida-madalena",
+  "pt": "Morte e Vida Madalena",
+  "title": "Morte e Vida Madalena"
+ },
+ "morte-em-veneza": {
+  "auto": "pt",
+  "film": "morte-em-veneza",
+  "pt": "Morte em Veneza",
+  "title": "Morte em Veneza"
+ },
+ "mother-mary": {
+  "auto": "original",
+  "film": "mother-mary",
+  "pt": "Mother Mary",
+  "title": "Mother Mary"
+ },
+ "motor-city-sede-de-vinganca": {
+  "auto": "pt",
+  "film": "motor-city-sede-de-vinganca",
+  "pt": "Motor City - Sede de Vingança",
+  "title": "Motor City - Sede de Vingança"
+ },
+ "mr-nobody-contra-putin": {
+  "auto": "pt",
+  "film": "mr-nobody-contra-putin",
+  "pt": "Mr. Nobody Contra Putin",
+  "title": "Mr. Nobody Contra Putin"
+ },
+ "mulholland-drive": {
+  "auto": "pt",
+  "film": "mulholland-drive",
+  "pt": "Mulholland Drive",
+  "title": "Mulholland Drive"
+ },
+ "mumbo-jumbo": {
+  "auto": "pt",
+  "film": "mumbo-jumbo",
+  "pt": "Mumbo Jumbo",
+  "title": "Mumbo Jumbo"
+ },
  "mutiny-codigo-vinganca": {
   "film": "mutiny",
   "pt": "Mutiny - Código Vingança",
   "title": "Mutiny"
+ },
+ "my-way-a-historia-de-uma-cancao": {
+  "auto": "pt",
+  "film": "my-way-a-historia-de-uma-cancao",
+  "pt": "My Way - A História de Uma Canção",
+  "title": "My Way - A História de Uma Canção"
+ },
+ "na-companhia-das-estrelas": {
+  "auto": "pt",
+  "film": "na-companhia-das-estrelas",
+  "pt": "Na Companhia das Estrelas",
+  "title": "Na Companhia das Estrelas"
+ },
+ "na-terra-dos-nossos-irmaos": {
+  "auto": "pt",
+  "film": "na-terra-dos-nossos-irmaos",
+  "pt": "Na Terra dos Nossos Irmãos",
+  "title": "Na Terra dos Nossos Irmãos"
+ },
+ "nao-sou-nada-the-nothingness-club": {
+  "auto": "pt",
+  "film": "nao-sou-nada-the-nothingness-club",
+  "pt": "Não Sou Nada - The Nothingness Club",
+  "title": "Não Sou Nada - The Nothingness Club"
+ },
+ "natal-amargo": {
+  "auto": "pt",
+  "film": "natal-amargo",
+  "pt": "Natal Amargo",
+  "title": "Natal Amargo"
+ },
+ "naza": {
+  "auto": "original",
+  "film": "naza",
+  "pt": "Naza",
+  "title": "Naza"
+ },
+ "neste-quarto-carminho": {
+  "auto": "nacional",
+  "film": "neste-quarto-carminho",
+  "pt": "Neste Quarto - Carminho",
+  "title": "Neste Quarto - Carminho"
+ },
+ "nico-salva-o-natal": {
+  "auto": "pt",
+  "film": "nico-salva-o-natal",
+  "pt": "Nico Salva O Natal",
+  "title": "Nico Salva O Natal"
+ },
+ "nimrods-a-green-day-comedy": {
+  "auto": "pt",
+  "film": "nimrods-a-green-day-comedy",
+  "pt": "Nimrods: A Green Day Comedy",
+  "title": "Nimrods: A Green Day Comedy"
+ },
+ "nino": {
+  "auto": "pt",
+  "film": "nino",
+  "pt": "Nino",
+  "title": "Nino"
+ },
+ "ninotchka": {
+  "auto": "pt",
+  "film": "ninotchka",
+  "pt": "Ninotchka",
+  "title": "Ninotchka"
+ },
+ "no-coracao-da-escuridao": {
+  "auto": "pt",
+  "film": "no-coracao-da-escuridao",
+  "pt": "No Coração da Escuridão",
+  "title": "No Coração da Escuridão"
+ },
+ "no-other-land": {
+  "auto": "pt",
+  "film": "no-other-land",
+  "pt": "No Other Land",
+  "title": "No Other Land"
+ },
+ "noite-de-estreia": {
+  "auto": "pt",
+  "film": "noite-de-estreia",
+  "pt": "Noite de Estreia",
+  "title": "Noite de Estreia"
+ },
+ "noite-e-dia": {
+  "auto": "pt",
+  "film": "noite-e-dia",
+  "pt": "Noite e Dia",
+  "title": "Noite e Dia"
+ },
+ "noite-escura": {
+  "auto": "pt",
+  "film": "noite-escura",
+  "pt": "Noite Escura",
+  "title": "Noite Escura"
  },
  "noite-violenta-2": {
   "film": "violent-night-2",
   "pt": "Noite Violenta 2",
   "title": "Violent Night 2"
  },
+ "noites-brancas": {
+  "auto": "pt",
+  "film": "noites-brancas",
+  "pt": "Noites Brancas",
+  "title": "Noites Brancas"
+ },
+ "normal": {
+  "auto": "original",
+  "film": "normal",
+  "pt": "Normal",
+  "title": "Normal"
+ },
+ "nossa-terra": {
+  "auto": "pt",
+  "film": "nossa-terra",
+  "pt": "Nossa Terra",
+  "title": "Nossa Terra"
+ },
+ "nouvelle-vague": {
+  "auto": "pt",
+  "film": "nouvelle-vague",
+  "pt": "Nouvelle Vague",
+  "title": "Nouvelle Vague"
+ },
+ "nova-78": {
+  "auto": "pt",
+  "film": "nova-78",
+  "pt": "Nova'78",
+  "title": "Nova'78"
+ },
+ "nuremberga": {
+  "auto": "pt",
+  "film": "nuremberga",
+  "pt": "Nuremberga",
+  "title": "Nuremberga"
+ },
+ "o-acidente-com-o-piano": {
+  "auto": "pt",
+  "film": "o-acidente-com-o-piano",
+  "pt": "O Acidente com o Piano",
+  "title": "O Acidente com o Piano"
+ },
+ "o-agente-secreto": {
+  "auto": "pt",
+  "film": "o-agente-secreto",
+  "pt": "O Agente Secreto",
+  "title": "O Agente Secreto"
+ },
+ "o-amor-que-perdura": {
+  "auto": "pt",
+  "film": "o-amor-que-perdura",
+  "pt": "O Amor que Perdura",
+  "title": "O Amor que Perdura"
+ },
+ "o-anjo": {
+  "auto": "pt",
+  "film": "o-anjo",
+  "pt": "O Anjo",
+  "title": "O Anjo"
+ },
+ "o-barqueiro": {
+  "auto": "nacional",
+  "film": "o-barqueiro",
+  "pt": "O Barqueiro",
+  "title": "O Barqueiro"
+ },
+ "o-bolo-do-presidente": {
+  "auto": "pt",
+  "film": "o-bolo-do-presidente",
+  "pt": "O Bolo do Presidente",
+  "title": "O Bolo do Presidente"
+ },
+ "o-canto-das-arvores-esquecidas": {
+  "auto": "pt",
+  "film": "o-canto-das-arvores-esquecidas",
+  "pt": "O Canto das Árvores Esquecidas",
+  "title": "O Canto das Árvores Esquecidas"
+ },
+ "o-caso-dos-estrangeiros": {
+  "auto": "pt",
+  "film": "o-caso-dos-estrangeiros",
+  "pt": "O Caso dos Estrangeiros",
+  "title": "O Caso dos Estrangeiros"
+ },
+ "o-castelo": {
+  "auto": "pt",
+  "film": "o-castelo",
+  "pt": "O Castelo",
+  "title": "O Castelo"
+ },
  "o-convite": {
   "film": "the-invite",
   "pt": "O Convite",
   "title": "The Invite"
+ },
+ "o-desprezo": {
+  "auto": "pt",
+  "film": "o-desprezo",
+  "pt": "O Desprezo",
+  "title": "O Desprezo"
  },
  "o-dia-da-revelacao": {
   "film": "disclosure-day",
@@ -231,15 +2253,165 @@
   "pt": "O Drama",
   "title": "The Drama"
  },
+ "o-espelho": {
+  "auto": "pt",
+  "film": "o-espelho",
+  "pt": "O Espelho",
+  "title": "O Espelho"
+ },
+ "o-estrangeiro": {
+  "auto": "pt",
+  "film": "o-estrangeiro",
+  "pt": "O Estrangeiro",
+  "title": "O Estrangeiro"
+ },
+ "o-fabuloso-destino-de-amelie": {
+  "auto": "pt",
+  "film": "o-fabuloso-destino-de-amelie",
+  "pt": "O Fabuloso Destino de Amélie",
+  "title": "O Fabuloso Destino de Amélie"
+ },
+ "o-falso-culpado": {
+  "auto": "pt",
+  "film": "o-falso-culpado",
+  "pt": "O Falso Culpado",
+  "title": "O Falso Culpado"
+ },
+ "o-fantasma-da-opera": {
+  "auto": "pt",
+  "film": "o-fantasma-da-opera",
+  "pt": "O Fantasma da Ópera",
+  "title": "O Fantasma da Ópera"
+ },
+ "o-filho-do-carpinteiro": {
+  "auto": "pt",
+  "film": "o-filho-do-carpinteiro",
+  "pt": "O Filho do Carpinteiro",
+  "title": "O Filho do Carpinteiro"
+ },
+ "o-fim-de-oak-street": {
+  "auto": "pt",
+  "film": "o-fim-de-oak-street",
+  "pt": "O Fim de Oak Street",
+  "title": "O Fim de Oak Street"
+ },
+ "o-fisico-ii": {
+  "auto": "pt",
+  "film": "o-fisico-ii",
+  "pt": "O Físico II",
+  "title": "O Físico II"
+ },
  "o-gato-do-chapeu": {
   "film": "the-cat-in-the-hat",
   "pt": "O Gato do Chapéu",
   "title": "The Cat in the Hat"
  },
+ "o-homem-mais-sortudo-da-america": {
+  "auto": "pt",
+  "film": "o-homem-mais-sortudo-da-america",
+  "pt": "O Homem Mais Sortudo da América",
+  "title": "O Homem Mais Sortudo da América"
+ },
+ "o-homem-na-pele-da-serpente": {
+  "auto": "pt",
+  "film": "o-homem-na-pele-da-serpente",
+  "pt": "O Homem na Pele da Serpente",
+  "title": "O Homem na Pele da Serpente"
+ },
+ "o-homem-que-gostava-das-mulheres": {
+  "auto": "pt",
+  "film": "o-homem-que-gostava-das-mulheres",
+  "pt": "O Homem que Gostava das Mulheres",
+  "title": "O Homem que Gostava das Mulheres"
+ },
+ "o-idiota-sentimental": {
+  "auto": "pt",
+  "film": "o-idiota-sentimental",
+  "pt": "O Idiota Sentimental",
+  "title": "O Idiota Sentimental"
+ },
+ "o-intruso": {
+  "auto": "pt",
+  "film": "o-intruso",
+  "pt": "O Intruso",
+  "title": "O Intruso"
+ },
+ "o-jacare": {
+  "auto": "nacional",
+  "film": "o-jacare",
+  "pt": "O Jacaré",
+  "title": "O Jacaré"
+ },
+ "o-leopardo": {
+  "auto": "pt",
+  "film": "o-leopardo",
+  "pt": "O Leopardo",
+  "title": "O Leopardo"
+ },
+ "o-lugar-dos-sonhos": {
+  "auto": "nacional",
+  "film": "o-lugar-dos-sonhos",
+  "pt": "O Lugar dos Sonhos",
+  "title": "O Lugar dos Sonhos"
+ },
+ "o-mago-do-kremlin": {
+  "auto": "pt",
+  "film": "o-mago-do-kremlin",
+  "pt": "O Mago do Kremlin",
+  "title": "O Mago do Kremlin"
+ },
+ "o-meu-amigo-e-ninja-3": {
+  "auto": "pt",
+  "film": "o-meu-amigo-e-ninja-3",
+  "pt": "O Meu Amigo é Ninja 3",
+  "title": "O Meu Amigo é Ninja 3"
+ },
+ "o-meu-pais-imaginario": {
+  "auto": "pt",
+  "film": "o-meu-pais-imaginario",
+  "pt": "O Meu País Imaginário",
+  "title": "O Meu País Imaginário"
+ },
+ "o-misterioso-olhar-do-flamingo": {
+  "auto": "pt",
+  "film": "o-misterioso-olhar-do-flamingo",
+  "pt": "O Misterioso Olhar do Flamingo",
+  "title": "O Misterioso Olhar do Flamingo"
+ },
  "o-monte-dos-vendavais": {
   "film": "wuthering-heights",
   "pt": "O Monte dos Vendavais",
   "title": "Wuthering Heights"
+ },
+ "o-padrinho": {
+  "auto": "pt",
+  "film": "o-padrinho",
+  "pt": "O Padrinho",
+  "title": "O Padrinho"
+ },
+ "o-padrinho-parte-ii": {
+  "auto": "pt",
+  "film": "o-padrinho-parte-ii",
+  "pt": "O Padrinho: Parte II",
+  "title": "O Padrinho: Parte II"
+ },
+ "o-pantano": {
+  "auto": "pt",
+  "film": "o-pantano",
+  "pt": "O Pântano",
+  "title": "O Pântano"
+ },
+ "o-passageiro-do-inferno": {
+  "auto": "pt",
+  "film": "o-passageiro-do-inferno",
+  "pt": "O Passageiro do Inferno",
+  "title": "O Passageiro do Inferno"
+ },
+ "o-pecado-mora-ao-lado": {
+  "auto": "pt",
+  "film": "o-pecado-mora-ao-lado",
+  "pt": "O Pecado Mora ao Lado",
+  "title": "O Pecado Mora ao Lado"
  },
  "o-pecado-mora-em-cima": {
   "auto": "pt",
@@ -247,30 +2419,354 @@
   "pt": "O Pecado Mora em Cima",
   "title": "O Pecado Mora em Cima"
  },
+ "o-poder-da-mudanca": {
+  "auto": "pt",
+  "film": "o-poder-da-mudanca",
+  "pt": "O Poder da Mudança",
+  "title": "O Poder da Mudança"
+ },
+ "o-professor-de-ingles": {
+  "auto": "pt",
+  "film": "o-professor-de-ingles",
+  "pt": "O Professor de Inglês",
+  "title": "O Professor de Inglês"
+ },
+ "o-que-e-o-amor": {
+  "auto": "pt",
+  "film": "o-que-e-o-amor",
+  "pt": "O Que é o Amor?",
+  "title": "O Que é o Amor?"
+ },
+ "o-rapaz-da-ilha-de-amrum": {
+  "auto": "pt",
+  "film": "o-rapaz-da-ilha-de-amrum",
+  "pt": "O Rapaz da Ilha de Amrum",
+  "title": "O Rapaz da Ilha de Amrum"
+ },
+ "o-rei-da-internet": {
+  "auto": "pt",
+  "film": "o-rei-da-internet",
+  "pt": "O Rei da Internet",
+  "title": "O Rei da Internet"
+ },
+ "o-riso-e-a-faca": {
+  "auto": "pt",
+  "film": "o-riso-e-a-faca",
+  "pt": "O Riso e a Faca",
+  "title": "O Riso e a Faca"
+ },
+ "o-sabor-do-amor": {
+  "auto": "pt",
+  "film": "o-sabor-do-amor",
+  "pt": "O Sabor do Amor",
+  "title": "O Sabor do Amor"
+ },
+ "o-senhor-dos-aneis-a-irmandade-do-anel": {
+  "auto": "pt",
+  "film": "o-senhor-dos-aneis-a-irmandade-do-anel",
+  "pt": "O Senhor dos Anéis - A Irmandade do Anel",
+  "title": "O Senhor dos Anéis - A Irmandade do Anel"
+ },
+ "o-senhor-dos-aneis-as-duas-torres": {
+  "auto": "pt",
+  "film": "o-senhor-dos-aneis-as-duas-torres",
+  "pt": "O Senhor dos Anéis - As Duas Torres",
+  "title": "O Senhor dos Anéis - As Duas Torres"
+ },
+ "o-senhor-dos-aneis-o-regresso-do-rei": {
+  "auto": "pt",
+  "film": "o-senhor-dos-aneis-o-regresso-do-rei",
+  "pt": "O Senhor dos Anéis: O Regresso do Rei",
+  "title": "O Senhor dos Anéis: O Regresso do Rei"
+ },
+ "o-setimo-continente": {
+  "auto": "pt",
+  "film": "o-setimo-continente",
+  "pt": "O Sétimo Continente",
+  "title": "O Sétimo Continente"
+ },
+ "o-setimo-selo": {
+  "auto": "pt",
+  "film": "o-setimo-selo",
+  "pt": "O Sétimo Selo",
+  "title": "O Sétimo Selo"
+ },
+ "o-silencio-de-julie": {
+  "auto": "pt",
+  "film": "o-silencio-de-julie",
+  "pt": "O Silêncio de Julie",
+  "title": "O Silêncio de Julie"
+ },
+ "o-som-da-morte": {
+  "auto": "pt",
+  "film": "o-som-da-morte",
+  "pt": "O Som da Morte",
+  "title": "O Som da Morte"
+ },
+ "o-testamento-de-ann-lee": {
+  "auto": "pt",
+  "film": "o-testamento-de-ann-lee",
+  "pt": "O Testamento de Ann Lee",
+  "title": "O Testamento de Ann Lee"
+ },
+ "o-ultimo-metro": {
+  "auto": "pt",
+  "film": "o-ultimo-metro",
+  "pt": "O Último Metro",
+  "title": "O Último Metro"
+ },
+ "o-veredicto": {
+  "auto": "pt",
+  "film": "o-veredicto",
+  "pt": "O Veredicto",
+  "title": "O Veredicto"
+ },
+ "o-veredito-social": {
+  "auto": "pt",
+  "film": "o-veredito-social",
+  "pt": "O Veredito Social",
+  "title": "O Veredito Social"
+ },
+ "oasis-don-t-look-back-in-anger": {
+  "auto": "original",
+  "film": "oasis-don-t-look-back-in-anger",
+  "pt": "Oasis: Don't Look Back in Anger",
+  "title": "Oasis: Don't Look Back in Anger"
+ },
+ "obsessao": {
+  "auto": "pt",
+  "film": "obsessao",
+  "pt": "Obsessão",
+  "title": "Obsessão"
+ },
  "obsession-a-felicidade-e-relativa": {
   "film": "obsession",
   "pt": "Obsession - A Felicidade é Relativa",
   "title": "Obsession"
+ },
+ "olhar-o-sol": {
+  "auto": "pt",
+  "film": "olhar-o-sol",
+  "pt": "Olhar o Sol",
+  "title": "Olhar o Sol"
+ },
+ "onde-aterrar": {
+  "auto": "pt",
+  "film": "onde-aterrar",
+  "pt": "Onde Aterrar",
+  "title": "Onde Aterrar"
+ },
+ "ooh-la-la-2": {
+  "auto": "pt",
+  "film": "ooh-la-la-2",
+  "pt": "Ooh Lá Lá 2",
+  "title": "Ooh Lá Lá 2"
+ },
+ "operacao-teerao": {
+  "auto": "pt",
+  "film": "operacao-teerao",
+  "pt": "Operação Teerão",
+  "title": "Operação Teerão"
+ },
+ "orlando-pantera": {
+  "auto": "pt",
+  "film": "orlando-pantera",
+  "pt": "Orlando Pantera",
+  "title": "Orlando Pantera"
+ },
+ "orwell-2-2-5": {
+  "auto": "pt",
+  "film": "orwell-2-2-5",
+  "pt": "Orwell: 2+2=5",
+  "title": "Orwell: 2+2=5"
+ },
+ "os-39-degraus": {
+  "auto": "pt",
+  "film": "os-39-degraus",
+  "pt": "Os 39 Degraus",
+  "title": "Os 39 Degraus"
  },
  "os-christophers": {
   "film": "the-christophers",
   "pt": "Os Christophers",
   "title": "The Christophers"
  },
+ "os-domingos": {
+  "auto": "pt",
+  "film": "os-domingos",
+  "pt": "Os Domingos",
+  "title": "Os Domingos"
+ },
+ "os-enforcados": {
+  "auto": "nacional",
+  "film": "os-enforcados",
+  "pt": "Os Enforcados",
+  "title": "Os Enforcados"
+ },
+ "os-estranhos-capitulo-3": {
+  "auto": "pt",
+  "film": "os-estranhos-capitulo-3",
+  "pt": "Os Estranhos: Capítulo 3",
+  "title": "Os Estranhos: Capítulo 3"
+ },
+ "os-homens-preferem-as-loiras": {
+  "auto": "pt",
+  "film": "os-homens-preferem-as-loiras",
+  "pt": "Os Homens Preferem as Loiras",
+  "title": "Os Homens Preferem as Loiras"
+ },
+ "os-inadaptados": {
+  "auto": "pt",
+  "film": "os-inadaptados",
+  "pt": "Os Inadaptados",
+  "title": "Os Inadaptados"
+ },
+ "os-lendarios": {
+  "auto": "pt",
+  "film": "os-lendarios",
+  "pt": "Os Lendários",
+  "title": "Os Lendários"
+ },
+ "os-miseraveis-a-historia-de-jean-valjean": {
+  "auto": "pt",
+  "film": "os-miseraveis-a-historia-de-jean-valjean",
+  "pt": "Os Miseráveis: A História de Jean Valjean",
+  "title": "Os Miseráveis: A História de Jean Valjean"
+ },
  "os-novos-sogros-do-pior": {
   "film": "focker-in-law",
   "pt": "Os Novos Sogros do Pior",
   "title": "Focker In-Law"
+ },
+ "os-passaros": {
+  "auto": "pt",
+  "film": "os-passaros",
+  "pt": "Os Pássaros",
+  "title": "Os Pássaros"
+ },
+ "os-quatrocentos-golpes": {
+  "auto": "pt",
+  "film": "os-quatrocentos-golpes",
+  "pt": "Os quatrocentos Golpes",
+  "title": "Os quatrocentos Golpes"
+ },
+ "os-respigadores-e-a-respigadora": {
+  "auto": "pt",
+  "film": "os-respigadores-e-a-respigadora",
+  "pt": "Os Respigadores e a Respigadora",
+  "title": "Os Respigadores e a Respigadora"
+ },
+ "os-rivais-de-amziah-king": {
+  "auto": "pt",
+  "film": "os-rivais-de-amziah-king",
+  "pt": "Os Rivais de Amziah King",
+  "title": "Os Rivais de Amziah King"
+ },
+ "os-sete-samurais": {
+  "auto": "pt",
+  "film": "os-sete-samurais",
+  "pt": "Os Sete Samurais",
+  "title": "Os Sete Samurais"
+ },
+ "pai-mae-irma-irmao": {
+  "auto": "pt",
+  "film": "pai-mae-irma-irmao",
+  "pt": "Pai, Mãe, Irmã, Irmão",
+  "title": "Pai, Mãe, Irmã, Irmão"
+ },
+ "pai-nosso-os-ultimos-dias-de-salazar": {
+  "auto": "nacional",
+  "film": "pai-nosso-os-ultimos-dias-de-salazar",
+  "pt": "Pai Nosso - Os Últimos Dias de Salazar",
+  "title": "Pai Nosso - Os Últimos Dias de Salazar"
+ },
+ "palestina-36": {
+  "auto": "pt",
+  "film": "palestina-36",
+  "pt": "Palestina 36",
+  "title": "Palestina 36"
+ },
+ "paraiso": {
+  "auto": "pt",
+  "film": "paraiso",
+  "pt": "Paraíso",
+  "title": "Paraíso"
+ },
+ "parasitas": {
+  "auto": "pt",
+  "film": "parasitas",
+  "pt": "Parasitas",
+  "title": "Parasitas"
+ },
+ "paris-texas": {
+  "auto": "pt",
+  "film": "paris-texas",
+  "pt": "Paris,Texas",
+  "title": "Paris,Texas"
+ },
+ "pati-patni-aur-woh-do": {
+  "auto": "pt",
+  "film": "pati-patni-aur-woh-do",
+  "pt": "Pati Patni Aur Woh Do",
+  "title": "Pati Patni Aur Woh Do"
  },
  "patrulha-pata-o-filme-dos-dinossauros": {
   "film": "paw-patrol-the-dino-movie",
   "pt": "Patrulha Pata: O Filme dos Dinossauros",
   "title": "PAW Patrol: The Dino Movie"
  },
+ "pecadores": {
+  "auto": "pt",
+  "film": "pecadores",
+  "pt": "Pecadores",
+  "title": "Pecadores"
+ },
+ "pelo-adam": {
+  "auto": "pt",
+  "film": "pelo-adam",
+  "pt": "Pelo Adam",
+  "title": "Pelo Adam"
+ },
+ "perdidos-em-alto-mar": {
+  "auto": "pt",
+  "film": "perdidos-em-alto-mar",
+  "pt": "Perdidos em Alto Mar",
+  "title": "Perdidos em Alto Mar"
+ },
  "perdidos-no-infinito": {
   "film": "above-the-below",
   "pt": "Perdidos no Infinito",
   "title": "Above the Below"
+ },
+ "perfeitos-a-francesa": {
+  "auto": "pt",
+  "film": "perfeitos-a-francesa",
+  "pt": "Perfeitos à Francesa",
+  "title": "Perfeitos à Francesa"
+ },
+ "perseguicao-em-taipei": {
+  "auto": "pt",
+  "film": "perseguicao-em-taipei",
+  "pt": "Perseguição em Taipei",
+  "title": "Perseguição em Taipei"
+ },
+ "persepolis": {
+  "auto": "pt",
+  "film": "persepolis",
+  "pt": "Persépolis",
+  "title": "Persépolis"
+ },
+ "pillion": {
+  "auto": "original",
+  "film": "pillion",
+  "pt": "Pillion",
+  "title": "Pillion"
+ },
+ "plave-dash-quantum-leap-encore-in-cinemas": {
+  "auto": "pt",
+  "film": "plave-dash-quantum-leap-encore-in-cinemas",
+  "pt": "PLAVE [DASH: Quantum Leap] Encore in Cinemas",
+  "title": "PLAVE [DASH: Quantum Leap] Encore in Cinemas"
  },
  "playback": {
   "auto": "pt",
@@ -278,11 +2774,47 @@
   "pt": "Playback",
   "title": "Playback"
  },
+ "podia-ter-esperado-por-agosto": {
+  "auto": "pt",
+  "film": "podia-ter-esperado-por-agosto",
+  "pt": "Podia Ter Esperado por Agosto",
+  "title": "Podia Ter Esperado por Agosto"
+ },
  "por-mais-um-dia": {
   "auto": "nacional",
   "film": "por-mais-um-dia",
   "pt": "Por Mais Um Dia",
   "title": "Por Mais Um Dia"
+ },
+ "portuguese-love": {
+  "auto": "pt",
+  "film": "portuguese-love",
+  "pt": "Portuguese Love",
+  "title": "Portuguese Love"
+ },
+ "possessao": {
+  "auto": "pt",
+  "film": "possessao",
+  "pt": "Possessão",
+  "title": "Possessão"
+ },
+ "primata": {
+  "auto": "pt",
+  "film": "primata",
+  "pt": "Primata",
+  "title": "Primata"
+ },
+ "primavera-as-quatro-estacoes": {
+  "auto": "pt",
+  "film": "primavera-as-quatro-estacoes",
+  "pt": "Primavera - As Quatro Estações",
+  "title": "Primavera - As Quatro Estações"
+ },
+ "primeira-pessoa-do-plural": {
+  "auto": "nacional",
+  "film": "primeira-pessoa-do-plural",
+  "pt": "Primeira Pessoa do Plural",
+  "title": "Primeira Pessoa do Plural"
  },
  "primetime": {
   "auto": "original",
@@ -290,15 +2822,63 @@
   "pt": "Primetime",
   "title": "Primetime"
  },
+ "projecto-global": {
+  "auto": "nacional",
+  "film": "projecto-global",
+  "pt": "Projecto Global",
+  "title": "Projecto Global"
+ },
  "projeto-hail-mary": {
   "film": "project-hail-mary",
   "pt": "Projeto Hail Mary",
   "title": "Project Hail Mary"
  },
+ "psico": {
+  "auto": "pt",
+  "film": "psico",
+  "pt": "Psico",
+  "title": "Psico"
+ },
+ "psicopata-vitoriana": {
+  "auto": "pt",
+  "film": "psicopata-vitoriana",
+  "pt": "Psicopata Vitoriana",
+  "title": "Psicopata Vitoriana"
+ },
  "puella-magi-madoka-magica-o-filme-walpurgisnacht-o-regresso": {
   "film": "puella-magi-madoka-magica-the-movie-walpurgisnacht-rising",
   "pt": "Puella Magi Madoka Mágica - O Filme: Walpurgisnacht - O Regresso",
   "title": "Puella Magi Madoka Magica the Movie: Walpurgisnacht: Rising"
+ },
+ "pulp-fiction": {
+  "auto": "pt",
+  "film": "pulp-fiction",
+  "pt": "Pulp Fiction",
+  "title": "Pulp Fiction"
+ },
+ "pulp-um-filme-sobre-a-vida-a-morte-e-supermercados": {
+  "auto": "pt",
+  "film": "pulp-um-filme-sobre-a-vida-a-morte-e-supermercados",
+  "pt": "Pulp: Um Filme Sobre a Vida, a Morte e Supermercados",
+  "title": "Pulp: Um Filme Sobre a Vida, a Morte e Supermercados"
+ },
+ "quanto-mais-quente-melhor": {
+  "auto": "pt",
+  "film": "quanto-mais-quente-melhor",
+  "pt": "Quanto Mais Quente Melhor",
+  "title": "Quanto Mais Quente Melhor"
+ },
+ "queridos-pais": {
+  "auto": "pt",
+  "film": "queridos-pais",
+  "pt": "Queridos Pais",
+  "title": "Queridos Pais"
+ },
+ "rabb-da-radio-3": {
+  "auto": "pt",
+  "film": "rabb-da-radio-3",
+  "pt": "Rabb Da Radio 3",
+  "title": "Rabb Da Radio 3"
  },
  "raios-e-sombras": {
   "auto": "pt",
@@ -306,11 +2886,95 @@
   "pt": "Raios e Sombras",
   "title": "Raios e Sombras"
  },
+ "ramayana-a-ascensao-de-uma-lenda": {
+  "auto": "pt",
+  "film": "ramayana-a-ascensao-de-uma-lenda",
+  "pt": "Ramayana: A Ascensão de uma Lenda",
+  "title": "Ramayana: A Ascensão de uma Lenda"
+ },
+ "ready-or-not-2-o-ritual": {
+  "auto": "pt",
+  "film": "ready-or-not-2-o-ritual",
+  "pt": "Ready or Not 2: O Ritual",
+  "title": "Ready or Not 2: O Ritual"
+ },
+ "recordacoes-da-casa-amarela": {
+  "auto": "pt",
+  "film": "recordacoes-da-casa-amarela",
+  "pt": "Recordações da Casa Amarela",
+  "title": "Recordações da Casa Amarela"
+ },
+ "refens-na-ponte": {
+  "auto": "pt",
+  "film": "refens-na-ponte",
+  "pt": "Reféns na Ponte",
+  "title": "Reféns na Ponte"
+ },
+ "reflexo-num-diamante-morto": {
+  "auto": "pt",
+  "film": "reflexo-num-diamante-morto",
+  "pt": "Reflexo num Diamante Morto",
+  "title": "Reflexo num Diamante Morto"
+ },
+ "regresso-a-silent-hill": {
+  "auto": "pt",
+  "film": "regresso-a-silent-hill",
+  "pt": "Regresso a Silent Hill",
+  "title": "Regresso a Silent Hill"
+ },
  "resident-evil": {
   "auto": "pt",
   "film": "resident-evil",
   "pt": "Resident Evil",
   "title": "Resident Evil"
+ },
+ "riefenstahl": {
+  "auto": "pt",
+  "film": "riefenstahl",
+  "pt": "Riefenstahl",
+  "title": "Riefenstahl"
+ },
+ "rocco-e-seus-irmaos": {
+  "auto": "pt",
+  "film": "rocco-e-seus-irmaos",
+  "pt": "Rocco e seus Irmãos",
+  "title": "Rocco e seus Irmãos"
+ },
+ "romance-a-italiana": {
+  "auto": "pt",
+  "film": "romance-a-italiana",
+  "pt": "Romance à Italiana",
+  "title": "Romance à Italiana"
+ },
+ "romaria": {
+  "auto": "pt",
+  "film": "romaria",
+  "pt": "Romaria",
+  "title": "Romaria"
+ },
+ "rosebush-pruning": {
+  "auto": "original",
+  "film": "rosebush-pruning",
+  "pt": "Rosebush Pruning",
+  "title": "Rosebush Pruning"
+ },
+ "runner-corrida-pela-vida": {
+  "auto": "pt",
+  "film": "runner-corrida-pela-vida",
+  "pt": "Runner: Corrida Pela Vida",
+  "title": "Runner: Corrida Pela Vida"
+ },
+ "sacrificio": {
+  "auto": "pt",
+  "film": "sacrificio",
+  "pt": "Sacrifício",
+  "title": "Sacrifício"
+ },
+ "salo-ou-os-120-dias-de-sodoma": {
+  "auto": "pt",
+  "film": "salo-ou-os-120-dias-de-sodoma",
+  "pt": "Salò ou Os 120 Dias de Sodoma",
+  "title": "Salò ou Os 120 Dias de Sodoma"
  },
  "saltitoes": {
   "film": "hoppers",
@@ -323,25 +2987,151 @@
   "pt": "Santo António - O Casamenteiro de Lisboa",
   "title": "Santo António - O Casamenteiro de Lisboa"
  },
+ "sao-paulo-sociedade-anonima": {
+  "auto": "pt",
+  "film": "sao-paulo-sociedade-anonima",
+  "pt": "São Paulo, Sociedade Anônima",
+  "title": "São Paulo, Sociedade Anônima"
+ },
+ "savage-house": {
+  "auto": "pt",
+  "film": "savage-house",
+  "pt": "Savage House",
+  "title": "Savage House"
+ },
+ "scarlet": {
+  "auto": "original",
+  "film": "scarlet",
+  "pt": "Scarlet",
+  "title": "Scarlet"
+ },
  "scary-movie-what-s-up": {
   "film": "scary-movie",
   "pt": "Scary Movie: What's Up?",
   "title": "Scary Movie"
+ },
+ "se-eu-tivesse-pernas-dava-te-um-pontape": {
+  "auto": "pt",
+  "film": "se-eu-tivesse-pernas-dava-te-um-pontape",
+  "pt": "Se Eu Tivesse Pernas Dava-te um Pontapé",
+  "title": "Se Eu Tivesse Pernas Dava-te um Pontapé"
+ },
+ "sem-alternativa": {
+  "auto": "pt",
+  "film": "sem-alternativa",
+  "pt": "Sem Alternativa",
+  "title": "Sem Alternativa"
  },
  "sensibilidade-e-bom-senso": {
   "film": "sense-and-sensibility",
   "pt": "Sensibilidade e Bom Senso",
   "title": "Sense and Sensibility"
  },
+ "sentimento": {
+  "auto": "pt",
+  "film": "sentimento",
+  "pt": "Sentimento",
+  "title": "Sentimento"
+ },
+ "shelby-oaks": {
+  "auto": "pt",
+  "film": "shelby-oaks",
+  "pt": "Shelby Oaks",
+  "title": "Shelby Oaks"
+ },
  "shelter-sem-limites": {
   "film": "shelter",
   "pt": "Shelter - Sem Limites",
   "title": "Shelter"
  },
+ "shining": {
+  "auto": "pt",
+  "film": "shining",
+  "pt": "Shining",
+  "title": "Shining"
+ },
+ "shrek": {
+  "auto": "original",
+  "film": "shrek",
+  "pt": "Shrek",
+  "title": "Shrek"
+ },
+ "silvestre": {
+  "auto": "pt",
+  "film": "silvestre",
+  "pt": "Silvestre",
+  "title": "Silvestre"
+ },
+ "sirat": {
+  "auto": "original",
+  "film": "sirat",
+  "pt": "Sirât",
+  "title": "Sirat"
+ },
+ "so-uma-ilusao": {
+  "auto": "pt",
+  "film": "so-uma-ilusao",
+  "pt": "Só Uma Ilusão",
+  "title": "Só Uma Ilusão"
+ },
+ "soco-a-soco": {
+  "auto": "nacional",
+  "film": "soco-a-soco",
+  "pt": "Soco a Soco",
+  "title": "Soco a Soco"
+ },
+ "socorro": {
+  "auto": "pt",
+  "film": "socorro",
+  "pt": "Socorro!",
+  "title": "Socorro!"
+ },
+ "solaris": {
+  "auto": "pt",
+  "film": "solaris",
+  "pt": "Solaris",
+  "title": "Solaris"
+ },
  "soldado-fantasma": {
   "film": "ghost-soldier",
   "pt": "Soldado Fantasma",
   "title": "Ghost Soldier"
+ },
+ "song-sung-blue": {
+  "auto": "original",
+  "film": "song-sung-blue",
+  "pt": "Song Sung Blue",
+  "title": "Song Sung Blue"
+ },
+ "sonhos": {
+  "auto": "pt",
+  "film": "sonhos",
+  "pt": "Sonhos",
+  "title": "Sonhos"
+ },
+ "sophia-setembro-de-1963": {
+  "auto": "nacional",
+  "film": "sophia-setembro-de-1963",
+  "pt": "Sophia Setembro de 1963",
+  "title": "Sophia Setembro de 1963"
+ },
+ "sorry-baby": {
+  "auto": "pt",
+  "film": "sorry-baby",
+  "pt": "Sorry, Baby",
+  "title": "Sorry, Baby"
+ },
+ "spongebob-o-filme-a-procura-das-calcas-quadradas": {
+  "auto": "pt",
+  "film": "spongebob-o-filme-a-procura-das-calcas-quadradas",
+  "pt": "SpongeBob O Filme: À Procura das Calças Quadradas",
+  "title": "SpongeBob O Filme: À Procura das Calças Quadradas"
+ },
+ "stalker": {
+  "auto": "pt",
+  "film": "stalker",
+  "pt": "Stalker",
+  "title": "Stalker"
  },
  "star-wars-o-mandaloriano-e-o-grogu": {
   "film": "mandalorian-grogu",
@@ -354,10 +3144,70 @@
   "pt": "Star Wars: The Mandalorian and Grogu",
   "title": "Star Wars: The Mandalorian and Grogu"
  },
+ "stray-kids-the-dominate-experience": {
+  "auto": "original",
+  "film": "stray-kids-the-dominate-experience",
+  "pt": "Stray Kids: The dominATE Experience",
+  "title": "Stray Kids: The DominATE experience"
+ },
+ "street-fighter": {
+  "auto": "original",
+  "film": "street-fighter",
+  "pt": "Street Fighter",
+  "title": "Street Fighter"
+ },
  "super-mario-galaxy-o-filme": {
   "film": "super-mario-galaxy",
   "pt": "Super Mario Galaxy: O Filme",
   "title": "The Super Mario Galaxy Movie"
+ },
+ "supergirl": {
+  "auto": "original",
+  "film": "supergirl",
+  "pt": "Supergirl",
+  "title": "Supergirl"
+ },
+ "tad-e-a-lanterna-magica": {
+  "auto": "pt",
+  "film": "tad-e-a-lanterna-magica",
+  "pt": "Tad e a Lanterna Mágica",
+  "title": "Tad e a Lanterna Mágica"
+ },
+ "tafiti-e-os-seus-amigos": {
+  "auto": "pt",
+  "film": "tafiti-e-os-seus-amigos",
+  "pt": "Tafiti e os Seus Amigos",
+  "title": "Tafiti e os Seus Amigos"
+ },
+ "teresa-a-madre-de-calcuta": {
+  "auto": "pt",
+  "film": "teresa-a-madre-de-calcuta",
+  "pt": "Teresa - A Madre de Calcutá",
+  "title": "Teresa - A Madre de Calcutá"
+ },
+ "terra-vil": {
+  "auto": "nacional",
+  "film": "terra-vil",
+  "pt": "Terra Vil",
+  "title": "Terra Vil"
+ },
+ "terror-na-auto-estrada": {
+  "auto": "pt",
+  "film": "terror-na-auto-estrada",
+  "pt": "Terror na Auto-Estrada",
+  "title": "Terror na Auto-Estrada"
+ },
+ "that-time-i-got-reincarnated-as-a-slime-o-filme-lagrimas-do-mar-azul-celeste": {
+  "auto": "pt",
+  "film": "that-time-i-got-reincarnated-as-a-slime-o-filme-lagrimas-do-mar-azul-celeste",
+  "pt": "That Time I Got Reincarnated as a Slime O Filme - Lágrimas do Mar Azul-Celeste",
+  "title": "That Time I Got Reincarnated as a Slime O Filme - Lágrimas do Mar Azul-Celeste"
+ },
+ "the-amazing-digital-circus-the-last-act": {
+  "auto": "original",
+  "film": "the-amazing-digital-circus-the-last-act",
+  "pt": "The Amazing Digital Circus: The Last Act",
+  "title": "The Amazing Digital Circus: The Last Act"
  },
  "the-hunger-games-amanhecer-na-ceifa": {
   "film": "hunger-games-sunrise",
@@ -369,6 +3219,54 @@
   "film": "the-loneliest-man-in-town",
   "pt": "The Loneliest Man in Town",
   "title": "The Loneliest Man in Town"
+ },
+ "the-master-o-mentor": {
+  "auto": "pt",
+  "film": "the-master-o-mentor",
+  "pt": "The Master - O Mentor",
+  "title": "The Master - O Mentor"
+ },
+ "the-moment-por-charli-xcx": {
+  "auto": "pt",
+  "film": "the-moment-por-charli-xcx",
+  "pt": "The Moment por Charli XCX",
+  "title": "The Moment por Charli XCX"
+ },
+ "the-money-maker-o-falsificador": {
+  "auto": "pt",
+  "film": "the-money-maker-o-falsificador",
+  "pt": "The Money Maker - O Falsificador",
+  "title": "The Money Maker - O Falsificador"
+ },
+ "tin-soldier-agente-infiltrado": {
+  "auto": "pt",
+  "film": "tin-soldier-agente-infiltrado",
+  "pt": "Tin Soldier: Agente Infiltrado",
+  "title": "Tin Soldier: Agente Infiltrado"
+ },
+ "tom-e-jerry-a-bussola-perdida": {
+  "auto": "pt",
+  "film": "tom-e-jerry-a-bussola-perdida",
+  "pt": "Tom e Jerry: A Bússola Perdida",
+  "title": "Tom e Jerry: A Bússola Perdida"
+ },
+ "top-gun-ases-indomaveis": {
+  "auto": "pt",
+  "film": "top-gun-ases-indomaveis",
+  "pt": "Top Gun - Ases Indomáveis",
+  "title": "Top Gun - Ases Indomáveis"
+ },
+ "top-gun-maverick": {
+  "auto": "pt",
+  "film": "top-gun-maverick",
+  "pt": "Top Gun: Maverick",
+  "title": "Top Gun: Maverick"
+ },
+ "tornado": {
+  "auto": "pt",
+  "film": "tornado",
+  "pt": "Tornado",
+  "title": "Tornado"
  },
  "toy-story-5": {
   "auto": "pt",
@@ -382,15 +3280,135 @@
   "pt": "Trainspotting",
   "title": "Trainspotting"
  },
+ "trapalhoes": {
+  "auto": "pt",
+  "film": "trapalhoes",
+  "pt": "Trapalhões",
+  "title": "Trapalhões"
+ },
+ "tres-vezes-adeus": {
+  "auto": "pt",
+  "film": "tres-vezes-adeus",
+  "pt": "Três Vezes Adeus",
+  "title": "Três Vezes Adeus"
+ },
+ "truly-naked": {
+  "auto": "pt",
+  "film": "truly-naked",
+  "pt": "Truly Naked",
+  "title": "Truly Naked"
+ },
  "tudo-me-lembra-de-ti": {
   "film": "reminders-of-him",
   "pt": "Tudo Me Lembra de Ti",
   "title": "Reminders of Him"
  },
+ "tudo-o-que-nunca-fomos": {
+  "auto": "pt",
+  "film": "tudo-o-que-nunca-fomos",
+  "pt": "Tudo o Que Nunca Fomos",
+  "title": "Tudo o Que Nunca Fomos"
+ },
+ "tuner-ouvido-absoluto-mao-leve": {
+  "auto": "pt",
+  "film": "tuner-ouvido-absoluto-mao-leve",
+  "pt": "Tuner Ouvido Absoluto, Mão Leve",
+  "title": "Tuner Ouvido Absoluto, Mão Leve"
+ },
+ "twin-peaks-os-ultimos-7-dias-de-laura-palmer": {
+  "auto": "pt",
+  "film": "twin-peaks-os-ultimos-7-dias-de-laura-palmer",
+  "pt": "Twin Peaks Os Últimos 7 Dias De Laura Palmer",
+  "title": "Twin Peaks Os Últimos 7 Dias De Laura Palmer"
+ },
+ "um-amor-inevitavel": {
+  "auto": "pt",
+  "film": "um-amor-inevitavel",
+  "pt": "Um Amor Inevitável",
+  "title": "Um Amor Inevitável"
+ },
+ "um-dia-de-cao": {
+  "auto": "pt",
+  "film": "um-dia-de-cao",
+  "pt": "Um Dia de Cão",
+  "title": "Um Dia de Cão"
+ },
+ "um-poeta": {
+  "auto": "pt",
+  "film": "um-poeta",
+  "pt": "Um Poeta",
+  "title": "Um Poeta"
+ },
+ "um-toque-familiar": {
+  "auto": "pt",
+  "film": "um-toque-familiar",
+  "pt": "Um Toque Familiar",
+  "title": "Um Toque Familiar"
+ },
+ "uma-mae-e-o-seu-filho": {
+  "auto": "pt",
+  "film": "uma-mae-e-o-seu-filho",
+  "pt": "Uma Mãe e o Seu Filho",
+  "title": "Uma Mãe e o Seu Filho"
+ },
+ "uma-mulher-para-dois": {
+  "auto": "pt",
+  "film": "uma-mulher-para-dois",
+  "pt": "Uma Mulher para Dois",
+  "title": "Uma Mulher para Dois"
+ },
+ "uma-mulher-sob-influencia": {
+  "auto": "pt",
+  "film": "uma-mulher-sob-influencia",
+  "pt": "Uma Mulher Sob Influência",
+  "title": "Uma Mulher Sob Influência"
+ },
+ "uma-outra-mae": {
+  "auto": "pt",
+  "film": "uma-outra-mae",
+  "pt": "Uma Outra Mãe",
+  "title": "Uma Outra Mãe"
+ },
+ "vai-e-vem": {
+  "auto": "pt",
+  "film": "vai-e-vem",
+  "pt": "Vai e Vem",
+  "title": "Vai e Vem"
+ },
+ "vai-seguir-te": {
+  "auto": "pt",
+  "film": "vai-seguir-te",
+  "pt": "Vai Seguir-te",
+  "title": "Vai Seguir-te"
+ },
  "vaiana": {
   "film": "moana",
   "pt": "Vaiana",
   "title": "Moana"
+ },
+ "valor-sentimental": {
+  "auto": "pt",
+  "film": "valor-sentimental",
+  "pt": "Valor Sentimental",
+  "title": "Valor Sentimental"
+ },
+ "vamo-nos-amar": {
+  "auto": "pt",
+  "film": "vamo-nos-amar",
+  "pt": "Vamo-nos Amar",
+  "title": "Vamo-nos Amar"
+ },
+ "veludo-azul": {
+  "auto": "pt",
+  "film": "veludo-azul",
+  "pt": "Veludo Azul",
+  "title": "Veludo Azul"
+ },
+ "veredas": {
+  "auto": "pt",
+  "film": "veredas",
+  "pt": "Veredas",
+  "title": "Veredas"
  },
  "verity": {
   "auto": "original",
@@ -398,17 +3416,77 @@
   "pt": "Verity",
   "title": "Verity"
  },
+ "vertigem-mortal-2": {
+  "auto": "pt",
+  "film": "vertigem-mortal-2",
+  "pt": "Vertigem Mortal 2",
+  "title": "Vertigem Mortal 2"
+ },
+ "viagem-a-toquio": {
+  "auto": "pt",
+  "film": "viagem-a-toquio",
+  "pt": "Viagem a Tóquio",
+  "title": "Viagem a Tóquio"
+ },
  "viana-a-lenda-dos-coracoes-de-ouro": {
   "auto": "nacional",
   "film": "viana-a-lenda-dos-coracoes-de-ouro",
   "pt": "Viana: A Lenda dos Corações de Ouro",
   "title": "Viana: A Lenda dos Corações de Ouro"
  },
+ "victor-como-toda-a-gente": {
+  "auto": "pt",
+  "film": "victor-como-toda-a-gente",
+  "pt": "Victor como toda a Gente",
+  "title": "Victor como toda a Gente"
+ },
+ "vida-privada": {
+  "auto": "pt",
+  "film": "vida-privada",
+  "pt": "Vida Privada",
+  "title": "Vida Privada"
+ },
+ "vidas-passadas": {
+  "auto": "pt",
+  "film": "vidas-passadas",
+  "pt": "Vidas Passadas",
+  "title": "Vidas Passadas"
+ },
+ "vingadores-endgame": {
+  "auto": "pt",
+  "film": "vingadores-endgame",
+  "pt": "Vingadores: Endgame",
+  "title": "Vingadores: Endgame"
+ },
+ "violencia-e-paixao": {
+  "auto": "pt",
+  "film": "violencia-e-paixao",
+  "pt": "Violência e Paixão",
+  "title": "Violência e Paixão"
+ },
+ "welcome-to-the-jungle": {
+  "auto": "pt",
+  "film": "welcome-to-the-jungle",
+  "pt": "Welcome to The Jungle",
+  "title": "Welcome to The Jungle"
+ },
+ "wicked-pelo-bem": {
+  "auto": "pt",
+  "film": "wicked-pelo-bem",
+  "pt": "Wicked: Pelo Bem",
+  "title": "Wicked: Pelo Bem"
+ },
  "yalda-a-noite-do-perdao": {
   "auto": "pt",
   "film": "yalda-a-noite-do-perdao",
   "pt": "Yalda - A Noite do Perdão",
   "title": "Yalda - A Noite do Perdão"
+ },
+ "yi-yi": {
+  "auto": "pt",
+  "film": "yi-yi",
+  "pt": "Yi-yi",
+  "title": "Yi-yi"
  },
  "you-can-see-everything": {
   "auto": "pt",
@@ -421,6 +3499,30 @@
   "film": "you-can-see-everything",
   "pt": "You Can See Everytinhg",
   "title": "You Can See Everything"
+ },
+ "young-hearts-o-primeiro-amor": {
+  "auto": "pt",
+  "film": "young-hearts-o-primeiro-amor",
+  "pt": "Young Hearts: O Primeiro Amor",
+  "title": "Young Hearts: O Primeiro Amor"
+ },
+ "yunan": {
+  "auto": "pt",
+  "film": "yunan",
+  "pt": "Yunan",
+  "title": "Yunan"
+ },
+ "zona-3": {
+  "auto": "pt",
+  "film": "zona-3",
+  "pt": "Zona 3",
+  "title": "Zona 3"
+ },
+ "zoolander-2": {
+  "auto": "pt",
+  "film": "zoolander-2",
+  "pt": "Zoolander 2",
+  "title": "Zoolander 2"
  },
  "zootropolis-2": {
   "film": "zootopia-2",

@@ -3,11 +3,121 @@ m01;PT;week;3 a 6 dez 2026;736903;106661;0;pt-week-3-a-6-dez-2026
 m02;PT;week;26 a 29 nov 2026;981772;140285;0;pt-week-26-a-29-nov-2026
 m03;PT;week;19 a 22 nov 2026;1334715;184644;0;pt-week-19-a-22-nov-2026
 m04;PT;week;12 a 15 nov 2026;853020;124339;0;pt-week-12-a-15-nov-2026
-m05;PT;month;nov 2026;5500000;791472;0;pt-month-nov-2026
-m06;PT;month;out 2026;6400000;929000;0;pt-month-out-2026
-m07;PT;month;mai 2026;6900000;;0;pt-month-mai-2026
-m08;PT;year;1 jan a 2 dez 2026;77252939;11073196;0;pt-year-1-jan-a-2-dez-2026
-m09;US;week;4 a 6 dez 2026;74273272;6210140;1;us-week-4-a-6-dez-2026
-m10;US;week;27 a 29 nov 2026;142984043;11955188;1;us-week-27-a-29-nov-2026
-m11;US;month;nov 2026;779299795;65158846;1;us-month-nov-2026
-m12;US;year;2026 até 6 dez;;;1;us-year-2026-ate-6-dez
+m05;PT;week;5 a 8 nov 2026;780481;112781;0;pt-week-5-a-8-nov-2026
+m06;PT;week;29 out a 1 nov 2026;636183;90670;0;pt-week-29-out-a-1-nov-2026
+m07;PT;week;22 a 25 out 2026;748432;109232;0;pt-week-22-a-25-out-2026
+m08;PT;week;15 a 18 out 2026;889196;129761;0;pt-week-15-a-18-out-2026
+m09;PT;week;8 a 11 out 2026;1030656;147728;0;pt-week-8-a-11-out-2026
+m10;PT;week;1 a 4 out 2026;1399767;198984;0;pt-week-1-a-4-out-2026
+m11;PT;week;24 a 27 set 2026;1072292;148340;0;pt-week-24-a-27-set-2026
+m12;PT;week;17 a 20 set 2026;859853;117040;0;pt-week-17-a-20-set-2026
+m13;PT;week;10 a 13 set 2026;902655;125002;0;pt-week-10-a-13-set-2026
+m14;PT;week;3 a 6 set 2026;756546;103425;0;pt-week-3-a-6-set-2026
+m15;PT;week;27 a 30 ago 2026;1451774;200822;0;pt-week-27-a-30-ago-2026
+m16;PT;week;20 a 23 ago 2026;1641535;221209;0;pt-week-20-a-23-ago-2026
+m17;PT;week;13 a 16 ago 2026;1625914;216304;0;pt-week-13-a-16-ago-2026
+m18;PT;week;6 a 9 ago 2026;2003013;265283;0;pt-week-6-a-9-ago-2026
+m19;PT;week;30 jul a 2 ago 2026;2443067;320033;0;pt-week-30-jul-a-2-ago-2026
+m20;PT;week;23 a 26 jul 2026;1438464;188946;0;pt-week-23-a-26-jul-2026
+m21;PT;week;16 a 19 jul 2026;1487992;198785;0;pt-week-16-a-19-jul-2026
+m22;PT;week;9 a 12 jul 2026;1114550;162719;0;pt-week-9-a-12-jul-2026
+m23;PT;week;2 a 5 jul 2026;770725;112439;0;pt-week-2-a-5-jul-2026
+m24;PT;week;25 a 28 jun 2026;788334;114834;0;pt-week-25-a-28-jun-2026
+m25;PT;week;18 a 21 jun 2026;897103;128676;0;pt-week-18-a-21-jun-2026
+m26;PT;week;11 a 14 jun 2026;661685;92360;0;pt-week-11-a-14-jun-2026
+m27;PT;week;4 a 7 jun 2026;1223521;174104;0;pt-week-4-a-7-jun-2026
+m28;PT;week;28 a 31 mai 2026;749339;107895;0;pt-week-28-a-31-mai-2026
+m29;PT;week;21 a 24 mai 2026;770783;108883;0;pt-week-21-a-24-mai-2026
+m30;PT;week;14 a 17 mai 2026;914718;132384;0;pt-week-14-a-17-mai-2026
+m31;PT;week;7 a 10 mai 2026;1457614;206309;0;pt-week-7-a-10-mai-2026
+m32;PT;week;30 abr a 3 mai 2026;1902791;265029;0;pt-week-30-abr-a-3-mai-2026
+m33;PT;week;23 a 26 abr 2026;930347;130038;0;pt-week-23-a-26-abr-2026
+m34;PT;week;16 a 19 abr 2026;623670;91223;0;pt-week-16-a-19-abr-2026
+m35;PT;week;9 a 12 abr 2026;1107259;160106;0;pt-week-9-a-12-abr-2026
+m36;PT;week;2 a 5 abr 2026;998637;140985;0;pt-week-2-a-5-abr-2026
+m37;PT;week;26 a 29 mar 2026;667207;95971;0;pt-week-26-a-29-mar-2026
+m38;PT;week;19 a 22 mar 2026;777904;111772;0;pt-week-19-a-22-mar-2026
+m39;PT;week;12 a 15 mar 2026;726715;107741;0;pt-week-12-a-15-mar-2026
+m40;PT;week;5 a 8 mar 2026;751188;112908;0;pt-week-5-a-8-mar-2026
+m41;PT;week;26 fev a 1 mar 2026;719489;105560;0;pt-week-26-fev-a-1-mar-2026
+m42;PT;week;19 a 22 fev 2026;739621;110666;0;pt-week-19-a-22-fev-2026
+m43;PT;week;12 a 15 fev 2026;1194657;168104;0;pt-week-12-a-15-fev-2026
+m44;PT;week;5 a 8 fev 2026;1041112;150883;0;pt-week-5-a-8-fev-2026
+m45;PT;week;29 jan a 1 fev 2026;1162375;168286;0;pt-week-29-jan-a-1-fev-2026
+m46;PT;week;22 a 25 jan 2026;1313340;188693;0;pt-week-22-a-25-jan-2026
+m47;PT;week;15 a 18 jan 2026;1269613;185670;0;pt-week-15-a-18-jan-2026
+m48;PT;week;8 a 11 jan 2026;1396296;201293;0;pt-week-8-a-11-jan-2026
+m49;PT;week;1 a 4 jan 2026;2043765;286900;0;pt-week-1-a-4-jan-2026
+m50;PT;month;nov 2026;6504573;929223;0;pt-month-nov-2026
+m51;PT;month;out 2026;5830811;858206;0;pt-month-out-2026
+m52;PT;month;set 2026;5096878;716644;0;pt-month-set-2026
+m53;PT;month;ago 2026;14740341;1999821;0;pt-month-ago-2026
+m54;PT;month;jul 2026;7678304;1076184;0;pt-month-jul-2026
+m55;PT;month;jun 2026;5259572;764112;0;pt-month-jun-2026
+m56;PT;month;mai 2026;7615564;1109853;0;pt-month-mai-2026
+m57;PT;month;abr 2026;5504198;803681;0;pt-month-abr-2026
+m58;PT;month;mar 2026;5026368;758634;0;pt-month-mar-2026
+m59;PT;month;fev 2026;6022266;896341;0;pt-month-fev-2026
+m60;PT;month;jan 2026;7974064;1160497;0;pt-month-jan-2026
+m61;PT;year;1 jan a 2 dez 2026;77252939;11073196;0;pt-year-1-jan-a-2-dez-2026
+m62;US;week;4 a 6 dez 2026;74273272;6210140;1;us-week-4-a-6-dez-2026
+m63;US;week;27 a 29 nov 2026;142984043;11955188;1;us-week-27-a-29-nov-2026
+m64;US;week;20 a 22 nov 2026;166591622;13929065;1;us-week-20-a-22-nov-2026
+m65;US;week;13 a 15 nov 2026;86659732;7245797;1;us-week-13-a-15-nov-2026
+m66;US;week;6 a 8 nov 2026;116004158;9699344;1;us-week-6-a-8-nov-2026
+m67;US;week;30 out a 1 nov 2026;62663074;5239387;1;us-week-30-out-a-1-nov-2026
+m68;US;week;23 a 25 out 2026;95465535;7982068;1;us-week-23-a-25-out-2026
+m69;US;week;16 a 18 out 2026;103890066;8686460;1;us-week-16-a-18-out-2026
+m70;US;week;9 a 11 out 2026;85867179;7179530;1;us-week-9-a-11-out-2026
+m71;US;week;2 a 4 out 2026;98914508;8270444;1;us-week-2-a-4-out-2026
+m72;US;week;25 a 27 set 2026;123142108;10296163;1;us-week-25-a-27-set-2026
+m73;US;week;18 a 20 set 2026;111801485;9347950;1;us-week-18-a-20-set-2026
+m74;US;week;11 a 13 set 2026;84256687;7044874;1;us-week-11-a-13-set-2026
+m75;US;week;4 a 6 set 2026;91654593;7663428;1;us-week-4-a-6-set-2026
+m76;US;week;28 a 30 ago 2026;98620745;8245882;1;us-week-28-a-30-ago-2026
+m77;US;week;21 a 23 ago 2026;129423488;10821362;1;us-week-21-a-23-ago-2026
+m78;US;week;14 a 16 ago 2026;163399660;13662179;1;us-week-14-a-16-ago-2026
+m79;US;week;7 a 9 ago 2026;202425060;16925172;1;us-week-7-a-9-ago-2026
+m80;US;week;31 jul a 2 ago 2026;436390149;36487471;1;us-week-31-jul-a-2-ago-2026
+m81;US;week;24 a 26 jul 2026;146011503;12208320;1;us-week-24-a-26-jul-2026
+m82;US;week;17 a 19 jul 2026;187862047;15707529;1;us-week-17-a-19-jul-2026
+m83;US;week;10 a 12 jul 2026;126033204;10537893;1;us-week-10-a-12-jul-2026
+m84;US;week;3 a 5 jul 2026;117504016;9824751;1;us-week-3-a-5-jul-2026
+m85;US;week;26 a 28 jun 2026;154284180;12900015;1;us-week-26-a-28-jun-2026
+m86;US;week;19 a 21 jun 2026;229511181;19189898;1;us-week-19-a-21-jun-2026
+m87;US;week;12 a 14 jun 2026;124753590;10430902;1;us-week-12-a-14-jun-2026
+m88;US;week;5 a 7 jun 2026;182239668;15237430;1;us-week-5-a-7-jun-2026
+m89;US;week;29 a 31 mai 2026;180598120;15100177;1;us-week-29-a-31-mai-2026
+m90;US;week;22 a 24 mai 2026;176258744;14737353;1;us-week-22-a-24-mai-2026
+m91;US;week;15 a 17 mai 2026;106843421;8933396;1;us-week-15-a-17-mai-2026
+m92;US;week;8 a 10 mai 2026;160286980;13401921;1;us-week-8-a-10-mai-2026
+m93;US;week;1 a 3 mai 2026;171593737;14347302;1;us-week-1-a-3-mai-2026
+m94;US;week;24 a 26 abr 2026;151024880;12627498;1;us-week-24-a-26-abr-2026
+m95;US;week;17 a 19 abr 2026;91307759;7634428;1;us-week-17-a-19-abr-2026
+m96;US;week;10 a 12 abr 2026;125000528;10451549;1;us-week-10-a-12-abr-2026
+m97;US;week;3 a 5 abr 2026;197428324;16507385;1;us-week-3-a-5-abr-2026
+m98;US;week;27 a 29 mar 2026;96435085;8063134;1;us-week-27-a-29-mar-2026
+m99;US;week;20 a 22 mar 2026;140720314;11765913;1;us-week-20-a-22-mar-2026
+m100;US;week;13 a 15 mar 2026;83908101;7015728;1;us-week-13-a-15-mar-2026
+m101;US;week;6 a 8 mar 2026;93990634;7858749;1;us-week-6-a-8-mar-2026
+m102;US;week;27 fev a 1 mar 2026;111354670;9310591;1;us-week-27-fev-a-1-mar-2026
+m103;US;week;20 a 22 fev 2026;75189814;6286774;1;us-week-20-a-22-fev-2026
+m104;US;week;13 a 15 fev 2026;120024690;10035509;1;us-week-13-a-15-fev-2026
+m105;US;week;6 a 8 fev 2026;61623610;5152476;1;us-week-6-a-8-fev-2026
+m106;US;week;30 jan a 1 fev 2026;84249953;7044310;1;us-week-30-jan-a-1-fev-2026
+m107;US;week;23 a 25 jan 2026;54334730;4543038;1;us-week-23-a-25-jan-2026
+m108;US;week;16 a 18 jan 2026;84581146;7072002;1;us-week-16-a-18-jan-2026
+m109;US;week;9 a 11 jan 2026;95809241;8010806;1;us-week-9-a-11-jan-2026
+m110;US;week;2 a 4 jan 2026;132309314;11062652;1;us-week-2-a-4-jan-2026
+m111;US;month;nov 2026;844435914;70605010;1;us-month-nov-2026
+m112;US;month;out 2026;530954471;44394187;1;us-month-out-2026
+m113;US;month;set 2026;572300649;47851225;1;us-month-set-2026
+m114;US;month;ago 2026;1481021695;123831246;1;us-month-ago-2026
+m115;US;month;jul 2026;925090396;77348695;1;us-month-jul-2026
+m116;US;month;jun 2026;1293449988;108147992;1;us-month-jun-2026
+m117;US;month;mai 2026;878220974;73429847;1;us-month-mai-2026
+m118;US;month;abr 2026;753342021;62988463;1;us-month-abr-2026
+m119;US;month;mar 2026;775525061;64843233;1;us-month-mar-2026
+m120;US;month;fev 2026;473827122;39617652;1;us-month-fev-2026
+m121;US;month;jan 2026;494321997;41331271;1;us-month-jan-2026
+m122;US;year;2026 até 6 dez;9096763560;760598961;1;us-year-2026-ate-6-dez
