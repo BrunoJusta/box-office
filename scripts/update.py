@@ -10,13 +10,14 @@ Regras:
   - cada fonte e independente: se uma falhar, as outras atualizam na mesma
   - titles.json guarda as correspondencias de titulos e pode ser corrigido a mao
 """
-import csv, datetime, html, io, json, os, re, sys, unicodedata, urllib.request
+import csv, datetime, difflib, html, io, json, os, re, sys, unicodedata, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'}
 MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 MON = {m: i + 1 for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'])}
 MONTHS = {m: i + 1 for i, m in enumerate(['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])}
+ENGLISH = {'US', 'GB', 'IE', 'CA', 'AU', 'NZ'}
 FH = ['id', 'country', 'period', 'period_label', 'title', 'gross', 'admissions', 'adm_est', 'cum_gross', 'cum_admissions', 'change_pct', 'release', 'distributor', 'film', 'alt', 'view']
 MH = ['id', 'country', 'period', 'period_label', 'gross', 'admissions', 'adm_est', 'view']
 log = []
@@ -155,6 +156,10 @@ class Store:
             return (co.get(r['country'], 9), po.get(r['period'], 9), -y, -m, -d)
         self.films = [r for _, r in sorted(enumerate(self.films), key=lambda x: (k(x[1]), x[0]))]
         self.market = [r for _, r in sorted(enumerate(self.market), key=lambda x: (k(x[1]), x[0]))]
+        for i, r in enumerate(self.films, 1):
+            r['id'] = 'f%03d' % i
+        for i, r in enumerate(self.market, 1):
+            r['id'] = 'm%02d' % i
         for name, rows, head in (('films.csv', self.films, FH), ('market.csv', self.market, MH)):
             with open(os.path.join(ROOT, name), 'w', newline='', encoding='utf-8') as f:
                 w = csv.DictWriter(f, fieldnames=head, delimiter=';', quoting=csv.QUOTE_NONE, escapechar='\\')
@@ -238,6 +243,8 @@ def us_year(st, upto):
                     if gcol and tcol:
                         tot = (num(r[gcol[0]]), num(r[tcol[0]]))
                         say('EUA total anual (resumo):', dict(zip(hh, r)))
+        if not tot:
+            say('EUA total anual: tabelas vistas', [tb[0][:8] for tb in tables(mp) if tb][:6], [r[:8] for tb in tables(mp) for r in tb[1:3]][:6])
     except Exception as e:
         say('EUA total anual: resumo indisponivel,', repr(e)[:120])
     st.drop_market(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
@@ -295,20 +302,27 @@ def pt_title(st, pt, orig='', iso='', usix=None):
         return hit['title'], hit['film'], ('' if hit['title'] == pt else pt)
     orig = clean(orig)
     first = (iso or '').replace(' ', '').split(',')[0].upper()
-    if first == 'PT' or not orig:
-        title, src = pt, ('pt' if not orig and first != 'PT' else 'nacional')
-    else:
+    u = None
+    if usix and orig and first != 'PT':
+        u = usix.get(key_us(orig))
+        if not u:
+            near = difflib.get_close_matches(key_us(orig), list(usix), 1, 0.92)
+            u = usix[near[0]] if near else None
+    if first == 'PT':
+        title, src = pt, 'nacional'
+    elif u:
+        title, src = u['title'], 'original'
+    elif orig and first in ENGLISH:
         title, src = orig, 'original'
-    film = slug(title)
-    if usix and src == 'original':
-        u = usix.get(key_us(title))
-        if u:
-            title, film = u['title'], u['film']
+    else:
+        # original noutra lingua ou desconhecido: fica o titulo portugues ate alguem corrigir em titles.json
+        title, src = pt, 'pt'
+    film = u['film'] if u else slug(title)
     st.titles[k] = dict(title=title, film=film, pt=pt, auto=src)
-    if src == 'original':
+    if src == 'original' and title != pt:
         say('  titulo novo:', pt, '->', title)
-    elif src == 'pt':
-        say('  sem titulo original, fica em portugues:', pt)
+    elif src == 'pt' and orig and not hit:
+        say('  original noutra lingua, fica em portugues:', pt, '(original: %s)' % orig)
     return title, film, ('' if title == pt else pt)
 
 
@@ -394,7 +408,7 @@ def portugal(st):
     rk = sheet(wb, 'RANK GERAL DE FILMES')
     hi = [i for i, r in enumerate(rk) if r and slug(r[0] or '') == 'n'][0]
     h = rk[hi]
-    cg, ca, cdist = col(h, 'rec'), col(h, 'espectadores'), col(h, 'distribuidor')
+    cg, ca, cdist = col(h, 'bruta'), col(h, 'espectadores'), col(h, 'distribuidor')
     rows = [r for r in rk[hi + 1:] if r[1] and isinstance(r[cg], (int, float))]
     if len(rows) >= 5:
         st.drop(lambda r: r['country'] == 'PT' and r['period'] == 'year' and str(last.year) in r['period_label'])
