@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#e7e7e9">
+<meta name="theme-color" content="#f4f4f5">
 <link rel="icon" href="data:,">
-<title>Box office por filme: Portugal e EUA</title>
-<meta name="description" content="Receita e espectadores por filme, por semana, mês e ano, em Portugal e nos EUA.">
+<title>Box office por filme: Portugal, EUA e mundo</title>
+<meta name="description" content="Receita e espectadores por filme, por semana, mês e ano, em Portugal, nos EUA e no mundo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap">
 <style>
 html{color-scheme:light}
-body{margin:0;background-color:#e7e7e9}
+:root{--color-fg:#18181b;--color-fg-muted:#62626a;--color-bg:#f4f4f5;--color-panel:#ffffff;--color-border-line:rgba(24,24,27,0.08)}
+body{margin:0;background-color:var(--color-bg)}
+.bo{max-width:1320px;margin:0 auto;padding:20px}
 .bo .dash-select{appearance:none;-webkit-appearance:none;border:0;height:38px;padding:0 16px;font-size:13px;color:var(--ink);box-shadow:var(--sh);cursor:pointer}
 
-.bo{--canvas:#e7e7e9;--card:#f3f3f4;--chip:#fcfcfc;--ink:#18181b;--mut:#62626a;--soft:#8a8a92;--line:rgba(24,24,27,0.08);--lime:#d8f23a;--good:#15803d;--ease:cubic-bezier(0.23,1,0.32,1);--sh:0 1px 2px rgba(24,24,27,0.04),0 10px 28px rgba(24,24,27,0.06);container-type:inline-size;font-family:Geist,Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background-color:var(--canvas);padding:20px;max-width:1320px;margin:0 auto;-webkit-tap-highlight-color:transparent;font-size:14px;line-height:1.4}
+.bo{--canvas:transparent;--card:color-mix(in srgb,var(--color-fg) 5%,transparent);--chip:var(--color-panel);--ink:var(--color-fg);--mut:var(--color-fg-muted);--soft:var(--color-fg-muted);--line:var(--color-border-line);--lime:#d8f23a;--good:#15803d;--ease:cubic-bezier(0.23,1,0.32,1);--sh:0 1px 2px rgba(24,24,27,0.04),0 10px 28px rgba(24,24,27,0.06);container-type:inline-size;font-family:Geist,Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);-webkit-tap-highlight-color:transparent;font-size:14px;line-height:1.4}
 .bo button,.bo input,.bo select{font-family:inherit;touch-action:manipulation}
 .bo :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .bo [hidden]{display:none}
@@ -47,6 +49,25 @@ body{margin:0;background-color:#e7e7e9}
 .bo-tg{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:0;border-radius:999px;background:none;cursor:pointer;color:var(--mut);font-size:13px}
 .bo-tg[aria-pressed='true']{background-color:var(--chip);box-shadow:var(--sh);color:var(--ink)}
 .bo-main{display:flex;flex-direction:column;gap:20px;min-width:0}
+.bo-period{display:flex;flex-direction:column;gap:10px}
+.bo-stepper{display:flex;align-items:center;gap:8px}
+.bo .bo-viewsel{flex:1;min-width:0;height:44px}
+.bo-stepper .bo-round{width:40px;height:40px;background-color:var(--chip);box-shadow:var(--sh)}
+.bo-round:disabled{opacity:0.35;cursor:default;box-shadow:none}
+.bo-pages{display:inline-flex;gap:2px;padding:4px;border-radius:999px;background-color:var(--card);align-self:flex-start}
+.bo-headline{display:flex;flex-direction:column;gap:6px}
+.bo-eyebrow{font-size:13px;color:var(--mut);display:inline-flex;align-items:center;gap:6px}
+.bo-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background-color:var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--sh)}
+.bo-cell{background-color:var(--chip);padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.bo-cell:first-child{grid-column:1 / -1}
+.bo-cell-l{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--mut)}
+.bo-cell-l .bo-ic svg{width:15px;height:15px}
+.bo-cell-n{font-size:clamp(22px,6cqi,34px);line-height:1;min-height:1em}
+.bo-cat{display:flex;flex-direction:column;gap:6px;min-height:200px;list-style:none;margin:0;padding:0}
+.bo-catrow{color:var(--ink);width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:12px;border:0;border-radius:18px;background-color:var(--chip);text-align:left;cursor:pointer}
+.bo-catvals{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
+.bo-catvals b{color:var(--ink);font-weight:500}
+@container (min-width:520px){.bo-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.bo-cell:first-child{grid-column:auto}}
 .bo-section{display:flex;flex-direction:column;gap:20px}
 .bo-title{margin:0;font-size:clamp(28px,6cqi,44px);font-weight:300;letter-spacing:-0.03em;line-height:1.1;text-wrap:balance}
 .bo-h2{margin:0;font-size:20px;font-weight:400;letter-spacing:-0.02em}
@@ -54,7 +75,7 @@ body{margin:0;background-color:#e7e7e9}
 .bo-stat{display:flex;flex-direction:column;gap:6px;align-items:flex-start;min-width:0}
 .bo-stat-n{font-size:26px;min-height:26px;line-height:1;font-weight:300;letter-spacing:-0.04em}
 .bo-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:3px 9px;border-radius:999px;background-color:var(--card);color:var(--mut)}
-.bo-pill.bo-lime{background-color:var(--lime);color:var(--ink)}
+.bo-pill.bo-lime{background-color:var(--lime);color:#18181b}
 .bo-dotv{display:inline-flex;align-items:baseline;gap:0.18em;white-space:nowrap}
 .bo-numtxt{font-weight:300;letter-spacing:-0.045em;line-height:1;font-variant-numeric:tabular-nums}
 .bo-dotv[data-est]::before{content:'≈';font-size:0.6em;font-weight:300}
@@ -105,7 +126,7 @@ body{margin:0;background-color:#e7e7e9}
 .bo-details li{margin:4px 0}
 @container (min-width:520px){.bo-heroes{gap:14px}.bo-hero{padding:22px 18px}.bo-htitle{font-size:15px}.bo-stat-n{font-size:38px;min-height:38px}.bo-mini-n{font-size:34px}}
 @container (min-width:880px){.bo-shell{grid-template-columns:264px minmax(0,1fr);gap:28px}.bo-views{flex-direction:column;overflow:visible;padding:0}.bo-view{flex:1 1 auto}}
-@media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-mini:hover{background-color:#fff}.bo-tab:hover{color:var(--ink)}}
+@media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-mini:hover,.bo-catrow:hover{background-color:var(--color-bg)}.bo-tab:hover{color:var(--ink)}}
 @media (prefers-reduced-motion:no-preference){
 .bo-view,.bo-tg,.bo-mini,.bo-pillbtn,.bo-round{transition:transform 140ms var(--ease),background-color 140ms ease,color 140ms ease}
 .bo-view:active,.bo-tg:active,.bo-mini:active,.bo-pillbtn:active,.bo-round:active{transform:scale(0.97)}
@@ -131,29 +152,36 @@ body{margin:0;background-color:#e7e7e9}
 <svg data-icon='sort' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='m21 16-4 4-4-4'/><path d='M17 20V4'/><path d='m3 8 4-4 4 4'/><path d='M7 4v16'/></svg>
 <svg data-icon='film' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect width='18' height='18' x='3' y='3' rx='2'/><path d='M7 3v18'/><path d='M3 7.5h4'/><path d='M3 12h18'/><path d='M3 16.5h4'/><path d='M17 3v18'/><path d='M17 7.5h4'/><path d='M17 16.5h4'/></svg>
 <svg data-icon='ticket' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z'/><path d='M13 5v2'/><path d='M13 17v2'/><path d='M13 11v2'/></svg>
+<svg data-icon='left' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='m15 18-6-6 6-6'/></svg>
+<svg data-icon='right' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='m9 18 6-6-6-6'/></svg>
 <svg data-icon='info' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><circle cx='12' cy='12' r='10'/><path d='M12 16v-4'/><path d='M12 8h.01'/></svg>
 </div>
 <div class='bo-shell'>
 <aside class='bo-side' id='filtros'>
 <div class='bo-brand'>box office</div>
-<div class='bo-tabs' role='group' aria-label='País'><button type='button' class='bo-tab' data-country='PT' aria-pressed='true'>Portugal</button><button type='button' class='bo-tab' data-country='US' aria-pressed='false'>EUA</button></div>
+<div class='bo-pages' role='group' aria-label='Página'><button type='button' class='bo-tg' data-page='rank' aria-pressed='true'>Ranking</button><button type='button' class='bo-tg' data-page='films' aria-pressed='false'>Filmes</button></div>
+<div class='bo-tabs' role='group' aria-label='País'><button type='button' class='bo-tab' data-country='PT' aria-pressed='true'>Portugal</button><button type='button' class='bo-tab' data-country='US' aria-pressed='false'>EUA</button><button type='button' class='bo-tab' data-country='WW' aria-pressed='false'>Mundo</button></div>
 <form class='bo-searchbox' id='pesquisa' role='search'>
 <span class='bo-ic' data-draw='ic' data-ic='search'></span>
 <label class='bo-sr' for='bo-q'>Procurar um filme pelo nome</label>
 <input class='bo-input' id='bo-q' name='q' type='search' inputmode='search' enterkeyhint='search' autocomplete='off' spellcheck='false' placeholder='Procurar filme…'>
 <button type='button' class='bo-round' id='bo-clear' aria-label='Limpar a pesquisa' hidden><span class='bo-ic' data-draw='ic' data-ic='x'></span></button>
 </form>
-<div class='bo-views' id='periodos' role='group' aria-label='Períodos com dados' data-draw='views' data-source='vistas'></div>
+<div class='bo-period' id='periodos'>
+<div class='bo-toggle' role='group' aria-label='Tipo de período'><button type='button' class='bo-tg' data-ptype='week' aria-pressed='true'><span class='bo-ic' data-draw='ic' data-ic='week'></span>Semana</button><button type='button' class='bo-tg' data-ptype='month' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='month'></span>Mês</button><button type='button' class='bo-tg' data-ptype='year' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='year'></span>Ano</button></div>
+<div class='bo-stepper'><button type='button' class='bo-round' id='bo-prev' aria-label='Período anterior'><span class='bo-ic' data-draw='ic' data-ic='left'></span></button><label class='bo-sr' for='bo-view'>Escolher o período</label><select class='dash-select bo-viewsel' id='bo-view' name='view' data-draw='views' data-source='vistas'></select><button type='button' class='bo-round' id='bo-next' aria-label='Período seguinte'><span class='bo-ic' data-draw='ic' data-ic='right'></span></button></div>
+</div>
 <div class='bo-toggle' id='bo-metric' role='group' aria-label='Medida'><button type='button' class='bo-tg' data-metric='admissions' aria-pressed='true'><span class='bo-ic' data-draw='ic' data-ic='users'></span>Espectadores</button><button type='button' class='bo-tg' data-metric='gross' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='banknote'></span>Dinheiro</button></div>
+<div class='bo-toggle' id='bo-scope' role='group' aria-label='Valor mostrado'><button type='button' class='bo-tg' data-scope='period' aria-pressed='true'>Fim de semana</button><button type='button' class='bo-tg' data-scope='cum' aria-pressed='false'>Total acumulado</button></div>
 </aside>
 <div class='bo-main'>
-<h1 class='bo-title' id='titulo' data-draw='vname'></h1>
+<div class='bo-headline' id='titulo'><span class='bo-eyebrow'><span class='bo-ic' data-draw='ic' data-ic='ticket'></span><span data-draw='vplace'></span></span><h1 class='bo-title' data-draw='vname'></h1></div>
 
 <section class='bo-section' id='sec-rank'>
-<div class='bo-stats' id='numeros'>
-<div class='bo-stat'><span class='bo-stat-n' data-draw='scount'></span><span class='bo-pill bo-lime'><span class='bo-ic' data-draw='ic' data-ic='film'></span>Filmes</span></div>
-<div class='bo-stat'><span class='bo-stat-n' data-draw='madm'></span><span class='bo-pill'><span class='bo-ic' data-draw='ic' data-ic='users'></span>Espectadores</span></div>
-<div class='bo-stat'><span class='bo-stat-n' data-draw='mgross'></span><span class='bo-pill'><span class='bo-ic' data-draw='ic' data-ic='banknote'></span>Receita</span></div>
+<div class='bo-strip' id='numeros'>
+<div class='bo-cell'><span class='bo-cell-l'><span class='bo-ic' data-draw='ic' data-ic='film'></span>Filmes na lista</span><span class='bo-cell-n' data-draw='scount'></span></div>
+<div class='bo-cell'><span class='bo-cell-l'><span class='bo-ic' data-draw='ic' data-ic='users'></span>Espectadores, todas as salas</span><span class='bo-cell-n' data-draw='madm'></span></div>
+<div class='bo-cell'><span class='bo-cell-l'><span class='bo-ic' data-draw='ic' data-ic='banknote'></span>Receita, todas as salas</span><span class='bo-cell-n' data-draw='mgross'></span></div>
 </div>
 
 <div class='bo-heroes'>
@@ -186,6 +214,14 @@ body{margin:0;background-color:#e7e7e9}
 </div>
 </section>
 
+<section class='bo-section' id='sec-films' hidden>
+<div class='bo-rowc'><h1 class='bo-title' id='todos'>Todos os filmes</h1>
+<div class='bo-sortbox'><span class='bo-ic' data-draw='ic' data-ic='sort'></span><label class='bo-sr' for='bo-fsort'>Ordenar os filmes</label>
+<select class='dash-select' id='bo-fsort' name='fsort'><option value='mundo_receita'>Receita no mundo</option><option value='pt_espectadores'>Espectadores em Portugal</option><option value='pt_receita'>Receita em Portugal</option><option value='eua_receita'>Receita nos EUA</option><option value='title'>Título</option></select></div></div>
+<ol class='bo-cat' data-draw='catalog' data-source='totais'></ol>
+<button type='button' class='bo-pillbtn' id='bo-fmore' hidden>Mostrar todos os filmes</button>
+</section>
+
 <section class='bo-section' id='sec-search' hidden>
 <h2 class='bo-h2' id='resultados'>Filmes encontrados</h2>
 <div class='bo-sheets' data-draw='sheets' data-source='films' aria-live='polite'></div>
@@ -196,30 +232,18 @@ body{margin:0;background-color:#e7e7e9}
 <div class='bo-scroll'><table class='bo-table' id='tabela-totais' data-source='market' data-row-key='id'><thead><tr><th data-field='period_label'>Período</th><th data-field='admissions'>Espectadores</th><th data-field='gross'>Receita</th></tr></thead><tbody data-draw='mrows'></tbody></table></div>
 </div>
 
-<div class='bo-card' id='notas'>
 <p class='bo-note' id='bo-updated' hidden></p>
-<p class='bo-note' id='nota'>Escolhe um filme para ver todos os registos dele nos dois países. Portugal em euros, EUA em dólares. O sinal ≈ marca uma estimativa: nos EUA não há contagem oficial de espectadores, por isso o valor é a receita a dividir por um preço médio de bilhete de 11,96 dólares. A sigla n/d quer dizer que a fonte não publicou o valor.</p>
-<details class='bo-details' id='cobertura'><summary>O que está completo e o que falta</summary><ul>
-<li>EUA, ano: os 100 filmes com mais receita entre os estreados em 2026, com o acumulado até ao último fim de semana. Os restantes filmes estreados em 2026 ainda não estão aqui.</li>
-<li>Os dados são atualizados às segundas.</li>
-<li>EUA, semana: todos os filmes em cartaz no último fim de semana. As semanas mais antigas podem ter só os primeiros lugares.</li>
-<li>EUA, mês: só o primeiro lugar de cada mês, quando é publicado.</li>
-<li>Portugal, semana: os filmes que a imprensa publica a partir do ICA, só com espectadores.</li>
-<li>Portugal, mês e ano: apenas os filmes e totais que o ICA divulgou à imprensa, com valores arredondados. O ranking completo do ICA ainda não entrou nesta página.</li>
-<li>A pesquisa encontra um filme pelo título português ou pelo original quando os dois estão ligados. Essa ligação foi feita à mão para os filmes que aparecem nos dois países.</li>
-</ul></details>
-</div>
 </div>
 </div>
 </div>
 <script>
 /* Camada de dados: le films.csv e market.csv da mesma pasta e guarda os filtros no endereco. */
 (function(){
-var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false};
+var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',fsort:'mundo_receita',fall:false};
 var DATA={films:{status:'loading',data:[]},market:{status:'loading',data:[]}};
 var CALC={},DRAW={},ON=[],PARAMS={};
-function readUrl(){var u=new URLSearchParams(location.search),o={};Object.keys(DEFAULTS).forEach(function(k){o[k]=u.has(k)?(k==='all'?u.get(k)==='1':u.get(k)):DEFAULTS[k];});return o;}
-function writeUrl(){var u=new URLSearchParams();Object.keys(DEFAULTS).forEach(function(k){if(PARAMS[k]!==DEFAULTS[k])u.set(k,k==='all'?'1':PARAMS[k]);});var q=u.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:''));}
+function readUrl(){var u=new URLSearchParams(location.search),o={};Object.keys(DEFAULTS).forEach(function(k){o[k]=u.has(k)?(typeof DEFAULTS[k]==='boolean'?u.get(k)==='1':u.get(k)):DEFAULTS[k];});return o;}
+function writeUrl(){var u=new URLSearchParams();Object.keys(DEFAULTS).forEach(function(k){if(PARAMS[k]!==DEFAULTS[k])u.set(k,typeof DEFAULTS[k]==='boolean'?'1':PARAMS[k]);});var q=u.toString();history.replaceState(null,'',location.pathname+(q?'?'+q:''));}
 function parse(text){var lines=text.replace(/^\uFEFF/,'').trim().split(/\r?\n/),head=lines[0].split(';');return lines.slice(1).filter(function(l){return l.length;}).map(function(l){var c=l.split(';'),o={};head.forEach(function(h,i){o[h]=(c[i]===undefined||c[i]==='')?null:c[i];});return o;});}
 function run(name){document.querySelectorAll('[data-draw]').forEach(function(e){if(e.getAttribute('data-draw')!==name||e.closest('[hidden]'))return;try{DRAW[name](e);}catch(x){console.error(name,x);}});}
 function all(){ON.forEach(function(f){try{f();}catch(x){console.error(x);}});Object.keys(DRAW).forEach(run);}
@@ -243,7 +267,7 @@ if(e&&d&&!isNaN(d)){e.textContent='Dados atualizados a '+new Intl.DateTimeFormat
 
 (function(){
 var PERIOD={week:'Semana',month:'Mês',year:'Ano'};
-var PLACE={PT:'Portugal',US:'EUA'};
+var PLACE={PT:'Portugal',US:'EUA',WW:'Mundo'};
 var ORDER={week:0,year:1,month:2};
 var MARKS=new RegExp('['+String.fromCharCode(768)+'-'+String.fromCharCode(879)+']','g');
 var ND='n/d';
@@ -281,11 +305,21 @@ var top={};(films||[]).forEach(function(r){var t=top[r.view]||(top[r.view]={a:nu
 return (market||[]).map(function(m){var t=top[m.view]||{a:null,g:null},ma=(m.admissions===null||m.admissions==='')?null:+m.admissions,mg=(m.gross===null||m.gross==='')?null:+m.gross;
 return {id:m.view,quota_espectadores:(t.a!==null&&ma)?Math.round(t.a/ma*1000)/10:null,quota_receita:(t.g!==null&&mg)?Math.round(t.g/mg*1000)/10:null};});}});
 
+dash.calc('totais',{inputs:['films'],title:'Totais por filme',description:'O maior valor acumulado de cada filme em Portugal, nos EUA e no mundo.',fn:function(films){
+var m={},out=[];function num(x){return (x===null||x===undefined||x==='')?null:+x;}function up(o,k,x){if(x!==null&&(o[k]===null||x>o[k]))o[k]=x;}
+(films||[]).forEach(function(r){if(r.period==='month')return;var o=m[r.film];if(!o){o=m[r.film]={id:r.film,title:r.title,pt_espectadores:null,pt_receita:null,eua_receita:null,mundo_receita:null};out.push(o);}
+var g=num(r.period==='week'?r.cum_gross:r.gross),a=num(r.period==='week'?r.cum_admissions:r.admissions);
+if(r.country==='PT'){up(o,'pt_espectadores',a);up(o,'pt_receita',g);}else if(r.country==='US'){up(o,'eua_receita',g);}else if(r.country==='WW'){up(o,'mundo_receita',g);}});
+return out;}});
+
 function views(){return rowsOf('vistas').slice().sort(function(a,b){return ORDER[a.period]-ORDER[b.period];});}
 function current(){var vs=views(),want=P().view,i;for(i=0;i<vs.length;i++){if(vs[i].id===want)return vs[i];}for(i=0;i<vs.length;i++){if(vs[i].country==='PT')return vs[i];}return vs[0]||null;}
 function metricOf(v){var m=P().metric==='gross'?'gross':'admissions';if(v){if(m==='gross'&&!v.com_receita)m='admissions';if(m==='admissions'&&!v.com_espectadores)m='gross';}return m;}
-function viewRows(){var v=current();if(!v)return [];var m=metricOf(v),sort=P().sort||'rank';
-var list=rowsOf('films').filter(function(r){return r.view===v.id;}).map(function(r){return {r:r,v:n(r[m]),cum:n(r['cum_'+m]),ch:n(r.change_pct)};});
+function valueField(v){var m=metricOf(v);if(!v||v.period!=='week'||P().scope!=='cum')return m;return rowsOf('films').some(function(r){return r.view===v.id&&n(r['cum_'+m])!==null;})?'cum_'+m:m;}
+function siblings(){var v=current();return v?views().filter(function(x){return x.country===v.country&&x.period===v.period;}):[];}
+function step(d){var v=current(),sib=siblings(),i=v?sib.map(function(x){return x.id;}).indexOf(v.id):-1,t=sib[i+d];if(t)dash.setParams({view:t.id,all:false});}
+function viewRows(){var v=current();if(!v)return [];var m=metricOf(v),F=valueField(v),O=(F===m)?'cum_'+m:m,sort=P().sort||'rank';
+var list=rowsOf('films').filter(function(r){return r.view===v.id;}).map(function(r){return {r:r,v:n(r[F]),cum:n(r[O]),ch:n(r.change_pct)};});
 function desc(key){return function(a,b){return (b[key]===null?-Infinity:b[key])-(a[key]===null?-Infinity:a[key]);};}
 list.sort(desc('v'));list.forEach(function(x,i){x.rank=i+1;});
 if(sort==='cum')list.sort(desc('cum'));else if(sort==='change')list.sort(desc('ch'));else if(sort==='title')list.sort(function(a,b){return a.r.title.localeCompare(b.r.title,'pt');});
@@ -298,15 +332,31 @@ function openFilm(title){dash.setParams({q:title});document.querySelectorAll('#f
 
 dash.onData(function(){
 var q=query(),v=current(),m=metricOf(v);
-document.querySelectorAll('#sec-rank').forEach(function(s){s.hidden=!!q;});
+var pg=P().page==='films'?'films':'rank',off=!!q||pg!=='rank';
+document.querySelectorAll('#sec-rank,#titulo,#periodos,#sec-totais,.bo-tabs').forEach(function(s){s.hidden=off;});
+document.querySelectorAll('#sec-films').forEach(function(s){s.hidden=!!q||pg!=='films';});
 document.querySelectorAll('#sec-search').forEach(function(s){s.hidden=!q;});
-document.querySelectorAll('#titulo,#periodos').forEach(function(s){s.hidden=!!q;});
+document.querySelectorAll('[data-page]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-page')===pg?'true':'false');});
 document.querySelectorAll('#bo-clear').forEach(function(b){b.hidden=!q;});
 document.querySelectorAll('#bo-q').forEach(function(i){if(document.activeElement!==i)i.value=P().q||'';});
 document.querySelectorAll('[data-country]').forEach(function(b){b.setAttribute('aria-pressed',v&&b.getAttribute('data-country')===v.country?'true':'false');});
-document.querySelectorAll('#bo-metric').forEach(function(g){g.hidden=!(v&&v.com_receita&&v.com_espectadores);});
+document.querySelectorAll('#bo-metric').forEach(function(g){g.hidden=off||!(v&&v.com_receita&&v.com_espectadores);});
 document.querySelectorAll('[data-metric]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-metric')===m?'true':'false');});
 document.querySelectorAll('#bo-sort').forEach(function(s){if(document.activeElement!==s)s.value=P().sort||'rank';});
+var types={};views().forEach(function(x){if(v&&x.country===v.country)types[x.period]=1;});
+document.querySelectorAll('[data-ptype]').forEach(function(b){var t=b.getAttribute('data-ptype');b.hidden=!types[t];b.setAttribute('aria-pressed',v&&v.period===t?'true':'false');});
+var sib=siblings(),idx=v?sib.map(function(x){return x.id;}).indexOf(v.id):-1;
+document.querySelectorAll('#bo-prev').forEach(function(b){b.disabled=idx<0||idx>=sib.length-1;});
+document.querySelectorAll('#bo-next').forEach(function(b){b.disabled=idx<=0;});
+var F=valueField(v),canCum=!!v&&v.period==='week'&&rowsOf('films').some(function(r){return r.view===v.id&&n(r['cum_'+m])!==null;});
+document.querySelectorAll('#bo-scope').forEach(function(g){g.hidden=off||!canCum;});
+document.querySelectorAll('[data-scope]').forEach(function(b){b.setAttribute('aria-pressed',((b.getAttribute('data-scope')==='cum')===(F!==m))?'true':'false');});
+var mk=marketRow(),showMk=!!mk&&F===m;
+document.querySelectorAll('#salas').forEach(function(s){s.hidden=!showMk;});
+document.querySelectorAll('#lider').forEach(function(s){s.style.gridColumn=showMk?'':'1 / -1';});
+document.querySelectorAll('#numeros .bo-cell').forEach(function(s,i){if(i>0)s.hidden=!mk;});
+document.querySelectorAll('#bo-fsort').forEach(function(s){if(document.activeElement!==s)s.value=P().fsort||'mundo_receita';});
+document.querySelectorAll('#bo-fmore').forEach(function(b){b.hidden=!!P().fall||rowsOf('totais').length<=60;});
 var total=v?v.filmes:0;document.querySelectorAll('#bo-more').forEach(function(b){b.hidden=!!P().all||total<=30;});
 });
 
@@ -314,29 +364,41 @@ document.querySelectorAll('[data-country]').forEach(function(b){b.addEventListen
 document.querySelectorAll('[data-metric]').forEach(function(b){b.addEventListener('click',function(){dash.setParams({metric:b.getAttribute('data-metric')});});});
 document.querySelectorAll('#bo-sort').forEach(function(s){s.addEventListener('change',function(){dash.setParams({sort:s.value});});});
 document.querySelectorAll('#bo-more').forEach(function(b){b.addEventListener('click',function(){dash.setParams({all:true});});});
+document.querySelectorAll('[data-ptype]').forEach(function(b){b.addEventListener('click',function(){var v=current(),t=b.getAttribute('data-ptype'),vs=views().filter(function(x){return v&&x.country===v.country&&x.period===t;});if(vs.length)dash.setParams({view:vs[0].id,all:false});});});
+document.querySelectorAll('[data-scope]').forEach(function(b){b.addEventListener('click',function(){dash.setParams({scope:b.getAttribute('data-scope')});});});
+document.querySelectorAll('#bo-prev').forEach(function(b){b.addEventListener('click',function(){step(1);});});
+document.querySelectorAll('#bo-next').forEach(function(b){b.addEventListener('click',function(){step(-1);});});
+document.querySelectorAll('[data-page]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#bo-q').forEach(function(i){i.value='';});dash.setParams({page:b.getAttribute('data-page'),q:''});});});
+document.querySelectorAll('#bo-fsort').forEach(function(s){s.addEventListener('change',function(){dash.setParams({fsort:s.value});});});
+document.querySelectorAll('#bo-fmore').forEach(function(b){b.addEventListener('click',function(){dash.setParams({fall:true});});});
 var timer=null;
 document.querySelectorAll('#bo-q').forEach(function(i){i.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(function(){dash.setParams({q:i.value.trim()});},160);});});
 document.querySelectorAll('#pesquisa').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();document.querySelectorAll('#bo-q').forEach(function(i){clearTimeout(timer);dash.setParams({q:i.value.trim()});i.blur();});});});
 document.querySelectorAll('#bo-clear').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#bo-q').forEach(function(i){i.value='';});dash.setParams({q:''});});});
 
 dash.draw('ic',function(e){var s=document.querySelector('.bo-sprite [data-icon='+e.getAttribute('data-ic')+']');if(s)e.replaceChildren(s.cloneNode(true));});
-dash.draw('views',function(box){var v=current();if(!v){box.replaceChildren();return;}
-box.replaceChildren.apply(box,views().filter(function(x){return x.country===v.country;}).map(function(x){var b=el('button','bo-view');b.type='button';b.setAttribute('aria-pressed',x.id===v.id?'true':'false');
-b.append(icon(x.period));var t=el('span','bo-view-txt');t.append(el('span','bo-view-name',x.period_label));t.append(el('span','bo-cap',PERIOD[x.period]));b.append(t);
-var bd=el('span','bo-badge');bd.append(mark(el('span',null,String(x.filmes)),'vistas','filmes',x.id));bd.append(x.filmes===1?' filme':' filmes');b.append(bd);
-b.addEventListener('click',function(){dash.setParams({view:x.id,all:false});});return b;}));});
-dash.draw('vname',function(e){var v=current();e.textContent=v?PLACE[v.country]+', '+v.period_label:'';});
+dash.draw('views',function(sel){var v=current();sel.replaceChildren.apply(sel,siblings().map(function(x){return new Option(x.period_label+' ('+x.filmes+(x.filmes===1?' filme)':' filmes)'),x.id);}));if(v)sel.value=v.id;sel.onchange=function(){dash.setParams({view:sel.value,all:false});};});
+dash.draw('vname',function(e){var v=current();e.textContent=v?v.period_label:'';});
+dash.draw('vplace',function(e){var v=current();e.textContent=v?PLACE[v.country]+', '+PERIOD[v.period].toLowerCase():'';});
+dash.draw('catalog',function(ol){var key=P().fsort||'mundo_receita',list=rowsOf('totais').slice();
+if(key==='title')list.sort(function(a,b){return a.title.localeCompare(b.title,'pt');});else list.sort(function(a,b){return (n(b[key])===null?-1:n(b[key]))-(n(a[key])===null?-1:n(a[key]));});
+var shown=P().fall?list:list.slice(0,60);
+ol.replaceChildren.apply(ol,shown.map(function(o,i){var li=el('li'),b=el('button','bo-catrow');b.type='button';b.setAttribute('aria-label','Ver todos os registos de '+o.title);
+b.append(el('span','bo-t',(i+1)+'. '+o.title));var vals=el('span','bo-catvals');
+function add(label,field,c,isMoney){var x=n(o[field]);if(x===null)return;var s=el('span',null,label+' ');s.append(mark(el('b',null,show(isMoney?'gross':'admissions',x,c,false)),'totais',field,o.id));vals.append(s);}
+add('Portugal, espectadores','pt_espectadores','PT',false);add('Portugal, receita','pt_receita','PT',true);add('EUA, receita','eua_receita','US',true);add('Mundo, receita','mundo_receita','US',true);
+b.append(vals);b.addEventListener('click',function(){openFilm(o.title);});li.append(b);return li;}));});
 dash.draw('scount',function(e){var v=current();if(!v){e.textContent='';return;}e.replaceChildren(mark(dotValue(v.filmes,{maximumFractionDigits:0},false),'vistas','filmes',v.id));});
 dash.draw('madm',function(e){var m=marketRow();if(!m||n(m.admissions)===null){e.textContent=ND;return;}e.replaceChildren(mark(dotValue(n(m.admissions),peopleOpts(false),isEst(m,'admissions')),'market','admissions',m.id));});
 dash.draw('mgross',function(e){var m=marketRow();if(!m||n(m.gross)===null){e.textContent=ND;return;}e.replaceChildren(mark(dotValue(n(m.gross),moneyOpts(m.country,false),false),'market','gross',m.id));});
-dash.draw('leaderval',function(e){var v=current(),t=byRank(1);if(!v||!t||t.v===null){e.textContent=ND;return;}var m=metricOf(v);e.replaceChildren(mark(dotValue(t.v,optsFor(m,t.r.country,false),isEst(t.r,m)),'films',m,t.r.id));});
-dash.draw('leaderunit',function(e){var v=current();e.textContent=v?(metricOf(v)==='gross'?'de receita':'espectadores'):'';});
+dash.draw('leaderval',function(e){var v=current(),t=byRank(1);if(!v||!t||t.v===null){e.textContent=ND;return;}var m=valueField(v);e.replaceChildren(mark(dotValue(t.v,optsFor(m,t.r.country,false),isEst(t.r,m)),'films',m,t.r.id));});
+dash.draw('leaderunit',function(e){var v=current();e.textContent=v?(metricOf(v)==='gross'?'de receita':'espectadores')+(valueField(v)!==metricOf(v)?', total acumulado':''):'';});
 dash.draw('leader',function(e){var t=byRank(1);if(!t||t.v===null){e.textContent=ND;return;}e.replaceChildren(mark(el('span',null,t.r.title),'films','title',t.r.id));});
 dash.draw('leaderalt',function(e){var t=byRank(1);e.textContent='';});
 dash.draw('mval',function(e){var v=current(),m=marketRow();if(!v||!m){e.textContent=ND;return;}var f=metricOf(v),x=n(m[f]);if(x===null){e.textContent=ND;return;}e.replaceChildren(mark(dotValue(x,optsFor(f,m.country,false),isEst(m,f)),'market',f,m.id));});
 dash.draw('share',function(e){var v=current();if(!v){e.textContent=ND;return;}var f=metricOf(v)==='gross'?'quota_receita':'quota_espectadores',row=rowsOf('quota').filter(function(r){return r.id===v.id;})[0],x=row?n(row[f]):null;if(x===null){e.textContent=ND;return;}
 e.replaceChildren(mark(el('b',null,x.toLocaleString('pt-PT')+' %'),'quota',f,v.id));});
-dash.draw('next',function(box){var v=current();if(!v){box.replaceChildren();return;}var m=metricOf(v),picks=[2,3,4].map(byRank).filter(function(x){return x&&x.v!==null;});
+dash.draw('next',function(box){var v=current();if(!v){box.replaceChildren();return;}var m=valueField(v),picks=[2,3,4].map(byRank).filter(function(x){return x&&x.v!==null;});
 if(!picks.length){box.replaceChildren(el('p','bo-note','Este período só tem um filme registado'));return;}
 box.replaceChildren.apply(box,picks.map(function(x){var b=el('button','bo-mini');b.type='button';b.setAttribute('aria-label','Ver todos os registos de '+x.r.title);
 var top=el('span','bo-pill');top.append(icon('film'));top.append(x.rank+'.º');b.append(top);
@@ -345,20 +407,20 @@ b.append(el('span','bo-mini-t',x.r.title));b.addEventListener('click',function()
 dash.draw('list',function(ol){
 if(dash.data('films').status==='error'){ol.replaceChildren(el('li','bo-note','Não foi possível carregar os filmes. Atualiza a página para tentar outra vez.'));return;}
 var v=current(),list=viewRows();if(!v||!list.length){ol.replaceChildren();return;}
-var m=metricOf(v),max=0;list.forEach(function(x){if(x.v!==null&&x.v>max)max=x.v;});
+var m=metricOf(v),F=valueField(v),max=0;list.forEach(function(x){if(x.v!==null&&x.v>max)max=x.v;});
 var shown=P().all?list:list.slice(0,30);
 var fmtDate=new Intl.DateTimeFormat('pt-PT',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
 ol.replaceChildren.apply(ol,shown.map(function(x){var r=x.r,li=el('li'),b=el('button','bo-rowbtn');b.type='button';b.setAttribute('aria-label','Ver todos os registos de '+r.title);
 b.append(el('span','bo-rank',String(x.rank)));
 var body=el('span','bo-body');body.append(el('span','bo-t',r.title));
 var meta=el('span','bo-meta'),s;
-if(x.cum!==null){s=el('span');s.append(icon('ticket'));s.append('Acumulado ');s.append(valueNode(r,'cum_'+m,false));meta.append(s);}
+if(x.cum!==null){s=el('span');s.append(icon('ticket'));s.append(F===m?'Acumulado ':'No fim de semana ');s.append(valueNode(r,F===m?'cum_'+m:m,false));meta.append(s);}
 if(x.ch!==null){s=el('span',x.ch>0?'bo-up':null);s.append(icon(x.ch>0?'up':'down'));s.append(mark(el('span',null,(x.ch>0?'+':'')+x.ch.toLocaleString('pt-PT')+' %'),'films','change_pct',r.id));s.append(' face à semana anterior');meta.append(s);}
 if(r.release){s=el('span');s.append(icon('week'));s.append('Estreia a '+fmtDate.format(new Date(r.release+'T00:00:00Z')));meta.append(s);}
 if(r.distributor){s=el('span');s.append(icon('film'));s.append(r.distributor);meta.append(s);}
 if(meta.childNodes.length)body.append(meta);
 var track=el('span','bo-track'),fill=el('span',x.rank===1?'bo-fill bo-first':'bo-fill');fill.style.transform='scaleX('+(x.v===null||!max?0:Math.max(0.01,x.v/max))+')';track.append(fill);
-b.append(body);var num=el('span','bo-num');num.append(valueNode(r,m,true));b.append(num);b.append(track);
+b.append(body);var num=el('span','bo-num');num.append(valueNode(r,F,true));b.append(num);b.append(track);
 b.addEventListener('click',function(){openFilm(r.title);});li.append(b);return li;}));});
 
 dash.draw('sheets',function(box){
@@ -366,7 +428,7 @@ var q=query();if(!q){box.replaceChildren();return;}
 var groups={},order=[];rowsOf('films').forEach(function(r){if(!groups[r.film]){groups[r.film]=[];order.push(r.film);}groups[r.film].push(r);});
 var hits=order.filter(function(k){return groups[k].some(function(r){return norm(r.title).indexOf(q)>=0||norm(r.alt).indexOf(q)>=0;});});
 if(!hits.length){box.replaceChildren(el('p','bo-note','Nenhum filme com esse nome. Experimenta o título original ou só uma palavra.'));return;}
-var rank={PT:0,US:1};
+var rank={PT:0,US:1,WW:2};
 var cards=hits.slice(0,12).map(function(k){var rs=groups[k].slice().sort(function(a,b){return (rank[a.country]-rank[b.country])||(ORDER[a.period]-ORDER[b.period]);});
 var pt=rs.filter(function(r){return r.country==='PT';})[0],first=pt||rs[0];
 var card=el('article','bo-card');card.append(el('h3','bo-sheet-title',first.title));

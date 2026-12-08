@@ -26,7 +26,7 @@ CSV separado por ponto e vírgula, com cabeçalho, sem aspas, em UTF-8.
 
 `market.csv`: `id;country;period;period_label;gross;admissions;adm_est;view`
 
-- `country`: `PT` ou `US`. `period`: `week`, `month` ou `year`.
+- `country`: `PT`, `US` ou `WW` (mundo, só receita anual). `period`: `week`, `month` ou `year`.
 - `period_label`: texto mostrado, sem travessões (`4 a 6 dez 2026`, `nov 2026`, `2026 até 6 dez`).
 - `gross`: euros em Portugal, dólares nos EUA, número inteiro. Vazio quando a fonte não publica.
 - `adm_est`: `1` quando os espectadores são estimativa (EUA: receita a dividir por 11,96).
@@ -37,7 +37,7 @@ CSV separado por ponto e vírgula, com cabeçalho, sem aspas, em UTF-8.
 ## Endereços diretos
 
 Os filtros ficam no endereço, por isso podes partilhar uma vista ou uma pesquisa:
-`?view=us-year-2026-ate-6-dez`, `?q=aranha`, `?metric=gross`.
+`?view=us-year-2026-ate-6-dez`, `?q=aranha`, `?metric=gross`, `?page=films`, `?scope=cum`.
 
 ## Local
 
