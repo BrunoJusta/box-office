@@ -45,9 +45,10 @@ Os filtros ficam no endereço, por isso podes partilhar uma vista ou uma pesquis
 
 ## Atualização automática
 
-O ficheiro `.github/workflows/update.yml` corre `scripts/update.py` às segundas, terças e quintas (07:17 UTC) e grava `films.csv`, `market.csv` e `titles.json` quando há dados novos. Também se pode correr à mão no separador Actions do GitHub, em "Atualizar box office", com "Run workflow".
+O ficheiro `.github/workflows/update.yml` corre `scripts/update.py` às segundas, terças e quintas (07:17 UTC) e grava `films.csv`, `market.csv`, `titles.json` e `data/us_charts.json` quando há dados novos. Também se pode correr à mão no separador Actions do GitHub, em "Atualizar box office", com "Run workflow".
 
-- EUA e Mundo: the-numbers.com (fim de semana, ano e ranking mundial).
-- Portugal: ficheiro de rankings do ICA, encontrado em ica-ip.pt/pt/downloads/box-office.
+- EUA: the-numbers.com. Todos os fins de semana do ano (50 filmes cada), o top 100 do ano e os meses. Um mês é a soma das semanas de sexta a quinta cujo meio cai nesse mês. O total anual das salas é a soma dessas semanas mais o último fim de semana.
+- Mundo: top 100 mundial do ano, da mesma fonte.
+- Portugal: ficheiro de rankings do ICA, encontrado em ica-ip.pt/pt/downloads/box-office. Todos os fins de semana do ano (40 filmes cada), o top 40 do ano e os meses. Um mês é a soma das semanas de quinta a quarta que o ICA atribui a esse mês; por filme só entram os 20 primeiros de cada semana.
 - `titles.json` guarda a correspondência entre o título português e o título mostrado. Para corrigir um título, muda o campo `title` dessa entrada e apaga o campo `auto`; a correção passa a valer nas atualizações seguintes.
-- Os meses (`period` = `month`) não são atualizados automaticamente.
+- `data/us_charts.json` é a cache das tabelas semanais dos EUA, para não voltar a pedir o ano inteiro em cada execução.
