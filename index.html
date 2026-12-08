@@ -135,7 +135,19 @@ body{margin:0;background-color:var(--color-bg)}
 .bo-filters .bo-tg .bo-ic{display:none}
 .bo-stepper .bo-round{width:36px;height:36px}
 .bo .bo-viewsel{flex:0 1 auto;width:auto;min-width:150px;height:40px}
-@container (max-width:700px){.bo-filters{margin-left:0;flex:1 0 100%;justify-content:flex-start}}
+@container (max-width:700px){
+.bo-pages{margin-left:auto}
+.bo-tabs{order:1;flex:1 0 100%;gap:18px}
+.bo-searchbox{order:2;flex:1 1 100%;max-width:100%;box-sizing:border-box}
+.bo-searchbox .bo-input{min-width:0}
+.bo-filters{order:3;margin-left:0;flex:1 0 100%;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:8px}
+.bo-period{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.bo-filters .bo-toggle{display:flex;align-self:stretch;min-width:0}
+.bo-filters .bo-tg{flex:1 1 0;min-width:0;justify-content:center;padding:0 2px;height:40px;font-size:12px;white-space:nowrap}
+#bo-metric .bo-tg,#bo-scope .bo-tg{flex:1 1 auto}
+.bo-stepper .bo-round{width:40px;height:40px;flex:none}
+.bo .bo-viewsel{flex:1 1 auto;min-width:0;width:100%;height:44px}
+}
 @media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-mini:hover,.bo-catrow:hover{background-color:var(--color-bg)}.bo-tab:hover{color:var(--ink)}}
 @media (prefers-reduced-motion:no-preference){
 .bo-view,.bo-tg,.bo-mini,.bo-pillbtn,.bo-round{transition:transform 140ms var(--ease),background-color 140ms ease,color 140ms ease}
