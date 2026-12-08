@@ -125,7 +125,16 @@ body{margin:0;background-color:var(--color-bg)}
 .bo-details summary{cursor:pointer;padding:6px 0;color:var(--ink)}
 .bo-details li{margin:4px 0}
 @container (min-width:520px){.bo-heroes{gap:14px}.bo-hero{padding:22px 18px}.bo-htitle{font-size:15px}.bo-stat-n{font-size:38px;min-height:38px}.bo-mini-n{font-size:34px}}
-@container (min-width:880px){.bo-shell{grid-template-columns:264px minmax(0,1fr);gap:28px}.bo-views{flex-direction:column;overflow:visible;padding:0}.bo-view{flex:1 1 auto}}
+.bo-side{flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.bo-filters{order:1;margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px 10px}
+.bo-tabs{order:2;flex:1 1 auto}
+.bo-searchbox{order:3;flex:1 1 240px;max-width:420px;min-width:0}
+.bo-period{flex-direction:row;flex-wrap:wrap;align-items:center}
+.bo-toggle,.bo-pages{align-self:center}
+.bo-tg{height:36px;padding:0 12px}
+.bo-filters .bo-tg .bo-ic{display:none}
+.bo-stepper .bo-round{width:36px;height:36px}
+.bo .bo-viewsel{flex:0 1 auto;width:auto;min-width:150px;height:40px}
 @media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-mini:hover,.bo-catrow:hover{background-color:var(--color-bg)}.bo-tab:hover{color:var(--ink)}}
 @media (prefers-reduced-motion:no-preference){
 .bo-view,.bo-tg,.bo-mini,.bo-pillbtn,.bo-round{transition:transform 140ms var(--ease),background-color 140ms ease,color 140ms ease}
@@ -167,12 +176,14 @@ body{margin:0;background-color:var(--color-bg)}
 <input class='bo-input' id='bo-q' name='q' type='search' inputmode='search' enterkeyhint='search' autocomplete='off' spellcheck='false' placeholder='Procurar filme…'>
 <button type='button' class='bo-round' id='bo-clear' aria-label='Limpar a pesquisa' hidden><span class='bo-ic' data-draw='ic' data-ic='x'></span></button>
 </form>
+<div class='bo-filters'>
 <div class='bo-period' id='periodos'>
 <div class='bo-toggle' role='group' aria-label='Tipo de período'><button type='button' class='bo-tg' data-ptype='week' aria-pressed='true'><span class='bo-ic' data-draw='ic' data-ic='week'></span>Semana</button><button type='button' class='bo-tg' data-ptype='month' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='month'></span>Mês</button><button type='button' class='bo-tg' data-ptype='year' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='year'></span>Ano</button></div>
 <div class='bo-stepper'><button type='button' class='bo-round' id='bo-prev' aria-label='Período anterior'><span class='bo-ic' data-draw='ic' data-ic='left'></span></button><label class='bo-sr' for='bo-view'>Escolher o período</label><select class='dash-select bo-viewsel' id='bo-view' name='view' data-draw='views' data-source='vistas'></select><button type='button' class='bo-round' id='bo-next' aria-label='Período seguinte'><span class='bo-ic' data-draw='ic' data-ic='right'></span></button></div>
 </div>
 <div class='bo-toggle' id='bo-metric' role='group' aria-label='Medida'><button type='button' class='bo-tg' data-metric='admissions' aria-pressed='true'><span class='bo-ic' data-draw='ic' data-ic='users'></span>Espectadores</button><button type='button' class='bo-tg' data-metric='gross' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='banknote'></span>Dinheiro</button></div>
-<div class='bo-toggle' id='bo-scope' role='group' aria-label='Valor mostrado'><button type='button' class='bo-tg' data-scope='period' aria-pressed='true'>Fim de semana</button><button type='button' class='bo-tg' data-scope='cum' aria-pressed='false'>Total acumulado</button></div>
+<div class='bo-toggle' id='bo-scope' role='group' aria-label='Valor mostrado'><button type='button' class='bo-tg' data-scope='period' aria-pressed='true'>No período</button><button type='button' class='bo-tg' data-scope='cum' aria-pressed='false'>Acumulado</button></div>
+</div>
 </aside>
 <div class='bo-main'>
 <div class='bo-headline' id='titulo'><span class='bo-eyebrow'><span class='bo-ic' data-draw='ic' data-ic='ticket'></span><span data-draw='vplace'></span></span><h1 class='bo-title' data-draw='vname'></h1></div>
@@ -377,7 +388,7 @@ document.querySelectorAll('#pesquisa').forEach(function(f){f.addEventListener('s
 document.querySelectorAll('#bo-clear').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#bo-q').forEach(function(i){i.value='';});dash.setParams({q:''});});});
 
 dash.draw('ic',function(e){var s=document.querySelector('.bo-sprite [data-icon='+e.getAttribute('data-ic')+']');if(s)e.replaceChildren(s.cloneNode(true));});
-dash.draw('views',function(sel){var v=current();sel.replaceChildren.apply(sel,siblings().map(function(x){return new Option(x.period_label+' ('+x.filmes+(x.filmes===1?' filme)':' filmes)'),x.id);}));if(v)sel.value=v.id;sel.onchange=function(){dash.setParams({view:sel.value,all:false});};});
+dash.draw('views',function(sel){var v=current();sel.replaceChildren.apply(sel,siblings().map(function(x){return new Option(x.period_label,x.id);}));if(v)sel.value=v.id;sel.onchange=function(){dash.setParams({view:sel.value,all:false});};});
 dash.draw('vname',function(e){var v=current();e.textContent=v?v.period_label:'';});
 dash.draw('vplace',function(e){var v=current();e.textContent=v?PLACE[v.country]+', '+PERIOD[v.period].toLowerCase():'';});
 dash.draw('catalog',function(ol){var key=P().fsort||'mundo_receita',list=rowsOf('totais').slice();
