@@ -10,13 +10,15 @@ Regras:
   - cada fonte e independente: se uma falhar, as outras atualizam na mesma
   - titles.json guarda as correspondencias de titulos e pode ser corrigido a mao
 """
-import csv, datetime, difflib, html, io, json, os, re, sys, unicodedata, urllib.request
+import csv, datetime, difflib, html, io, json, os, re, sys, time, unicodedata, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'}
 MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
 MON = {m: i + 1 for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'])}
 MONTHS = {m: i + 1 for i, m in enumerate(['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])}
+TOP = 50
+MESES = ['janeiro', 'fevereiro', 'marco', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 ENGLISH = {'US', 'GB', 'IE', 'CA', 'AU', 'NZ'}
 FH = ['id', 'country', 'period', 'period_label', 'title', 'gross', 'admissions', 'adm_est', 'cum_gross', 'cum_admissions', 'change_pct', 'release', 'distributor', 'film', 'alt', 'view']
 MH = ['id', 'country', 'period', 'period_label', 'gross', 'admissions', 'adm_est', 'view']
@@ -172,33 +174,87 @@ class Store:
 
 # ---------------------------------------------------------------- EUA
 
-def us_weekend(st):
-    page = get('https://www.the-numbers.com/weekend-box-office-chart').decode('utf-8', 'replace')
-    m = re.search(r'Weekend Domestic Box Office (?:Chart for )?([A-Z][a-z]+) (\d{1,2}), (\d{4})', txt(page))
-    fri = datetime.date(int(m.group(3)), MONTHS[m.group(1)], int(m.group(2)))
-    sun = fri + datetime.timedelta(days=2)
-    lab = span(fri, sun)
-    t = [x for x in tables(page) if x and 'Title' in x[0] and 'Total Gross' in x[0]][0]
-    h = t[0]
-    rows = [r for r in t[1:] if len(r) == len(h) and num(r[h.index('Gross')])]
-    if len(rows) < 5:
-        raise ValueError('tabela de fim de semana com poucas linhas')
+def fridays(year, today):
+    d = datetime.date(year, 1, 1)
+    d += datetime.timedelta(days=(4 - d.weekday()) % 7)
+    while d <= today and d.year == year:
+        yield d
+        d += datetime.timedelta(days=7)
+
+
+def chart(cache, kind, fri, today):
+    """Tabela de um fim de semana (sex a dom) ou de uma semana (sex a qui) dos EUA, com cache em data/us_charts.json."""
+    last = fri + datetime.timedelta(days=2 if kind == 'weekend' else 6)
+    if last >= today:
+        return None
+    k = kind + '/' + fri.isoformat()
+    if k in cache and (today - last).days > 10:
+        return cache[k]
+    try:
+        page = get('https://www.the-numbers.com/box-office-chart/%s/%04d/%02d/%02d' % (kind, fri.year, fri.month, fri.day)).decode('utf-8', 'replace')
+        time.sleep(0.4)
+        m = re.search(r'Box Office Chart for ([A-Z][a-z]+) (\d{1,2}), (\d{4})', txt(re.search(r'<title>(.*?)</title>', page, re.S).group(1)))
+        if not m or datetime.date(int(m.group(3)), MONTHS[m.group(1)], int(m.group(2))) != fri:
+            return cache.get(k)
+        t = [x for x in tables(page) if x and 'Title' in x[0] and 'Total Gross' in x[0]][0]
+        h = t[0]
+        rows = []
+        for r in t[1:]:
+            if len(r) == len(h) and num(r[h.index('Gross')]):
+                ch = num(r[h.index('Weekly Change')])
+                rows.append([r[h.index('Title')], int(num(r[h.index('Gross')])), '' if ch is None else int(ch), int(num(r[h.index('Total Gross')]) or 0)])
+        rep = [num(c) for r in t if 'Reporting' in ' '.join(r) for c in r]
+        rep = [x for x in rep if x and x > 100000]
+        if len(rows) < 5:
+            return cache.get(k)
+        cache[k] = dict(rows=rows, total=int(rep[0]) if rep else sum(r[1] for r in rows))
+    except Exception as e:
+        say('  EUA', k, 'falhou:', repr(e)[:100])
+    return cache.get(k)
+
+
+def us(st, today):
+    year = (today - datetime.timedelta(days=3)).year
+    cp = os.path.join(ROOT, 'data', 'us_charts.json')
+    cache = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
     price = ticket_price(st)
-    v = view('US', 'week', lab)
-    st.drop(lambda r: r['view'] == v)
-    total = 0
-    for r in rows:
-        g = num(r[h.index('Gross')])
-        cg = num(r[h.index('Total Gross')])
-        ch = num(r[h.index('Weekly Change')])
-        total += g
-        st.add('US', 'week', lab, r[h.index('Title')], g, g / price, 1, cg, cg / price if cg else '', '' if ch is None else int(ch))
-    rep = [num(c) for r in t for c in r if 'Reporting' in ' '.join(r)]
-    rep = [x for x in rep if x and x > 100000]
-    total = rep[0] if rep else total
-    st.add_market('US', 'week', lab, total, total / price, 1)
-    say('EUA fim de semana:', lab, len(rows), 'filmes, total', int(total))
-    return sun
+    ends, months, mtot, ytot = [], {}, {}, 0
+    wk = []
+    for fri in fridays(year, today):
+        we = chart(cache, 'weekend', fri, today)
+        wy = chart(cache, 'weekly', fri, today)
+        if we:
+            wk.append((fri, we))
+        if wy:
+            mid = fri + datetime.timedelta(days=3)
+            mk = (mid.year, mid.month)
+            mtot[mk] = mtot.get(mk, 0) + wy['total']
+            ytot += wy['total']
+            for t, g, ch, cg in wy['rows']:
+                months.setdefault(mk, {})
+                months[mk][t] = months[mk].get(t, 0) + g
+        elif we:
+            ytot += we['total']
+    os.makedirs(os.path.dirname(cp), exist_ok=True)
+    json.dump(cache, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    if len(wk) < 1:
+        raise ValueError('sem fins de semana dos EUA')
+    st.drop(lambda r: r['country'] == 'US' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
+    st.drop_market(lambda r: r['country'] == 'US' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
+    for fri, we in wk:
+        sun = fri + datetime.timedelta(days=2)
+        lab = span(fri, sun)
+        for t, g, ch, cg in we['rows'][:TOP]:
+            st.add('US', 'week', lab, t, g, g / price, 1, cg or '', cg / price if cg else '', ch)
+        st.add_market('US', 'week', lab, we['total'], we['total'] / price, 1)
+    for (y, mo), films in months.items():
+        lab = '%s %d' % (MES[mo - 1], y)
+        for t, g in sorted(films.items(), key=lambda x: -x[1])[:TOP]:
+            st.add('US', 'month', lab, t, g, g / price, 1)
+        st.add_market('US', 'month', lab, mtot[(y, mo)], mtot[(y, mo)] / price, 1)
+    upto = wk[-1][0] + datetime.timedelta(days=2)
+    say('EUA:', len(wk), 'fins de semana,', len(months), 'meses (soma das semanas de sexta a quinta), ultimo', span(wk[-1][0], upto))
+    return upto, ytot
 
 
 def ticket_price(st):
@@ -208,7 +264,7 @@ def ticket_price(st):
     return 11.96
 
 
-def us_year(st, upto):
+def us_year(st, upto, ytot=0):
     y = upto.year
     page = get('https://www.the-numbers.com/market/%d/top-grossing-movies' % y).decode('utf-8', 'replace')
     t = [x for x in tables(page) if x and 'Movie' in x[0] and 'Tickets Sold' in x[0]][0]
@@ -227,9 +283,9 @@ def us_year(st, upto):
         dist = r[h.index('Distributor')]
         dist = '' if dist.endswith('…') or dist.endswith('...') else dist
         st.add('US', 'year', lab, r[h.index('Movie')], num(r[gi]), num(r[h.index('Tickets Sold')]), 1, rel=rel, dist=dist)
-    # a fonte nao publica o total anual de todas as salas: fica vazio em vez de um valor antigo
+    # total anual de todas as salas: soma das semanas completas mais o ultimo fim de semana
     st.drop_market(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
-    st.add_market('US', 'year', lab, None, None, 1)
+    st.add_market('US', 'year', lab, ytot or None, ytot / ticket_price(st) if ytot else None, 1)
     say('EUA ano:', lab, len(rows), 'filmes')
 
 
@@ -303,6 +359,10 @@ def pt_title(st, pt, orig='', iso='', usix=None):
     return title, film, ('' if title == pt else pt)
 
 
+def base(t):
+    return slug(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', clean(t)))
+
+
 def portugal(st):
     import openpyxl
     page = get('https://www.ica-ip.pt/pt/downloads/box-office/').decode('utf-8', 'replace')
@@ -314,71 +374,125 @@ def portugal(st):
     wb = openpyxl.load_workbook(io.BytesIO(get(url)), data_only=True)
     usix = st.us_index()
 
-    # titulos originais e paises, da folha de detalhe
+    # o que cada folha sabe de cada filme: titulo original, paises, distribuidor
+    info = {}
     det = sheet(wb, 'FDS DETALHE')
     hi = [i for i, r in enumerate(det) if any(slug(c or '') == 'titulo-original' for c in r)][0]
-    dh = det[hi]
-    ct, co_, ci = col(dh, 'titulo'), col(dh, 'titulo', 'original'), col(dh, 'iso')
-    ct = [i for i, c in enumerate(dh) if slug(c or '') == 'titulo'][0]
-    cd = [i for i, c in enumerate(dh) if slug(c or '') == 'distribuidor']
-    extra = {}
+    dh = [slug(c or '') for c in det[hi]]
     for r in det[hi + 1:]:
-        if r[ct]:
-            extra[slug(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', clean(r[ct])))] = (r[co_], r[ci], clean(r[cd[0]]) if cd else '')
+        if r[dh.index('titulo')]:
+            info[base(r[dh.index('titulo')])] = dict(orig=r[dh.index('titulo-original')], iso=r[dh.index('iso')], dist=clean(r[dh.index('distribuidor')]))
 
-    # fim de semana mais recente
-    fds = sheet(wb, 'FDS')
-    hi = [i for i, r in enumerate(fds) if r and slug(r[0] or '') == 'n'][0]
-    h = fds[hi]
-    c_t, c_rel, c_days = 1, col(h, 'estreia'), col(h, 'dias')
-    c_g = [i for i, c in enumerate(h) if 'receita' in slug(c or '')]
-    c_a = [i for i, c in enumerate(h) if 'espectadores' in slug(c or '')]
-    rows = [r for r in fds[hi + 1:] if r[c_t] and isinstance(r[c_g[0]], (int, float))]
-    if len(rows) < 5:
-        raise ValueError('folha FDS com poucas linhas')
-    ends = {}
-    for r in rows:
-        d = day(r[c_rel])
-        if d and isinstance(r[c_days], (int, float)):
-            e = d + datetime.timedelta(days=int(r[c_days]) - 1)
-            ends[e] = ends.get(e, 0) + 1
-    sun = max(ends, key=ends.get)
-    thu = sun - datetime.timedelta(days=3)
-    lab = span(thu, sun)
-    v = view('PT', 'week', lab)
-    prev = [r for r in st.films if r['country'] == 'PT' and r['period'] == 'week' and r['view'] != v]
-    prev_lab = max(set(r['period_label'] for r in prev), key=when) if prev else None
-    gap = (datetime.date(*when(lab)) - datetime.date(*when(prev_lab))).days if prev_lab else 0
-    before = {r['film']: int(r['admissions']) for r in prev if r['period_label'] == prev_lab and r['admissions']} if gap == 7 else {}
-    st.drop(lambda r: r['view'] == v)
-    sg = sa = 0
-    for r in rows:
-        pt = clean(r[c_t])
-        o, iso, dist = extra.get(slug(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', pt)), ('', '', ''))
-        title, film, alt = pt_title(st, pt, o, iso, usix)
-        g, a = r[c_g[0]], r[c_a[0]]
-        sg += g or 0
-        sa += a or 0
-        d = day(r[c_rel])
-        ch = round((a / before[film] - 1) * 100, 1) if a and before.get(film) else ''
-        st.add('PT', 'week', lab, title, float(g), int(a) if a is not None else '', 0, float(r[c_g[1]]) if len(c_g) > 1 and r[c_g[1]] else '',
-               int(r[c_a[1]]) if len(c_a) > 1 and r[c_a[1]] else '', ch, d.isoformat() if d else '', dist, film, alt)
-    st.add_market('PT', 'week', lab, sg, sa, 0)
-    say('Portugal fim de semana:', lab, len(rows), 'filmes,', int(sa), 'espectadores,', int(sg), 'euros')
+    # semanas completas (quinta a quarta), para os meses
+    weeks = {}
+    cur = None
+    for r in sheet(wb, 'ACUMULADOS'):
+        m = re.match(r'RANKING DA SEMANA (\d{2}-\d{2}-\d{4} a \d{2}-\d{2}-\d{4})', str(r[0] or ''))
+        if m:
+            cur = weeks.setdefault(m.group(1), [])
+        elif cur is not None and str(r[0] or '').strip().isdigit() and r[1] and isinstance(r[6], (int, float)):
+            cur.append((clean(r[1]), r[6], r[7] or 0))
+            info.setdefault(base(r[1]), dict(orig='', iso=r[4] or '', dist=clean(r[2])))
 
-    # total do ano e data de referencia, da evolucao semanal
-    evo = sheet(wb, 'EVOLUCAO SEMANAL')
+    def resolve(pt):
+        i = info.get(base(pt), {})
+        return pt_title(st, pt, i.get('orig', ''), i.get('iso', ''), usix) + (i.get('dist', ''),)
+
+    # todos os fins de semana do ano
+    fa = sheet(wb, 'FIM_DE_SEMANA_ACUMULADOS')
+    blocks = []
+    for i, r in enumerate(fa):
+        if r and slug(r[0] or '') == 'n':
+            h = r
+            rows = []
+            for x in fa[i + 1:]:
+                if not str(x[0] or '').strip().isdigit():
+                    break
+                rows.append(x)
+            if rows:
+                blocks.append((h, rows))
+    if not blocks:
+        raise ValueError('folha FIM_DE_SEMANA_ACUMULADOS sem dados')
+    out = []
+    for h, rows in blocks:
+        c_rel, c_days = col(h, 'estreia'), col(h, 'dias')
+        c_g = [i for i, c in enumerate(h) if 'receita' in slug(c or '')]
+        c_a = [i for i, c in enumerate(h) if 'espectadores' in slug(c or '')]
+        ends = {}
+        for r in rows:
+            d = day(r[c_rel])
+            if d and isinstance(r[c_days], (int, float)) and d.year >= 2000:
+                e = d + datetime.timedelta(days=int(r[c_days]) - 1)
+                if e.weekday() == 6:
+                    ends[e] = ends.get(e, 0) + 1
+        if not ends:
+            continue
+        sun = max(ends, key=ends.get)
+        out.append((sun, rows, c_rel, c_g, c_a))
+    out.sort(key=lambda x: x[0])
+    year = out[-1][0].year
+    # o fim de semana mais recente primeiro, para os titulos originais ficarem registados
+    for r in out[-1][1]:
+        resolve(clean(r[1]))
+    st.drop(lambda r: r['country'] == 'PT' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
+    st.drop_market(lambda r: r['country'] == 'PT' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
+    before, prev_sun = {}, None
+    for sun, rows, c_rel, c_g, c_a in out:
+        lab = span(sun - datetime.timedelta(days=3), sun)
+        now = {}
+        sg = sa = 0
+        for r in rows:
+            title, film, alt, dist = resolve(clean(r[1]))
+            g, a = r[c_g[0]] or 0, r[c_a[0]] or 0
+            sg += g
+            sa += a
+            now[film] = a
+            d = day(r[c_rel])
+            ch = round((a / before[film] - 1) * 100, 1) if a and before.get(film) and prev_sun and (sun - prev_sun).days == 7 else ''
+            st.add('PT', 'week', lab, title, float(g), int(a), 0, float(r[c_g[1]]) if r[c_g[1]] else '', int(r[c_a[1]]) if r[c_a[1]] else '', ch,
+                   d.isoformat() if d else '', dist, film, alt)
+        st.add_market('PT', 'week', lab, sg, sa, 0)
+        before, prev_sun = now, sun
+    say('Portugal:', len(out), 'fins de semana, ultimo', span(out[-1][0] - datetime.timedelta(days=3), out[-1][0]), 'com', len(out[-1][1]), 'filmes')
+
+    # total do ano, meses e data de referencia, da evolucao semanal
     yg = ya = 0
     last = None
-    for r in evo:
-        m = re.match(r'(\d{2})-(\d{2})-(\d{4}) a (\d{2})-(\d{2})-(\d{4})', str(r[2] or '')) if len(r) > 5 else None
+    mk = {}
+    wmonth = {}
+    for r in sheet(wb, 'EVOLUCAO SEMANAL'):
+        m = re.match(r'(\d{2}-\d{2}-\d{4}) a (\d{2})-(\d{2})-(\d{4})', str(r[2] or '')) if len(r) > 5 else None
         if m and isinstance(r[3], (int, float)) and isinstance(r[5], (int, float)):
             yg += r[3]
             ya += r[5]
-            last = datetime.date(int(m.group(6)), int(m.group(5)), int(m.group(4)))
+            last = datetime.date(int(m.group(4)), int(m.group(3)), int(m.group(2)))
+            mo = slug(r[1] or '')
+            if mo in MESES:
+                key = (int(r[0]) if str(r[0]).isdigit() else last.year, MESES.index(mo) + 1)
+                wmonth[str(r[2]).strip()] = key
+                t = mk.setdefault(key, [0, 0])
+                t[0] += r[3]
+                t[1] += r[5]
     if not last:
         raise ValueError('folha EVOLUCAO SEMANAL sem semanas')
-    year = sun.year if last.year != sun.year else last.year
+    nm = 0
+    for key in sorted(mk):
+        films = {}
+        for wk, rows in weeks.items():
+            if wmonth.get(wk) == key:
+                for t, g, a in rows:
+                    f = films.setdefault(base(t), [t, 0, 0])
+                    f[1] += g
+                    f[2] += a
+        if not films:
+            continue
+        lab = '%s %d' % (MES[key[1] - 1], key[0])
+        for t, g, a in sorted(films.values(), key=lambda x: -x[2])[:TOP]:
+            title, film, alt, dist = resolve(t)
+            st.add('PT', 'month', lab, title, float(g), int(a), 0, dist=dist, film=film, alt=alt)
+        st.add_market('PT', 'month', lab, mk[key][0], mk[key][1], 0)
+        nm += 1
+    say('Portugal:', nm, 'meses (soma das semanas de quinta a quarta, 20 filmes por semana)')
     ylab = span(datetime.date(last.year, 1, 1), last)
 
     # filmes mais vistos do ano
@@ -391,27 +505,30 @@ def portugal(st):
         st.drop(lambda r: r['country'] == 'PT' and r['period'] == 'year' and str(last.year) in r['period_label'])
         st.drop_market(lambda r: r['country'] == 'PT' and r['period'] == 'year' and str(last.year) in r['period_label'])
         for r in rows:
-            title, film, alt = pt_title(st, r[1], usix=usix)
+            title, film, alt, dist = resolve(clean(r[1]))
             st.add('PT', 'year', ylab, title, float(r[cg]), int(r[ca]), 0, dist=clean(r[cdist]), film=film, alt=alt)
         st.add_market('PT', 'year', ylab, yg, ya, 0)
         say('Portugal ano:', ylab, len(rows), 'filmes,', int(ya), 'espectadores,', int(yg), 'euros')
+    pend = sorted(v['pt'] for v in st.titles.values() if v.get('auto') == 'pt')
+    say('Titulos que ficaram em portugues por falta de titulo ingles:', len(pend))
 
 
 def main():
     st = Store()
     before = (len(st.films), len(st.market))
     failed = []
-    upto = None
+    today = datetime.date.today()
+    upto, ytot = today - datetime.timedelta(days=1), 0
     try:
-        upto = us_weekend(st)
+        upto, ytot = us(st, today)
     except Exception as e:
-        failed.append('EUA fim de semana: ' + repr(e)[:200])
-    upto = upto or (datetime.date.today() - datetime.timedelta(days=1))
-    for name, fn in (('EUA ano', lambda: us_year(st, upto)), ('Mundo', lambda: world(st, upto)), ('Portugal', lambda: portugal(st))):
+        failed.append('EUA semanas: ' + repr(e)[:200])
+    for name, fn in (('EUA ano', lambda: us_year(st, upto, ytot)), ('Mundo', lambda: world(st, upto)), ('Portugal', lambda: portugal(st))):
         try:
             fn()
         except Exception as e:
-            failed.append(name + ': ' + repr(e)[:200])
+            import traceback
+            failed.append(name + ': ' + repr(e)[:200] + ' ' + traceback.format_exc()[-300:].replace('\n', ' | '))
     for f in failed:
         say('FALHOU', f)
     for r in st.films:
