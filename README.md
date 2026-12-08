@@ -42,3 +42,12 @@ Os filtros ficam no endereço, por isso podes partilhar uma vista ou uma pesquis
 ## Local
 
 `python3 -m http.server` na pasta e abre `http://localhost:8000`. Abrir o ficheiro com duplo clique não funciona, porque o browser não deixa ler os CSV a partir de `file://`.
+
+## Atualização automática
+
+O ficheiro `.github/workflows/update.yml` corre `scripts/update.py` às segundas, terças e quintas (07:17 UTC) e grava `films.csv`, `market.csv` e `titles.json` quando há dados novos. Também se pode correr à mão no separador Actions do GitHub, em "Atualizar box office", com "Run workflow".
+
+- EUA e Mundo: the-numbers.com (fim de semana, ano e ranking mundial).
+- Portugal: ficheiro de rankings do ICA, encontrado em ica-ip.pt/pt/downloads/box-office.
+- `titles.json` guarda a correspondência entre o título português e o título mostrado. Para corrigir um título, muda o campo `title` dessa entrada e apaga o campo `auto`; a correção passa a valer nas atualizações seguintes.
+- Os meses (`period` = `month`) não são atualizados automaticamente.

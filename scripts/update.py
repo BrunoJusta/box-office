@@ -218,7 +218,6 @@ def us_year(st, upto):
     if len(rows) < 20:
         raise ValueError('tabela anual com poucas linhas')
     lab = '%d até %d %s' % (y, upto.day, MES[upto.month - 1])
-    old = [r for r in st.market if r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label']]
     st.drop(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
     for r in rows:
         rel = ''
@@ -228,29 +227,9 @@ def us_year(st, upto):
         dist = r[h.index('Distributor')]
         dist = '' if dist.endswith('…') or dist.endswith('...') else dist
         st.add('US', 'year', lab, r[h.index('Movie')], num(r[gi]), num(r[h.index('Tickets Sold')]), 1, rel=rel, dist=dist)
-    # total do mercado: pagina de resumo anual; se nao der, mantem-se o valor anterior
-    tot = None
-    try:
-        mp = get('https://www.the-numbers.com/market/%d/summary' % y).decode('utf-8', 'replace')
-        tbs = [tb for tb in tables(mp) if tb]
-        for tb in tbs:
-            for r in tb:
-                line = ' '.join(r)
-                if re.search(r'total (domestic )?(box office|gross)', line, re.I):
-                    vals = [num(c) for c in r if num(c) and num(c) > 1e9]
-                    if vals and not tot:
-                        tot = (vals[0], vals[0] / ticket_price(st))
-                        say('EUA total anual (resumo):', r[:6])
-        if not tot:
-            say('EUA total anual: resumo sem total;', txt(mp)[:200], [tb[0][:6] for tb in tbs][:5], [r[:6] for tb in tbs for r in tb[-2:]][:8])
-    except Exception as e:
-        say('EUA total anual: resumo indisponivel,', repr(e)[:120])
+    # a fonte nao publica o total anual de todas as salas: fica vazio em vez de um valor antigo
     st.drop_market(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
-    if tot and tot[0] and tot[0] > 1e9:
-        st.add_market('US', 'year', lab, tot[0], tot[1], 1)
-    elif old:
-        st.add_market('US', 'year', lab, int(old[0]['gross']) if old[0]['gross'] else None, int(old[0]['admissions']) if old[0]['admissions'] else None, 1)
-        say('EUA total anual: mantido o valor anterior')
+    st.add_market('US', 'year', lab, None, None, 1)
     say('EUA ano:', lab, len(rows), 'filmes')
 
 
