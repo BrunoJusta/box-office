@@ -1,0 +1,10 @@
+id;country;period;period_label;gross;admissions;adm_est;view
+m01;PT;week;3 a 6 dez 2026;;106661;0;pt-week-3-a-6-dez-2026
+m02;PT;month;nov 2026;5500000;791472;0;pt-month-nov-2026
+m03;PT;month;out 2026;6400000;929000;0;pt-month-out-2026
+m04;PT;month;mai 2026;6900000;;0;pt-month-mai-2026
+m05;PT;year;jan a nov 2026;76800000;11000000;0;pt-year-jan-a-nov-2026
+m06;US;week;4 a 6 dez 2026;74273272;6210140;1;us-week-4-a-6-dez-2026
+m07;US;week;27 a 29 nov 2026;142984043;11955188;1;us-week-27-a-29-nov-2026
+m08;US;month;nov 2026;779299795;65158846;1;us-month-nov-2026
+m09;US;year;2026 até 6 dez;9341000000;781020067;1;us-year-2026-ate-6-dez

@@ -1,0 +1,44 @@
+# Box office por filme
+
+Página estática: um `index.html` e dois ficheiros de dados. Não tem build nem dependências.
+
+## Ficheiros
+
+- `index.html`: a página (HTML, CSS e JavaScript no mesmo ficheiro). Não precisa de ser alterada nas atualizações.
+- `films.csv`: uma linha por filme e período.
+- `market.csv`: totais das salas por período.
+
+## Publicar no Vercel
+
+1. Cria um repositório no GitHub e põe lá os três ficheiros na raiz.
+2. No Vercel, importa o repositório. Framework: "Other". Sem comando de build, pasta de saída: a raiz.
+3. Cada commit no ramo principal volta a publicar o site.
+
+## Atualizar à segunda
+
+Substitui `films.csv` e `market.csv` e faz commit. A página lê os dois ficheiros ao abrir, sem cache.
+
+## Formato dos dados
+
+CSV separado por ponto e vírgula, com cabeçalho, sem aspas, em UTF-8.
+
+`films.csv`: `id;country;period;period_label;title;gross;admissions;adm_est;cum_gross;cum_admissions;change_pct;release;distributor;film;alt;view`
+
+`market.csv`: `id;country;period;period_label;gross;admissions;adm_est;view`
+
+- `country`: `PT` ou `US`. `period`: `week`, `month` ou `year`.
+- `period_label`: texto mostrado, sem travessões (`4 a 6 dez 2026`, `nov 2026`, `2026 até 6 dez`).
+- `gross`: euros em Portugal, dólares nos EUA, número inteiro. Vazio quando a fonte não publica.
+- `adm_est`: `1` quando os espectadores são estimativa (EUA: receita a dividir por 11,96).
+- `title`: título em inglês, exceto em produções portuguesas. `alt`: título português, usado só na pesquisa.
+- `film`: chave comum ao mesmo filme nos dois países.
+- `view`: identificador do período, igual nos dois ficheiros (`us-week-4-a-6-dez-2026`).
+
+## Endereços diretos
+
+Os filtros ficam no endereço, por isso podes partilhar uma vista ou uma pesquisa:
+`?view=us-year-2026-ate-6-dez`, `?q=aranha`, `?metric=gross`.
+
+## Local
+
+`python3 -m http.server` na pasta e abre `http://localhost:8000`. Abrir o ficheiro com duplo clique não funciona, porque o browser não deixa ler os CSV a partir de `file://`.
