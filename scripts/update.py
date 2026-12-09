@@ -148,7 +148,7 @@ class Store:
 
     def save(self):
         co = {'PT': 0, 'US': 1, 'WW': 2}
-        po = {'week': 0, 'month': 1, 'year': 2}
+        po = {'week': 0, 'fullweek': 1, 'month': 2, 'year': 3}
         order = {}
         for i, r in enumerate(self.films):
             order.setdefault(r['view'], i)
@@ -219,13 +219,14 @@ def us(st, today):
     cache = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
     price = ticket_price(st)
     ends, months, mtot, ytot = [], {}, {}, 0
-    wk = []
+    wk, full = [], []
     for fri in fridays(year, today):
         we = chart(cache, 'weekend', fri, today)
         wy = chart(cache, 'weekly', fri, today)
         if we:
             wk.append((fri, we))
         if wy:
+            full.append((fri, wy))
             mid = fri + datetime.timedelta(days=3)
             mk = (mid.year, mid.month)
             mtot[mk] = mtot.get(mk, 0) + wy['total']
@@ -239,21 +240,26 @@ def us(st, today):
     json.dump(cache, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     if len(wk) < 1:
         raise ValueError('sem fins de semana dos EUA')
-    st.drop(lambda r: r['country'] == 'US' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
-    st.drop_market(lambda r: r['country'] == 'US' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
+    st.drop(lambda r: r['country'] == 'US' and r['period'] in ('week', 'fullweek', 'month') and when(r['period_label'])[0] == year)
+    st.drop_market(lambda r: r['country'] == 'US' and r['period'] in ('week', 'fullweek', 'month') and when(r['period_label'])[0] == year)
     for fri, we in wk:
         sun = fri + datetime.timedelta(days=2)
         lab = span(fri, sun)
         for t, g, ch, cg in we['rows'][:TOP]:
             st.add('US', 'week', lab, t, g, g / price, 1, cg or '', cg / price if cg else '', ch)
         st.add_market('US', 'week', lab, we['total'], we['total'] / price, 1)
+    for fri, wy in full:
+        lab = span(fri, fri + datetime.timedelta(days=6))
+        for t, g, ch, cg in wy['rows'][:TOP]:
+            st.add('US', 'fullweek', lab, t, g, g / price, 1, cg or '', cg / price if cg else '', ch)
+        st.add_market('US', 'fullweek', lab, wy['total'], wy['total'] / price, 1)
     for (y, mo), films in months.items():
         lab = '%s %d' % (MES[mo - 1], y)
         for t, g in sorted(films.items(), key=lambda x: -x[1])[:TOP]:
             st.add('US', 'month', lab, t, g, g / price, 1)
         st.add_market('US', 'month', lab, mtot[(y, mo)], mtot[(y, mo)] / price, 1)
     upto = wk[-1][0] + datetime.timedelta(days=2)
-    say('EUA:', len(wk), 'fins de semana,', len(months), 'meses (soma das semanas de sexta a quinta), ultimo', span(wk[-1][0], upto))
+    say('EUA:', len(wk), 'fins de semana,', len(full), 'semanas completas,', len(months), 'meses (soma das semanas de sexta a quinta), ultimo', span(wk[-1][0], upto))
     return upto, ytot
 
 
@@ -394,7 +400,7 @@ def portugal(st):
         if m:
             cur = weeks.setdefault(m.group(1), [])
         elif cur is not None and str(r[0] or '').strip().isdigit() and r[1] and isinstance(r[6], (int, float)):
-            cur.append((clean(r[1]), r[6], r[7] or 0))
+            cur.append((clean(r[1]), r[6], r[7] or 0, r[9] if isinstance(r[9], (int, float)) else None, r[10] if isinstance(r[10], (int, float)) else None))
             info.setdefault(base(r[1]), dict(orig='', iso=r[4] or '', dist=clean(r[2])))
 
     def resolve(pt):
@@ -437,8 +443,8 @@ def portugal(st):
     # o fim de semana mais recente primeiro, para os titulos originais ficarem registados
     for r in out[-1][1]:
         resolve(clean(r[1]))
-    st.drop(lambda r: r['country'] == 'PT' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
-    st.drop_market(lambda r: r['country'] == 'PT' and r['period'] in ('week', 'month') and when(r['period_label'])[0] == year)
+    st.drop(lambda r: r['country'] == 'PT' and r['period'] in ('week', 'fullweek', 'month') and when(r['period_label'])[0] == year)
+    st.drop_market(lambda r: r['country'] == 'PT' and r['period'] in ('week', 'fullweek', 'month') and when(r['period_label'])[0] == year)
     before, prev_sun = {}, None
     for sun, rows, c_rel, c_g, c_a in out:
         lab = span(sun - datetime.timedelta(days=3), sun)
@@ -463,6 +469,7 @@ def portugal(st):
     last = None
     mk = {}
     wmonth = {}
+    wtot = {}
     for r in sheet(wb, 'EVOLUCAO SEMANAL'):
         m = re.match(r'(\d{2}-\d{2}-\d{4}) a (\d{2})-(\d{2})-(\d{4})', str(r[2] or '')) if len(r) > 5 else None
         if m and isinstance(r[3], (int, float)) and isinstance(r[5], (int, float)):
@@ -473,17 +480,38 @@ def portugal(st):
             if mo in MESES:
                 key = (int(r[0]) if str(r[0]).isdigit() else last.year, MESES.index(mo) + 1)
                 wmonth[str(r[2]).strip()] = key
+                wtot[str(r[2]).strip()] = (r[3], r[5])
                 t = mk.setdefault(key, [0, 0])
                 t[0] += r[3]
                 t[1] += r[5]
     if not last:
         raise ValueError('folha EVOLUCAO SEMANAL sem semanas')
+    def wdates(s):
+        a, b = s.split(' a ')
+        f = lambda x: datetime.date(int(x[6:10]), int(x[3:5]), int(x[0:2]))
+        return f(a), f(b)
+    before, prev_end = {}, None
+    for wk in sorted(weeks, key=lambda s: wdates(s)[0]):
+        if not weeks[wk]:
+            continue
+        d0, d1 = wdates(wk)
+        lab = span(d0, d1)
+        now = {}
+        for t, g, a, cg, ca in weeks[wk]:
+            title, film, alt, dist = resolve(t)
+            now[film] = a
+            ch = round((a / before[film] - 1) * 100, 1) if a and before.get(film) and prev_end and (d1 - prev_end).days == 7 else ''
+            st.add('PT', 'fullweek', lab, title, float(g), int(a), 0, float(cg) if cg else '', int(ca) if ca else '', ch, dist=dist, film=film, alt=alt)
+        tot = wtot.get(wk) or (sum(x[1] for x in weeks[wk]), sum(x[2] for x in weeks[wk]))
+        st.add_market('PT', 'fullweek', lab, tot[0], tot[1], 0)
+        before, prev_end = now, d1
+    say('Portugal:', len([w for w in weeks if weeks[w]]), 'semanas completas (quinta a quarta, 20 filmes cada)')
     nm = 0
     for key in sorted(mk):
         films = {}
         for wk, rows in weeks.items():
             if wmonth.get(wk) == key:
-                for t, g, a in rows:
+                for t, g, a, cg, ca in rows:
                     f = films.setdefault(base(t), [t, 0, 0])
                     f[1] += g
                     f[2] += a
