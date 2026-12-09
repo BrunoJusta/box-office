@@ -115,6 +115,15 @@ class Store:
                     e['auto'] = 'pt'
                 self.titles.setdefault(slug(r['alt'] or r['title']), e)
 
+    def fulltitle(self, title):
+        """A fonte corta os titulos compridos: devolve o titulo completo ja conhecido, se houver."""
+        if title.endswith('…') or title.endswith('...'):
+            pre = title.rstrip('.…').strip()
+            fullt = sorted(t for t in self.known if t.startswith(pre) and not t.endswith('…') and not t.endswith('...'))
+            if fullt:
+                return fullt[0]
+        return title
+
     def us_index(self):
         ix = {}
         for r in self.films:
@@ -129,12 +138,7 @@ class Store:
         self.market = [r for r in self.market if not test(r)]
 
     def add(self, c, p, lab, title, gross='', adm='', est=0, cg='', ca='', chg='', rel='', dist='', film='', alt=''):
-        if title.endswith('…') or title.endswith('...'):
-            # a fonte corta os titulos compridos: usa o titulo completo ja conhecido
-            pre = title.rstrip('.…').strip()
-            fullt = sorted(t for t in self.known if t.startswith(pre) and not t.endswith('…') and not t.endswith('...'))
-            if fullt:
-                title = fullt[0]
+        title = self.fulltitle(title)
         k = self.known.get(title, {})
         self.n += 1
         f = lambda v: '' if v is None or v == '' else str(int(round(v))) if isinstance(v, float) else str(v)
@@ -299,8 +303,7 @@ def us_year_fetch(st, y):
     if len(out) < 20:
         raise ValueError('tabela anual com poucas linhas')
     for o in out:
-        if not (o['title'].endswith('…') or o['title'].endswith('...')):
-            st.usmeta[o['title']] = dict(release=o['release'], distributor=o['distributor'])
+        st.usmeta[st.fulltitle(o['title'])] = dict(release=o['release'], distributor=o['distributor'])
     return out
 
 
