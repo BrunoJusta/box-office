@@ -36,12 +36,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "2026-oscar-shorts": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "28-anos-depois-o-templo-dos-ossos": {
 "d": "2026-12-09",
@@ -62,34 +64,13 @@
 "y": "2026"
 },
 "9-to-5": {
-"c": [
-{
-"id": 1280053,
-"o": "9 to 5",
-"t": "9 to 5",
-"y": ""
-},
-{
-"id": 655281,
-"o": "9 to 5",
-"t": "9 to 5",
-"y": "2017"
-},
-{
-"id": 1623874,
-"o": "9 to 5",
-"t": "9 to 5",
-"y": ""
-},
-{
+"d": "2026-12-09",
 "id": 1683690,
-"o": "9 to 5",
+"p": "",
+"pt": "9 to 5",
+"s": "ok",
 "t": "9 to 5",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "a-amiga-silenciosa": {
 "d": "2026-12-09",
@@ -125,7 +106,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-casa-encantada": {
 "c": [
@@ -137,7 +119,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-comedia-de-deus": {
 "d": "2026-12-09",
@@ -151,7 +134,8 @@
 "a-comedia-francesa": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "a-conspiracao-amina": {
 "d": "2026-12-09",
@@ -178,7 +162,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-cronologia-da-agua": {
 "c": [
@@ -190,7 +175,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-danca-das-raposas": {
 "c": [
@@ -202,7 +188,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-dancarina": {
 "c": [
@@ -226,7 +213,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-desconhecida": {
 "d": "2026-12-09",
@@ -247,12 +235,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-escola-dos-animais-magicos-4": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "a-felicidade": {
 "d": "2026-12-09",
@@ -285,7 +275,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-flor-do-mar": {
 "c": [
@@ -303,7 +294,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-grande-eleanor": {
 "c": [
@@ -315,7 +307,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-great-awakening": {
 "d": "2026-12-09",
@@ -336,7 +329,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-hora-da-estrela": {
 "d": "2026-12-09",
@@ -357,7 +351,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-idade-da-inocencia": {
 "c": [
@@ -375,7 +370,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-ilha-esquecida": {
 "d": "2026-12-09",
@@ -396,7 +392,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-janela-indiscreta": {
 "d": "2026-12-09",
@@ -426,7 +423,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-magia-da-arvore-longinqua": {
 "d": "2026-12-09",
@@ -438,21 +436,19 @@
 "y": "2026"
 },
 "a-magnificent-life": {
-"c": [
-{
-"id": 840873,
-"o": "Marcel et Monsieur Pagnol",
-"t": "Marcel e Monsieur Pagnol",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 840873,
+"p": "/sfZwUzNL7VR0rFdedROFzbkASgN.jpg",
+"pt": "Marcel e Monsieur Pagnol",
+"s": "ok",
+"t": "Marcel et Monsieur Pagnol",
+"y": "2025"
 },
 "a-memoria-das-borboletas": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "a-morte-de-robin-hood": {
 "d": "2026-12-09",
@@ -482,7 +478,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-mulher-que-viveu-duas-vezes": {
 "d": "2026-12-09",
@@ -566,22 +563,13 @@
 "y": "1969"
 },
 "a-poet": {
-"c": [
-{
-"id": 1692578,
-"o": "A Poet",
-"t": "A Poet",
-"y": ""
-},
-{
+"d": "2026-12-09",
 "id": 1645692,
-"o": "A Poet",
+"p": "/5LwIEe84Uxb3icRGK14a7JR1Nu.jpg",
+"pt": "A Poet",
+"s": "ok",
 "t": "A Poet",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "a-pousada-da-jamaica": {
 "d": "2026-12-09",
@@ -608,7 +596,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-private-life": {
 "d": "2026-12-09",
@@ -622,7 +611,8 @@
 "a-prodigiosa-transformacao-da-classe-operaria-em-estrangeiros": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "a-providencia-e-a-guitarra": {
 "d": "2026-12-09",
@@ -667,7 +657,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-rapariga-que-sabia-demais": {
 "c": [
@@ -679,7 +670,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-revolta": {
 "d": "2026-12-09",
@@ -700,7 +692,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-sereia-do-mississipi": {
 "c": [
@@ -712,25 +705,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "a-talent-for-murder": {
-"c": [
-{
-"id": 1084409,
-"o": "A Talent for Murder",
-"t": "Talento Para Matar",
-"y": "2026"
-},
-{
-"id": 378947,
-"o": "A Talent for Murder",
-"t": "A Talent for Murder",
-"y": "1983"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1084409,
+"p": "/bOHVe8XVlUU21Fjxtbhx4Jknksx.jpg",
+"pt": "Talento Para Matar",
+"s": "ok",
+"t": "A Talent for Murder",
+"y": "2026"
 },
 "a-vida-de-chuck": {
 "d": "2026-12-09",
@@ -762,7 +747,8 @@
 "acreditamos-em-ti": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "adolescencia-sexo-e-morte-no-acampamento-miasma": {
 "d": "2026-12-09",
@@ -810,34 +796,13 @@
 "y": "2025"
 },
 "akira": {
-"c": [
-{
-"id": 149,
-"o": "AKIRA",
-"t": "Akira",
-"y": "1988"
-},
-{
-"id": 404579,
-"o": "Akira",
-"t": "Akira",
-"y": "2016"
-},
-{
+"d": "2026-12-09",
 "id": 1484849,
-"o": "Akira",
+"p": "/rhmquG042oaeoC0tX3VDwyhQ15.jpg",
+"pt": "Akira",
+"s": "ok",
 "t": "Akira",
 "y": "2025"
-},
-{
-"id": 420499,
-"o": "Akira",
-"t": "Akira",
-"y": "2016"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "alem-do-horizonte-a-travessia": {
 "d": "2026-12-09",
@@ -867,79 +832,44 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "all-of-a-sudden": {
-"c": [
-{
-"id": 1568382,
-"o": "All of a Sudden Norma",
-"t": "All of a Sudden Norma",
-"y": "1919"
-},
-{
-"id": 872753,
-"o": "All of a Sudden Peggy",
-"t": "All of a Sudden Peggy",
-"y": "1920"
-},
-{
-"id": 1178236,
-"o": "Patrick Spicer: Who's This All of a Sudden",
-"t": "Patrick Spicer: Who's This All of a Sudden",
-"y": "2022"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1476614,
+"p": "/fQ9Ihr6RYRYHpMq4ybA83URwAtN.jpg",
+"pt": "急に具合が悪くなる",
+"s": "ok",
+"t": "All of a Sudden",
+"y": "2026"
 },
 "all-that-s-left-of-you": {
-"c": [
-{
-"id": 1219620,
-"o": "اللي باقي منك",
-"t": "اللي باقي منك",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1219620,
+"p": "/nfEgEjPJWxcAjOQukOhFE0Mpsaz.jpg",
+"pt": "اللي باقي منك",
+"s": "ok",
+"t": "All That's Left of You",
+"y": "2025"
 },
 "all-wishes-come-true": {
-"c": [
-{
-"id": 1633056,
-"o": "八仙！",
-"t": "八仙！",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1633056,
+"p": "/a5jFcSRxnZoibVbHsO8okpTtcvK.jpg",
+"pt": "八仙！",
+"s": "ok",
+"t": "All Wishes Come True!",
+"y": "2026"
 },
 "all-you-need-is-kill": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1432547,
-"o": "ALL YOU NEED IS KILL",
+"p": "/h8oj9m4bsFh275akCoE2NQ5Cbdf.jpg",
+"pt": "ALL YOU NEED IS KILL",
+"s": "ok",
 "t": "ALL YOU NEED IS KILL",
 "y": "2026"
-},
-{
-"id": 503966,
-"o": "All You Need is Kill",
-"t": "All You Need is Kill",
-"y": "2014"
-},
-{
-"id": 1816571,
-"o": "All You Need is Kill",
-"t": "All You Need is Kill",
-"y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "alpha": {
 "d": "2026-12-09",
@@ -969,7 +899,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "american-doctor": {
 "d": "2026-12-09",
@@ -1019,12 +950,14 @@
 "amor-em-camas-separadas": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "amor-em-quatro-letras": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "amrum": {
 "d": "2026-12-09",
@@ -1047,7 +980,8 @@
 "andrea-bocelli-30-a-celebracao": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "ange": {
 "d": "2026-12-09",
@@ -1059,28 +993,13 @@
 "y": "2025"
 },
 "angel-and-the-badman": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1669915,
-"o": "Angel and the Badman",
+"p": "/mJe53zlhGBdcjtN1GqncNZ5Unm0.jpg",
+"pt": "Angel and the Badman",
+"s": "ok",
 "t": "Angel and the Badman",
 "y": "2026"
-},
-{
-"id": 22356,
-"o": "Angel and the Badman",
-"t": "A Última Jornada",
-"y": "1947"
-},
-{
-"id": 30442,
-"o": "Angel and the Badman",
-"t": "Angel and the Badman",
-"y": "2009"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "angel-s-egg": {
 "d": "2026-12-09",
@@ -1101,7 +1020,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "aniki-bobo": {
 "d": "2026-12-09",
@@ -1113,34 +1033,13 @@
 "y": "1942"
 },
 "animal-farm": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 539745,
-"o": "Animal Farm",
+"p": "/k8gLdDCymMWSHivaxoWy7eOzdjQ.jpg",
+"pt": "Animal Farm",
+"s": "ok",
 "t": "Animal Farm",
 "y": "2026"
-},
-{
-"id": 11848,
-"o": "Animal Farm",
-"t": "O Triunfo dos Porcos",
-"y": "1954"
-},
-{
-"id": 815,
-"o": "Animal Farm",
-"t": "A Revolução dos Bichos",
-"y": "1999"
-},
-{
-"id": 1475453,
-"o": "Animal Farm",
-"t": "Animal Farm",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "anjos-caidos": {
 "c": [
@@ -1158,37 +1057,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "another-world": {
-"c": [
-{
-"id": 120172,
-"o": "Another World",
-"t": "Another World",
-"y": "2014"
-},
-{
-"id": 355925,
-"o": "Another World",
-"t": "Another World",
-"y": "2014"
-},
-{
-"id": 1221437,
-"o": "Another World",
-"t": "Another World",
-"y": "2024"
-},
-{
+"d": "2026-12-09",
 "id": 1464536,
-"o": "Another World",
+"p": "/dgiN2p9WLZLwegdUVYzitk5kHd8.jpg",
+"pt": "Another World",
+"s": "ok",
 "t": "Another World",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "antes-do-amanhecer": {
 "d": "2026-12-09",
@@ -1218,7 +1097,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "apenas-uma-noite": {
 "d": "2026-12-09",
@@ -1284,7 +1164,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "as-aguias-da-republica": {
 "d": "2026-12-09",
@@ -1332,7 +1213,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "as-correntes": {
 "d": "2026-12-09",
@@ -1365,7 +1247,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "as-duas-inglesas-e-o-continente": {
 "d": "2026-12-09",
@@ -1422,16 +1305,13 @@
 "y": "2026"
 },
 "asterix-the-kingdom-of-nubia": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1084728,
-"o": "Astérix - Le Royaume de Nubie",
+"p": "/uI9U22lV7R5OstzO6QPFgphgO1S.jpg",
+"pt": "Astérix - Le Royaume de Nubie",
+"s": "ok",
 "t": "Astérix - Le Royaume de Nubie",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "ataque-implacavel": {
 "d": "2026-12-09",
@@ -1443,34 +1323,13 @@
 "y": "2026"
 },
 "atonement": {
-"c": [
-{
-"id": 4347,
-"o": "Atonement",
-"t": "Expiação",
-"y": "2007"
-},
-{
+"d": "2026-12-09",
 "id": 1484085,
-"o": "Atonement",
+"p": "/zQPB0tL1sH1r54EDlqMugYqmcuu.jpg",
+"pt": "Atonement",
+"s": "ok",
 "t": "Atonement",
 "y": "2026"
-},
-{
-"id": 333635,
-"o": "Atonement",
-"t": "Atonement",
-"y": "1971"
-},
-{
-"id": 643904,
-"o": "Atonement",
-"t": "Atonement",
-"y": "1919"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "atropia": {
 "d": "2026-12-09",
@@ -1491,7 +1350,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "avatar-fire-and-ash": {
 "d": "2026-12-09",
@@ -1521,43 +1381,26 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "awarapan-2": {
-"c": [
-{
-"id": 1444466,
-"o": "आवारापन 2",
-"t": "आवारापन 2",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1444466,
+"p": "/8V35iNRx9zVH5OHO0lH6IlfGfZY.jpg",
+"pt": "आवारापन 2",
+"s": "ok",
+"t": "Awarapan 2",
+"y": "2026"
 },
 "back-to-the-past": {
-"c": [
-{
-"id": 1762287,
-"o": "Macy Murdoch: Back to the Past",
-"t": "Macy Murdoch: Back to the Past",
-"y": "2026"
-},
-{
-"id": 650524,
-"o": "尋秦記",
-"t": "尋秦記",
-"y": "2025"
-},
-{
-"id": 1629728,
-"o": "尋秦記 Plus+ 多元宇宙版",
-"t": "尋秦記 Plus+ 多元宇宙版",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 650524,
+"p": "/iwp5S7JZTMXDCiVkvigYS1Bhghl.jpg",
+"pt": "尋秦記",
+"s": "ok",
+"t": "Back to the Past",
+"y": "2025"
 },
 "backrooms": {
 "d": "2026-12-09",
@@ -1608,7 +1451,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "barrio-triste": {
 "d": "2026-12-09",
@@ -1629,7 +1473,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "batalha-atras-de-batalha": {
 "d": "2026-12-09",
@@ -1650,7 +1495,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "begotten": {
 "d": "2026-12-09",
@@ -1680,7 +1526,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "bellissima": {
 "c": [
@@ -1704,7 +1551,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "bendito-corazon": {
 "d": "2026-12-09",
@@ -1743,16 +1591,13 @@
 "y": "2026"
 },
 "bhooth-bangla": {
-"c": [
-{
-"id": 1239134,
-"o": "भूत बंगला",
-"t": "A Maldição do Casamento",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1239134,
+"p": "/ftAgBfDGfzLfnuHEz8nDOup4PD3.jpg",
+"pt": "A Maldição do Casamento",
+"s": "ok",
+"t": "Bhooth Bangla",
+"y": "2026"
 },
 "bichos-a-bordo": {
 "d": "2026-12-09",
@@ -1773,7 +1618,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "billie-eilish-hit-me-hard-and-soft-the-tour": {
 "c": [
@@ -1785,7 +1631,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "billy-liar": {
 "d": "2026-12-09",
@@ -1806,16 +1653,13 @@
 "y": "2026"
 },
 "bitter-christmas": {
-"c": [
-{
-"id": 1088548,
-"o": "Amarga Navidad",
-"t": "Natal Amargo",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1088548,
+"p": "/imfGMQkG1BP5O5bjQyWKiB0J1jA.jpg",
+"pt": "Natal Amargo",
+"s": "ok",
+"t": "Amarga Navidad",
+"y": "2026"
 },
 "black-zombie": {
 "d": "2026-12-09",
@@ -1827,16 +1671,13 @@
 "y": "2026"
 },
 "blades-of-the-guardians": {
-"c": [
-{
-"id": 1305781,
-"o": "镖人：风起大漠",
-"t": "镖人：风起大漠",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1305781,
+"p": "/ki0ilBYgbOZKUuE1NN53FYWK9zQ.jpg",
+"pt": "镖人：风起大漠",
+"s": "ok",
+"t": "Blades of the Guardians",
+"y": "2026"
 },
 "bleach-thousand-year-blood-war-the-calamity": {
 "d": "2026-12-09",
@@ -1884,7 +1725,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "boil-alert": {
 "d": "2026-12-09",
@@ -1907,7 +1749,8 @@
 "boonie-bears-the-hidden-prot": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "boorman-and-the-devil": {
 "d": "2026-12-09",
@@ -1919,58 +1762,22 @@
 "y": "2026"
 },
 "border-2": {
-"c": [
-{
-"id": 212168,
-"o": "攻殻機動隊ARISE border:2 Ghost Whispers",
-"t": "Koukaku Kidoutai Arise - Ghost in the Shell - Border-2 Ghost Whispers",
-"y": "2013"
-},
-{
-"id": 1315503,
-"o": "Caught Between Two Countries: A Border School Crisis",
-"t": "Caught Between Two Countries: A Border School Crisis",
-"y": "1996"
-},
-{
-"id": 1213898,
-"o": "बॉर्डर २",
-"t": "Fronteira 2",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1213898,
+"p": "/7I8fw5ofYNcTgjcFmEInUWr8YOo.jpg",
+"pt": "Fronteira 2",
+"s": "ok",
+"t": "Border 2",
+"y": "2026"
 },
 "boulevard": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1595852,
-"o": "Boulevard",
+"p": "/sQS3zYJznspQwNSCv9LMc5VHQST.jpg",
+"pt": "Boulevard",
+"s": "ok",
 "t": "Boulevard",
 "y": "2026"
-},
-{
-"id": 259963,
-"o": "Boulevard",
-"t": "Boulevard",
-"y": "2014"
-},
-{
-"id": 50441,
-"o": "Boulevard",
-"t": "Boulevard",
-"y": "1994"
-},
-{
-"id": 84035,
-"o": "Boulevard",
-"t": "Boulevard",
-"y": "1960"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "boyhood": {
 "c": [
@@ -1988,7 +1795,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "branca-de-neve": {
 "d": "2026-12-09",
@@ -2000,34 +1808,13 @@
 "y": "2001"
 },
 "breeder": {
-"c": [
-{
-"id": 1496696,
-"o": "Breeder",
-"t": "Breeder",
-"y": "2026"
-},
-{
-"id": 718135,
-"o": "Breeder",
-"t": "Breeder",
-"y": "2020"
-},
-{
-"id": 1665393,
-"o": "Breeder",
-"t": "Breeder",
-"y": "2026"
-},
-{
-"id": 343517,
-"o": "Breeder",
-"t": "Breeder",
-"y": "2015"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1496696,
+"p": "/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg",
+"pt": "Breeder",
+"s": "ok",
+"t": "Breeder",
+"y": "2026"
 },
 "bridesmaids": {
 "c": [
@@ -2057,7 +1844,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "brincadeiras-perigosas": {
 "d": "2026-12-09",
@@ -2080,7 +1868,8 @@
 "broken-voices-segredos-de-um-coro": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "brother-joseph-again": {
 "d": "2026-12-09",
@@ -2092,16 +1881,13 @@
 "y": "2026"
 },
 "brunello-the-gracious-visionary": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1498729,
-"o": "Brunello - Il visionario garbato",
+"p": "/kpnsAPMYzLxDPNv4yIxACCWQ6qg.jpg",
+"pt": "Brunello - Il visionario garbato",
+"s": "ok",
 "t": "Brunello - Il visionario garbato",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "bts-world-tour-arirang-in-buenos-aires-and-sao-paulo-live-viewing": {
 "c": [
@@ -2113,7 +1899,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "bts-world-tour-arirang-live-viewing": {
 "c": [
@@ -2137,7 +1924,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "buddy": {
 "d": "2026-12-09",
@@ -2194,63 +1982,28 @@
 "y": "2026"
 },
 "by-design": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1355496,
-"o": "By Design",
+"p": "/vsxdWuHSR69euI3O3qjlJyudNUg.jpg",
+"pt": "By Design",
+"s": "ok",
 "t": "By Design",
 "y": "2026"
-},
-{
-"id": 316048,
-"o": "By Design",
-"t": "By Design",
-"y": "1982"
-},
-{
-"id": 1090652,
-"o": "By Design",
-"t": "By Design",
-"y": ""
-},
-{
-"id": 1640348,
-"o": "By Design",
-"t": "By Design",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "caga-no-dia-dos-namorados": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "california-schemin": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1193550,
-"o": "California Schemin'",
+"p": "/2tYRbCPZVQD1AjZ6YGMRx71lbDU.jpg",
+"pt": "California Schemin'",
+"s": "ok",
 "t": "California Schemin'",
 "y": "2026"
-},
-{
-"id": 1579651,
-"o": "California Schemin'",
-"t": "California Schemin'",
-"y": "2025"
-},
-{
-"id": 1602761,
-"o": "California Schemin'",
-"t": "California Schemin'",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "calle-malaga": {
 "d": "2026-12-09",
@@ -2286,7 +2039,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "can-t-let-it-go": {
 "d": "2026-12-09",
@@ -2325,16 +2079,13 @@
 "y": "2026"
 },
 "carry-on-jatta-4": {
-"c": [
-{
-"id": 1522333,
-"o": "ਕੈਰੀ ਔਨ ਜੱਟਾ ੪",
-"t": "ਕੈਰੀ ਔਨ ਜੱਟਾ ੪",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1522333,
+"p": "/eQv0gvbF7LAveK8Xk8c0SeHyNBW.jpg",
+"pt": "ਕੈਰੀ ਔਨ ਜੱਟਾ ੪",
+"s": "ok",
+"t": "Carry On Jatta 4",
+"y": "2026"
 },
 "cars": {
 "c": [
@@ -2352,7 +2103,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "cartas-amarelas": {
 "d": "2026-12-09",
@@ -2382,7 +2134,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "catvideofest-2026": {
 "d": "2026-12-09",
@@ -2414,37 +2167,17 @@
 "cervantes-antes-de-dom-quixote": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "chao": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1419053,
-"o": "ChaO",
+"p": "/fwPHcDFhnUI12e0sCkEZb9xZmgG.jpg",
+"pt": "ChaO",
+"s": "ok",
 "t": "ChaO",
 "y": "2025"
-},
-{
-"id": 1496108,
-"o": "Chao",
-"t": "Chao",
-"y": "2018"
-},
-{
-"id": 577024,
-"o": "Chão",
-"t": "Chão",
-"y": "2019"
-},
-{
-"id": 790247,
-"o": "Chao",
-"t": "Chao",
-"y": "2018"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "chao-verde-de-passaros-escritos": {
 "d": "2026-12-09",
@@ -2465,7 +2198,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "charlie-the-wonderdog": {
 "d": "2026-12-09",
@@ -2492,7 +2226,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "cherchez-la-femme": {
 "d": "2026-12-09",
@@ -2522,7 +2257,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "christmas-at-the-kringles": {
 "d": "2026-12-09",
@@ -2534,34 +2270,13 @@
 "y": "2026"
 },
 "chum": {
-"c": [
-{
-"id": 1694978,
-"o": "Chum",
-"t": "Chum",
-"y": "2026"
-},
-{
-"id": 1135381,
-"o": "Chum!",
-"t": "Chum!",
-"y": "2023"
-},
-{
-"id": 1553373,
-"o": "Chum",
-"t": "Chum",
-"y": "2026"
-},
-{
-"id": 1378675,
-"o": "Chum",
-"t": "Chum",
-"y": "2024"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1694978,
+"p": "/uJOW6pWxJ0i5sji9VXRR6Y1wXyE.jpg",
+"pt": "Chum",
+"s": "ok",
+"t": "Chum",
+"y": "2026"
 },
 "chungking-express": {
 "c": [
@@ -2573,7 +2288,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "cinco-segundos": {
 "c": [
@@ -2597,7 +2313,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "clayface": {
 "d": "2026-12-09",
@@ -2636,28 +2353,22 @@
 "y": "2026"
 },
 "cocktail-2": {
-"c": [
-{
-"id": 1392469,
-"o": "कॉकटेल २",
-"t": "कॉकटेल २",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1392469,
+"p": "/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg",
+"pt": "कॉकटेल २",
+"s": "ok",
+"t": "Cocktail 2",
+"y": "2026"
 },
 "cocoon-one-summer-of-girlhood": {
-"c": [
-{
-"id": 1452267,
-"o": "cocoon～ある夏の少女たちより～",
-"t": "cocoon～ある夏の少女たちより～",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1452267,
+"p": "/1ZFqOu1JoZgyWmZTOvgeAfdYzTA.jpg",
+"pt": "cocoon～ある夏の少女たちより～",
+"s": "ok",
+"t": "cocoon - One Summer of Girlhood",
+"y": "2026"
 },
 "codigo-desconhecido": {
 "d": "2026-12-09",
@@ -2669,34 +2380,13 @@
 "y": "2000"
 },
 "cold-storage": {
-"c": [
-{
-"id": 696393,
-"o": "Cold Storage",
-"t": "Cold Storage: Ameaça Mortal",
-"y": "2026"
-},
-{
-"id": 80040,
-"o": "Cold Storage",
-"t": "Cold Storage",
-"y": "1951"
-},
-{
-"id": 39509,
-"o": "Cold Storage",
-"t": "Cold Storage",
-"y": "2009"
-},
-{
-"id": 794794,
-"o": "Cold Storage",
-"t": "Cold Storage",
-"y": "2009"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 696393,
+"p": "/50DFfGvtG77vkVbqTIBLqhy3bYo.jpg",
+"pt": "Cold Storage: Ameaça Mortal",
+"s": "ok",
+"t": "Cold Storage",
+"y": "2026"
 },
 "cold-storage-ameaca-mortal": {
 "d": "2026-12-09",
@@ -2708,34 +2398,13 @@
 "y": "2026"
 },
 "colony": {
-"c": [
-{
-"id": 998107,
-"o": "Colony",
-"t": "Colony",
-"y": "2007"
-},
-{
-"id": 469130,
-"o": "Colony",
-"t": "Colony",
-"y": "2015"
-},
-{
-"id": 73903,
-"o": "Colony",
-"t": "Colony",
-"y": "2009"
-},
-{
-"id": 1028132,
-"o": "Colony",
-"t": "Colony",
-"y": "2022"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1375646,
+"p": "/bFKJca5ZcImOtYS2LRHgJiBw3OM.jpg",
+"pt": "군체",
+"s": "ok",
+"t": "Colony",
+"y": "2026"
 },
 "confesso": {
 "d": "2026-12-09",
@@ -2828,7 +2497,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "coyote-vs-acme": {
 "d": "2026-12-09",
@@ -2849,34 +2519,13 @@
 "y": "1996"
 },
 "crawlers": {
-"c": [
-{
-"id": 1376400,
-"o": "Crawlers",
-"t": "Crawlers - Bons Sonhos",
-"y": "2026"
-},
-{
-"id": 680734,
-"o": "Crawlers",
-"t": "Crawlers",
-"y": "2020"
-},
-{
-"id": 1202188,
-"o": "Crawlers",
-"t": "Crawlers",
-"y": "2025"
-},
-{
-"id": 1086231,
-"o": "Crawlers",
-"t": "Crawlers",
-"y": "2017"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1376400,
+"p": "/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
+"pt": "Crawlers - Bons Sonhos",
+"s": "ok",
+"t": "Crawlers",
+"y": "2026"
 },
 "crawlers-bons-sonhos": {
 "d": "2026-12-09",
@@ -2897,7 +2546,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "crime-101": {
 "d": "2026-12-09",
@@ -2918,34 +2568,13 @@
 "y": "2026"
 },
 "crossing": {
-"c": [
-{
-"id": 61180,
-"o": "Crossing",
-"t": "Crossing",
-"y": "2007"
-},
-{
-"id": 572330,
-"o": "Crossing",
-"t": "Crossing",
-"y": "2019"
-},
-{
-"id": 1421857,
-"o": "Travessia",
-"t": "Crossing",
-"y": ""
-},
-{
-"id": 849190,
-"o": "Crossing",
-"t": "Crossing",
-"y": "2021"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1604133,
+"p": "/wiENneAwj5c4X86dHpLNx9Z746d.jpg",
+"pt": "四渡",
+"s": "ok",
+"t": "Crossing",
+"y": "2026"
 },
 "damas": {
 "d": "2026-12-09",
@@ -2975,16 +2604,13 @@
 "y": "2025"
 },
 "days-and-nights-in-the-forest": {
-"c": [
-{
-"id": 35867,
-"o": "অরণ্যের দিনরাত্রি",
-"t": "অরণ্যের দিনরাত্রি",
-"y": "1970"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 35867,
+"p": "/v4hsB4seYLmohC0EzE0WdS7fIA.jpg",
+"pt": "অরণ্যের দিনরাত্রি",
+"s": "ok",
+"t": "Days and Nights in the Forest",
+"y": "1970"
 },
 "de-maos-atadas": {
 "c": [
@@ -2996,7 +2622,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "de-olhos-bem-fechados": {
 "d": "2026-12-09",
@@ -3035,87 +2662,37 @@
 "y": "2025"
 },
 "dear-you": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1637323,
-"o": "Dear You",
+"p": "/fyjt1xk9TGRJYQs3Wcx9vNz5DK2.jpg",
+"pt": "Dear You",
+"s": "ok",
 "t": "Dear You",
 "y": "2025"
 },
-{
-"id": 1550003,
-"o": "Dear You,",
-"t": "Dear You,",
-"y": "2024"
-},
-{
-"id": 1800906,
-"o": "Dear you,",
-"t": "Dear you,",
-"y": "2026"
-},
-{
-"id": 1598532,
-"o": "dear you,",
-"t": "dear you,",
-"y": "2024"
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "decorado": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1061771,
-"o": "Decorado",
+"p": "/8GNQ9xEhUnMZspXoTqmpmaVUYV5.jpg",
+"pt": "Decorado",
+"s": "ok",
 "t": "Decorado",
 "y": "2025"
-},
-{
-"id": 398810,
-"o": "Decorado",
-"t": "Decorado",
-"y": "2016"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "deep-in-the-heart-2-a-texas-rivers-story": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "deep-water": {
-"c": [
-{
-"id": 619979,
-"o": "Deep Water",
-"t": "Em Águas Profundas",
-"y": "2022"
-},
-{
-"id": 1127384,
-"o": "Deep Water",
-"t": "Águas Profundas",
-"y": "2026"
-},
-{
-"id": 15030,
-"o": "Deep Water",
-"t": "Deep Water",
-"y": "2006"
-},
-{
-"id": 1555158,
-"o": "Deep Water",
-"t": "Deep Water",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1127384,
+"p": "/yRW7yoNPtSiewMMzF9Xh5JPNdGd.jpg",
+"pt": "Águas Profundas",
+"s": "ok",
+"t": "Deep Water",
+"y": "2026"
 },
 "demon-slayer-kimetsu-no-yaiba-the-movie-infinity-castle": {
 "c": [
@@ -3139,7 +2716,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "dersu-uzala": {
 "c": [
@@ -3154,16 +2732,11 @@
 "o": "Дерсу Узала",
 "t": "Дерсу Узала",
 "y": "1961"
-},
-{
-"id": 754671,
-"o": "Дерсу Узала. Русские сны Акиры Куросавы",
-"t": "Дерсу Узала. Русские сны Акиры Куросавы",
-"y": "2020"
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "desaparecida": {
 "c": [
@@ -3193,25 +2766,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "desert-warrior": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 898704,
-"o": "Desert Warrior",
+"p": "/5XffUgV69qampJHq8akszMJDqi7.jpg",
+"pt": "Desert Warrior",
+"s": "ok",
 "t": "Desert Warrior",
 "y": "2026"
-},
-{
-"id": 105401,
-"o": "Desert Warrior",
-"t": "Desert Warrior",
-"y": "1989"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "detective-conan-fallen-angel": {
 "c": [
@@ -3223,7 +2788,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "deus-e-o-diabo-na-terra-do-sol": {
 "c": [
@@ -3235,7 +2801,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "dhurandhar": {
 "d": "2026-12-09",
@@ -3247,16 +2814,13 @@
 "y": "2025"
 },
 "dhurandhar-the-revenge": {
-"c": [
-{
-"id": 1582770,
-"o": "धुरंधर: द रिवेंज",
-"t": "धुरंधर: द रिवेंज",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1582770,
+"p": "/75u9zAPjWQ8zKMJOzWsATaUdM7x.jpg",
+"pt": "धुरंधर: द रिवेंज",
+"s": "ok",
+"t": "Dhurandhar: The Revenge",
+"y": "2026"
 },
 "dia-d-sob-pressao": {
 "d": "2026-12-09",
@@ -3270,7 +2834,8 @@
 "diario-dum-paroco-de-aldeia": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "dias-selvagens": {
 "c": [
@@ -3288,7 +2853,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "difamacao": {
 "d": "2026-12-09",
@@ -3327,7 +2893,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "disponivel-para-amar": {
 "d": "2026-12-09",
@@ -3348,16 +2915,13 @@
 "y": "2026"
 },
 "dj-ahmet": {
-"c": [
-{
-"id": 1400743,
-"o": "Диџеј Ахмет",
-"t": "Диџеј Ахмет",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1400743,
+"p": "/o9bCpBRInLS2R6QY6c6C8lXPPrd.jpg",
+"pt": "Диџеј Ахмет",
+"s": "ok",
+"t": "DJ Ahmet",
+"y": "2025"
 },
 "documenteur": {
 "d": "2026-12-09",
@@ -3378,37 +2942,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "dolly": {
-"c": [
-{
-"id": 1309083,
-"o": "Dolly",
-"t": "Dolly",
-"y": "2026"
-},
-{
-"id": 1726642,
-"o": "Dolly",
-"t": "Dolly",
-"y": "2026"
-},
-{
-"id": 1069885,
-"o": "Dolly",
-"t": "Dolly",
-"y": "2022"
-},
-{
-"id": 562346,
-"o": "Dolly",
-"t": "Dolly",
-"y": "2007"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1309083,
+"p": "/vCeOJ9wpABXDSdqVnZ7jPbgtNUp.jpg",
+"pt": "Dolly",
+"s": "ok",
+"t": "Dolly",
+"y": "2026"
 },
 "doze-homens-em-furia": {
 "c": [
@@ -3426,7 +2970,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "dracula": {
 "d": "2026-12-09",
@@ -3447,7 +2992,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "dreams": {
 "c": [
@@ -3465,19 +3011,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "drishyam-the-conclusion": {
-"c": [
-{
-"id": 1269325,
-"o": "दृश्यम: आखिरी हिस्सा",
-"t": "दृश्यम: आखिरी हिस्सा",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1269325,
+"p": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+"pt": "दृश्यम: आखिरी हिस्सा",
+"s": "ok",
+"t": "Drishyam: The Conclusion",
+"y": "2026"
 },
 "drive-my-car": {
 "c": [
@@ -3489,7 +3033,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "drummer-boy": {
 "d": "2026-12-09",
@@ -3503,7 +3048,8 @@
 "duas-estacoes-dois-desconhecidos": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "duas-horas-na-vida-de-uma-mulher": {
 "d": "2026-12-09",
@@ -3524,28 +3070,13 @@
 "y": "2026"
 },
 "dust-bunny": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1043197,
-"o": "Dust Bunny",
+"p": "/cvdCMFP0pNYXtWXVuRD5Hqp6vuT.jpg",
+"pt": "Dust Bunny",
+"s": "ok",
 "t": "Dust Bunny",
 "y": "2025"
-},
-{
-"id": 1302056,
-"o": "Dust Bunny",
-"t": "Dust Bunny",
-"y": "2023"
-},
-{
-"id": 1451549,
-"o": "Dust Bunny",
-"t": "Dust Bunny",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "ebenezer": {
 "d": "2026-12-09",
@@ -3557,21 +3088,19 @@
 "y": "2026"
 },
 "eetha": {
-"c": [
-{
-"id": 1489396,
-"o": "ईथा",
-"t": "ईथा",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1489396,
+"p": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
+"pt": "ईथा",
+"s": "ok",
+"t": "Eetha",
+"y": "2026"
 },
 "eiga-chiikawa-ningyo-no-shim": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "ela-olhava-sem-nada-ver": {
 "d": "2026-12-09",
@@ -3682,12 +3211,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "errando-pelo-caminho": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "erupcja": {
 "d": "2026-12-09",
@@ -3726,37 +3257,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "eternity": {
-"c": [
-{
-"id": 1259102,
-"o": "Eternity",
-"t": "Eternity - Para Sempre",
-"y": "2025"
-},
-{
-"id": 215070,
-"o": "Eternity",
-"t": "Eternity",
-"y": "1990"
-},
-{
-"id": 129399,
-"o": "Eternity",
-"t": "Eternity",
-"y": "2013"
-},
-{
-"id": 826625,
-"o": "Eternity",
-"t": "Eternity",
-"y": "2021"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1259102,
+"p": "/wDate0lbL0OxbagmJbgtBTvx5xh.jpg",
+"pt": "Eternity - Para Sempre",
+"s": "ok",
+"t": "Eternity",
+"y": "2025"
 },
 "eternity-para-sempre": {
 "d": "2026-12-09",
@@ -3777,7 +3288,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "eu-sou-martin-parr": {
 "c": [
@@ -3789,7 +3301,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "eva": {
 "d": "2026-12-09",
@@ -3810,7 +3323,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "everest-the-other-side": {
 "d": "2026-12-09",
@@ -3842,7 +3356,8 @@
 "exist-8": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "explode-sao-paulo-gil": {
 "d": "2026-12-09",
@@ -3854,28 +3369,13 @@
 "y": "2025"
 },
 "faces-of-death": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 855435,
-"o": "Faces of Death",
+"p": "/uJWSi6QEr5LLOMZlVmOBX09a2Bj.jpg",
+"pt": "Faces of Death",
+"s": "ok",
 "t": "Faces of Death",
 "y": "2026"
-},
-{
-"id": 12237,
-"o": "Faces of Death",
-"t": "Faces of Death",
-"y": "1978"
-},
-{
-"id": 1124581,
-"o": "Faces of Death",
-"t": "Faces of Death",
-"y": "2023"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "fackham-hall": {
 "d": "2026-12-09",
@@ -3905,7 +3405,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "familia-a-forca": {
 "d": "2026-12-09",
@@ -3962,34 +3463,13 @@
 "y": "2026"
 },
 "faust": {
-"c": [
-{
-"id": 77560,
-"o": "Faust",
-"t": "Fausto",
-"y": "2011"
-},
-{
-"id": 114242,
-"o": "Faust",
-"t": "Faust",
-"y": "1960"
-},
-{
-"id": 392732,
-"o": "Faust",
-"t": "Faust",
-"y": "1985"
-},
-{
-"id": 1699149,
-"o": "Faust",
-"t": "Faust",
-"y": "1955"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1265575,
+"p": "/9nXh74pKzDKcbmsNrONzisNhnEO.jpg",
+"pt": "Faust",
+"s": "ok",
+"t": "Faust",
+"y": "2026"
 },
 "felizes-juntos": {
 "d": "2026-12-09",
@@ -4016,7 +3496,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "filho-de-ninguem": {
 "d": "2026-12-09",
@@ -4028,22 +3509,13 @@
 "y": "2026"
 },
 "filipinana": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1417935,
-"o": "Filipiñana",
+"p": "/pe0MudvC8VOoTtAMCTIfHqrRo8o.jpg",
+"pt": "Filipiñana",
+"s": "ok",
 "t": "Filipiñana",
 "y": "2026"
-},
-{
-"id": 663875,
-"o": "Filipiñana",
-"t": "Filipiñana",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "fim-de-semana-no-ascensor": {
 "d": "2026-12-09",
@@ -4082,19 +3554,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "fireflies-at-el-mozote": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1015154,
-"o": "Luciérnagas en El Mozote",
+"p": "/94Bzlcep4VTYazsMqrKDkYesEZ2.jpg",
+"pt": "Luciérnagas en El Mozote",
+"s": "ok",
 "t": "Luciérnagas en El Mozote",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "five-nights-at-freddy-s-2": {
 "d": "2026-12-09",
@@ -4106,22 +3576,13 @@
 "y": "2025"
 },
 "fjord": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1401459,
-"o": "Fjord",
+"p": "/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
+"pt": "Fjord",
+"s": "ok",
 "t": "Fjord",
 "y": "2026"
-},
-{
-"id": 345443,
-"o": "Fjord",
-"t": "Fjord",
-"y": "2009"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "flavia-girl-detective": {
 "c": [
@@ -4133,7 +3594,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "floresta-magica": {
 "d": "2026-12-09",
@@ -4145,16 +3607,13 @@
 "y": "2026"
 },
 "flywheel-ignition-of-the-soul": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1511171,
-"o": "A Virada: Ignição da Alma",
+"p": "/c4MLyvjowk8tCYmukhl1DFotuky.jpg",
+"pt": "A Virada: Ignição da Alma",
+"s": "ok",
 "t": "A Virada: Ignição da Alma",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "focker-in-law": {
 "d": "2026-12-09",
@@ -4193,7 +3652,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "for-worse": {
 "d": "2026-12-09",
@@ -4205,52 +3665,22 @@
 "y": "2026"
 },
 "forbidden-fruits": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1450527,
-"o": "Forbidden Fruits",
+"p": "/6VBwdiQ6Hl5s80R6ShnW2heW2ec.jpg",
+"pt": "Forbidden Fruits",
+"s": "ok",
 "t": "Forbidden Fruits",
 "y": "2026"
-},
-{
-"id": 104418,
-"o": "Forbidden Fruits",
-"t": "Forbidden Fruits",
-"y": "2006"
-},
-{
-"id": 878263,
-"o": "Forbidden Fruits",
-"t": "Forbidden Fruits",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "forge": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1288229,
-"o": "Forge",
+"p": "/l6NKGZZbVkt2q4YYq0gflvTEJQo.jpg",
+"pt": "Forge",
+"s": "ok",
 "t": "Forge",
 "y": "2026"
-},
-{
-"id": 723342,
-"o": "Forge",
-"t": "Forge",
-"y": "2010"
-},
-{
-"id": 1106330,
-"o": "Forge",
-"t": "Forge",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "forgotten-island": {
 "d": "2026-12-09",
@@ -4289,34 +3719,13 @@
 "y": "1972"
 },
 "fresh-meat": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1737740,
-"o": "Fresh Meat",
+"p": "/cbDWLVV7b3RAHvQBMd7eSvR5gBy.jpg",
+"pt": "Fresh Meat",
+"s": "ok",
 "t": "Fresh Meat",
 "y": "2026"
-},
-{
-"id": 1566334,
-"o": "Fresh Meat",
-"t": "Fresh Meat",
-"y": "2025"
-},
-{
-"id": 140403,
-"o": "Fresh Meat",
-"t": "Fresh Meat",
-"y": "2012"
-},
-{
-"id": 956425,
-"o": "Fresh Meat",
-"t": "Fresh Meat",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "fuck-my-son": {
 "d": "2026-12-09",
@@ -4394,7 +3803,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "george-michael-the-faith-tour": {
 "d": "2026-12-09",
@@ -4457,7 +3867,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "ghost-soldier": {
 "d": "2026-12-09",
@@ -4496,7 +3907,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "girls-like-girls": {
 "d": "2026-12-09",
@@ -4526,40 +3938,22 @@
 "y": "2026"
 },
 "god-with-us": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1568267,
-"o": "God with Us",
+"p": "/b76W8HKf1dOUBXNjlTHBgY5eSce.jpg",
+"pt": "God with Us",
+"s": "ok",
 "t": "God with Us",
 "y": "2026"
-},
-{
-"id": 684863,
-"o": "God with Us",
-"t": "God with Us",
-"y": "2016"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "godzilla-minus-zero": {
-"c": [
-{
-"id": 940721,
-"o": "ゴジラ-1.0",
-"t": "Godzilla Minus One",
-"y": "2023"
-},
-{
-"id": 1381071,
-"o": "ゴジラ-0.0",
-"t": "ゴジラ-0.0",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1381071,
+"p": "/sxrX2Z4qxn0eHmrgAJgJrSkMxHa.jpg",
+"pt": "ゴジラ-0.0",
+"s": "ok",
+"t": "Godzilla Minus Zero",
+"y": "2026"
 },
 "godzilla-minus-zero-0": {
 "c": [
@@ -4577,7 +3971,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "going-for-two": {
 "d": "2026-12-09",
@@ -4598,7 +3993,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "good-luck-have-fun-don-t-die": {
 "d": "2026-12-09",
@@ -4619,7 +4015,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "greenland-2-migration": {
 "d": "2026-12-09",
@@ -4676,7 +4073,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "h-is-for-hawk": {
 "d": "2026-12-09",
@@ -4706,34 +4104,13 @@
 "y": "2026"
 },
 "hamlet": {
-"c": [
-{
-"id": 10549,
-"o": "Hamlet",
-"t": "Hamlet",
-"y": "1996"
-},
-{
-"id": 10264,
-"o": "Hamlet",
-"t": "Hamlet",
-"y": "1990"
-},
-{
+"d": "2026-12-09",
 "id": 843342,
-"o": "Hamlet",
+"p": "/7dnXFXzVqjzE6atElIpWwamt9cL.jpg",
+"pt": "Hamlet",
+"s": "ok",
 "t": "Hamlet",
 "y": "2026"
-},
-{
-"id": 23383,
-"o": "Hamlet",
-"t": "Hamlet",
-"y": "1948"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "hamnet": {
 "d": "2026-12-09",
@@ -4754,19 +4131,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "hanuman-ansh": {
-"c": [
-{
-"id": 1709391,
-"o": "हनुमान अंश",
-"t": "हनुमान अंश",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1709391,
+"p": "/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+"pt": "हनुमान अंश",
+"s": "ok",
+"t": "Hanuman Ansh",
+"y": "2026"
 },
 "hard-boiled": {
 "c": [
@@ -4796,7 +4171,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "harry-potter-e-a-pedra-filosofal": {
 "d": "2026-12-09",
@@ -4844,37 +4220,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "hen": {
-"c": [
-{
-"id": 179023,
-"o": "Hen",
-"t": "Hen",
-"y": "1997"
-},
-{
+"d": "2026-12-09",
 "id": 1534155,
-"o": "Hen",
+"p": "/nUAvlVZvZaziCVIaU2QpB5XXgkI.jpg",
+"pt": "Hen",
+"s": "ok",
 "t": "Hen",
 "y": "2025"
-},
-{
-"id": 727352,
-"o": "Hen",
-"t": "Hen",
-"y": "2019"
-},
-{
-"id": 1101375,
-"o": "Hen",
-"t": "Hen",
-"y": "2023"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "her-private-hell": {
 "d": "2026-12-09",
@@ -4904,39 +4260,19 @@
 "y": "2026"
 },
 "high-ground": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1433719,
-"o": "High Ground",
+"p": "/7aEZwHKgvwhZDKICnS9AJqDJUbb.jpg",
+"pt": "High Ground",
+"s": "ok",
 "t": "High Ground",
 "y": "2025"
-},
-{
-"id": 522466,
-"o": "High Ground",
-"t": "High Ground",
-"y": "2021"
-},
-{
-"id": 138294,
-"o": "High Ground",
-"t": "High Ground",
-"y": "2012"
-},
-{
-"id": 1766349,
-"o": "High Ground",
-"t": "High Ground",
-"y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "historias-do-vale-bom": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "historias-paralelas": {
 "c": [
@@ -4954,7 +4290,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "hitpig-o-heroi-da-bicharada": {
 "c": [
@@ -4966,7 +4303,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "hockum-a-maldicao-oculta": {
 "d": "2026-12-09",
@@ -5023,64 +4361,31 @@
 "y": "2025"
 },
 "hot-spot": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 813418,
-"o": "Hot Spot",
+"p": "/42egzT6e4CIEdrEo4Xc31DKyGjA.jpg",
+"pt": "Hot Spot",
+"s": "ok",
 "t": "Hot Spot",
 "y": "2026"
-},
-{
-"id": 390312,
-"o": "Hot Spot",
-"t": "Hot Spot",
-"y": "1932"
-},
-{
-"id": 101826,
-"o": "Hot Spot",
-"t": "Hot Spot",
-"y": "1945"
-},
-{
-"id": 1013246,
-"o": "Hot Spot",
-"t": "Hot Spot",
-"y": "2022"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "how-to-divorce-during-the-war": {
-"c": [
-{
-"id": 1529024,
-"o": "Skyrybos karo metu",
-"t": "Como Divorciares-te em Tempos de Guerra",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1529024,
+"p": "/AfGir3qun2pyLVLExJNgHCxVeP1.jpg",
+"pt": "Como Divorciares-te em Tempos de Guerra",
+"s": "ok",
+"t": "Skyrybos karo metu",
+"y": "2026"
 },
 "how-to-make-a-killing": {
-"c": [
-{
-"id": 467905,
-"o": "How to Make a Killing",
-"t": "Jogada de Mestre",
-"y": "2026"
-},
-{
-"id": 1648645,
-"o": "How to Make a Killing",
-"t": "How to Make a Killing",
-"y": "2022"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 467905,
+"p": "/lr2495YOcnBplinX1x4vlnrzsuE.jpg",
+"pt": "Jogada de Mestre",
+"s": "ok",
+"t": "How to Make a Killing",
+"y": "2026"
 },
 "how-to-rob-a-bank": {
 "d": "2026-12-09",
@@ -5103,7 +4408,8 @@
 "hungarian-rhapsody-queen-ao-vivo-em-budapeste-86": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "hunger-games-sunrise": {
 "d": "2026-12-09",
@@ -5133,16 +4439,13 @@
 "y": "2026"
 },
 "hypnosismic-division-rap-battle-interactive-movie": {
-"c": [
-{
-"id": 1412811,
-"o": "ヒプノシスマイク -Division Rap Battle-",
-"t": "ヒプノシスマイク -Division Rap Battle-",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1412811,
+"p": "/bn8aF2eYFxX73bI3Sx6nkyIy3uI.jpg",
+"pt": "ヒプノシスマイク -Division Rap Battle-",
+"s": "ok",
+"t": "HYPNOSISMIC -Division Rap Battle- Interactive Movie",
+"y": "2025"
 },
 "i-can-only-imagine-2": {
 "d": "2026-12-09",
@@ -5210,73 +4513,35 @@
 "icefall-cacada-no-gelo": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "idiots": {
-"c": [
-{
-"id": 445466,
-"o": "Idiots",
-"t": "Idiots",
-"y": "2026"
-},
-{
-"id": 101168,
-"o": "Idiots",
-"t": "Idiots",
-"y": "2011"
-},
-{
-"id": 288676,
-"o": "iDiots",
-"t": "iDiots",
-"y": "2013"
-},
-{
-"id": 1684236,
-"o": "IDIOTS",
-"t": "IDIOTS",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 445466,
+"p": "/jPRZkZwe15RdRiNJUpn5bls7pu4.jpg",
+"pt": "Idiots",
+"s": "ok",
+"t": "Idiots",
+"y": "2026"
 },
 "if-i-go-will-they-miss-me": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1596248,
-"o": "If I Go Will They Miss Me",
+"p": "/v8Bcs5kC5EtKmFMomBv5BAB5SRi.jpg",
+"pt": "If I Go Will They Miss Me",
+"s": "ok",
 "t": "If I Go Will They Miss Me",
 "y": "2026"
-},
-{
-"id": 914262,
-"o": "If I Go Will They Miss Me",
-"t": "If I Go Will They Miss Me",
-"y": "2022"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "in-the-grey": {
-"c": [
-{
-"id": 1122573,
-"o": "In the Grey",
-"t": "Em Zona Cinzenta",
-"y": "2026"
-},
-{
-"id": 1083555,
-"o": "In The Grey",
-"t": "In The Grey",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1122573,
+"p": "/maj4aXPt04KyRUsd1orCw9ymr6Q.jpg",
+"pt": "Em Zona Cinzenta",
+"s": "ok",
+"t": "In the Grey",
+"y": "2026"
 },
 "incendies-a-mulher-que-canta": {
 "d": "2026-12-09",
@@ -5288,34 +4553,13 @@
 "y": "2010"
 },
 "influenced": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1315259,
-"o": "Influenced",
+"p": "/n08ZWeT73Li3wS7Qu5EDfiPth8e.jpg",
+"pt": "Influenced",
+"s": "ok",
 "t": "Influenced",
 "y": "2026"
-},
-{
-"id": 1507889,
-"o": "Influenced",
-"t": "Influenced",
-"y": "2024"
-},
-{
-"id": 1458344,
-"o": "Influenced",
-"t": "Influenced",
-"y": "2025"
-},
-{
-"id": 1193958,
-"o": "Influenced",
-"t": "Influenced",
-"y": "2018"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "insidious-out-of-the-further": {
 "d": "2026-12-09",
@@ -5345,7 +4589,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "iron-lung": {
 "d": "2026-12-09",
@@ -5375,52 +4620,22 @@
 "y": "2026"
 },
 "is-this-thing-on": {
-"c": [
-{
-"id": 1140498,
-"o": "Is This Thing On?",
-"t": "Ainda Funciona?",
-"y": "2025"
-},
-{
-"id": 693848,
-"o": "Is This Thing On?",
-"t": "Is This Thing On?",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1140498,
+"p": "/irOaNQFJouLDX6uiDqwMTjgA0pr.jpg",
+"pt": "Ainda Funciona?",
+"s": "ok",
+"t": "Is This Thing On?",
+"y": "2025"
 },
 "islands": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1128547,
-"o": "Islands",
+"p": "/mnNYETN1kxmf3DbUSDTGGaUBEHs.jpg",
+"pt": "Islands",
+"s": "ok",
 "t": "Islands",
 "y": "2025"
-},
-{
-"id": 1469355,
-"o": "Islands",
-"t": "Islands",
-"y": "1984"
-},
-{
-"id": 214367,
-"o": "Islands",
-"t": "Islands",
-"y": "1987"
-},
-{
-"id": 260924,
-"o": "Islands",
-"t": "Islands",
-"y": "2013"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "it-ends": {
 "d": "2026-12-09",
@@ -5468,34 +4683,13 @@
 "y": "2026"
 },
 "jacked": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1532704,
-"o": "Jacked",
+"p": "/fr7Nq23daobppAg7NmdPPBBcQte.jpg",
+"pt": "Jacked",
+"s": "ok",
 "t": "Jacked",
 "y": "2025"
-},
-{
-"id": 1008685,
-"o": "Jacked",
-"t": "Jacked",
-"y": "2022"
-},
-{
-"id": 505910,
-"o": "Jacked",
-"t": "Jacked",
-"y": "2015"
-},
-{
-"id": 772392,
-"o": "Jacked",
-"t": "Jacked",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "jailer-2": {
 "d": "2026-12-09",
@@ -5507,16 +4701,13 @@
 "y": "2026"
 },
 "jana-nayagan": {
-"c": [
-{
-"id": 1235877,
-"o": "ஜன நாயகன்",
-"t": "ஜன நாயகன்",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1235877,
+"p": "/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
+"pt": "ஜன நாயகன்",
+"s": "ok",
+"t": "Jana Nayagan",
+"y": "2026"
 },
 "jane-elliott-against-the-world": {
 "d": "2026-12-09",
@@ -5537,12 +4728,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "jeanne-dielman-23-quai-du-commerce-1080-bruxelles": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "jerry-maguire": {
 "d": "2026-12-09",
@@ -5554,34 +4747,13 @@
 "y": "1996"
 },
 "jimmy": {
-"c": [
-{
-"id": 1241478,
-"o": "Jimmy",
-"t": "Jimmy",
-"y": "2026"
-},
-{
-"id": 225989,
-"o": "Jimmy",
-"t": "Jimmy",
-"y": "2013"
-},
-{
-"id": 1330271,
-"o": "Jimmy",
-"t": "Jimmy",
-"y": "2026"
-},
-{
-"id": 1313938,
-"o": "Jimmy",
-"t": "Jimmy",
-"y": "2024"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1241478,
+"p": "/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+"pt": "Jimmy",
+"s": "ok",
+"t": "Jimmy",
+"y": "2026"
 },
 "jimmy-o-yang-finally-home": {
 "d": "2026-12-09",
@@ -5593,28 +4765,13 @@
 "y": "2026"
 },
 "jinsei": {
-"c": [
-{
-"id": 708347,
-"o": "Jinsei Gekijo",
-"t": "Jinsei Gekijo",
-"y": "1964"
-},
-{
-"id": 106417,
-"o": "カイジ2 人生奪回ゲーム",
-"t": "Kaiji: Jinsei Dakkai Game",
-"y": "2011"
-},
-{
-"id": 897624,
-"o": "Jinsei no uramichi",
-"t": "Jinsei no uramichi",
-"y": "1929"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1441453,
+"p": "/AtaKjwrx6LGcFs5Bp1mtyisSYDR.jpg",
+"pt": "無名の人生",
+"s": "ok",
+"t": "Jinsei",
+"y": "2025"
 },
 "jogada-de-mestre": {
 "d": "2026-12-09",
@@ -5653,34 +4810,13 @@
 "y": "1954"
 },
 "josephine": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1299329,
-"o": "Josephine",
+"p": "/zmq4i0GZhy2KktKPhDB0REVSutM.jpg",
+"pt": "Josephine",
+"s": "ok",
 "t": "Josephine",
 "y": "2026"
-},
-{
-"id": 199661,
-"o": "Joséphine",
-"t": "Joséphine",
-"y": "2013"
-},
-{
-"id": 404696,
-"o": "Josephine",
-"t": "Josephine",
-"y": "2016"
-},
-{
-"id": 1374358,
-"o": "Josephine",
-"t": "Josephine",
-"y": "2024"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "jujutsu-kaisen-execucao": {
 "d": "2026-12-09",
@@ -5692,16 +4828,13 @@
 "y": "2025"
 },
 "jujutsu-kaisen-execution": {
-"c": [
-{
-"id": 1539104,
-"o": "劇場版 呪術廻戦「渋谷事変 特別編集版」×「死滅回游 先行上映」",
-"t": "Jujutsu Kaisen - Execução",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1539104,
+"p": "/qg4Qfsr0wWLTkRSIjI04NQzxB3w.jpg",
+"pt": "Jujutsu Kaisen - Execução",
+"s": "ok",
+"t": "JUJUTSU KAISEN: Execution",
+"y": "2025"
 },
 "jules-e-jim": {
 "c": [
@@ -5713,7 +4846,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "jungle-beat-2-viagem-ao-passado": {
 "d": "2026-12-09",
@@ -5734,22 +4868,13 @@
 "y": "2025"
 },
 "kangaroo-island": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1307029,
-"o": "Kangaroo Island",
+"p": "/m8m46Kiylm7Q9rmdzafnAHRfwbk.jpg",
+"pt": "Kangaroo Island",
+"s": "ok",
 "t": "Kangaroo Island",
 "y": "2025"
-},
-{
-"id": 1096880,
-"o": "Kangaroo Island",
-"t": "Kangaroo Island",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "katseye-wild-hearts": {
 "d": "2026-12-09",
@@ -5776,7 +4901,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "kill-bill-toda-a-obra-sangrenta": {
 "c": [
@@ -5788,7 +4914,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "killer-of-sheep": {
 "d": "2026-12-09",
@@ -5818,16 +4945,13 @@
 "y": "2026"
 },
 "kokuho": {
-"c": [
-{
-"id": 1379266,
-"o": "国宝",
-"t": "Kokuho - O Preço da Perfeição",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1379266,
+"p": "/vXGU5Wu6RCbmuVglUODeOEOKTgl.jpg",
+"pt": "Kokuho - O Preço da Perfeição",
+"s": "ok",
+"t": "Kokuho",
+"y": "2025"
 },
 "koln-75": {
 "d": "2026-12-09",
@@ -5866,16 +4990,13 @@
 "y": "1988"
 },
 "kung-fu-soccer": {
-"c": [
-{
-"id": 1491920,
-"o": "功夫女足",
-"t": "功夫女足",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1491920,
+"p": "/jc1SybJxwSqZMATFghslCk011Wp.jpg",
+"pt": "功夫女足",
+"s": "ok",
+"t": "Kung Fu Soccer",
+"y": "2026"
 },
 "l-aventura": {
 "d": "2026-12-09",
@@ -5932,7 +5053,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "la-vie-de-maria-manuela": {
 "d": "2026-12-09",
@@ -5944,39 +5066,19 @@
 "y": "2026"
 },
 "labyrinth": {
-"c": [
-{
-"id": 13597,
-"o": "Labyrinth",
-"t": "O Labirinto",
-"y": "1986"
-},
-{
+"d": "2026-12-09",
 "id": 1738359,
-"o": "Labyrinth",
+"p": "/iovuh1ZecuLWXROSqXrzk4foWbt.jpg",
+"pt": "Labyrinth",
+"s": "ok",
 "t": "Labyrinth",
 "y": "2025"
-},
-{
-"id": 288207,
-"o": "Labyrinth",
-"t": "Labyrinth",
-"y": "1959"
-},
-{
-"id": 1733519,
-"o": "Labyrinth",
-"t": "Labyrinth",
-"y": "1979"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "ladroes-da-treta": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "lagrimas-e-suspiros": {
 "d": "2026-12-09",
@@ -6006,22 +5108,13 @@
 "y": "2026"
 },
 "late-shift": {
-"c": [
-{
-"id": 391632,
-"o": "Late Shift",
-"t": "Late Shift",
-"y": "2022"
-},
-{
+"d": "2026-12-09",
 "id": 1677714,
-"o": "Late Shift",
+"p": "",
+"pt": "Late Shift",
+"s": "ok",
 "t": "Late Shift",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "lawrence-da-arabia": {
 "d": "2026-12-09",
@@ -6054,31 +5147,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "learning-to-fly": {
-"c": [
-{
-"id": 1537638,
-"o": "Learning to Fly",
-"t": "Learning to Fly",
-"y": "2026"
-},
-{
-"id": 1811985,
-"o": "Learning to Fly",
-"t": "Learning to Fly",
-"y": "2026"
-},
-{
-"id": 1223396,
-"o": "Learning to Fly",
-"t": "Learning to Fly",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1537638,
+"p": "/7xCgsrxJ6u90Febv6D9klhCmgJE.jpg",
+"pt": "Learning to Fly",
+"s": "ok",
+"t": "Learning to Fly",
+"y": "2026"
 },
 "lee-cronin-s-the-mummy": {
 "d": "2026-12-09",
@@ -6101,7 +5180,8 @@
 "leibniz-cronica-de-uma-pintura-perdida": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "letras-roubadas": {
 "d": "2026-12-09",
@@ -6140,12 +5220,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "linguagem-universal": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "linha-fantasma": {
 "d": "2026-12-09",
@@ -6166,16 +5248,13 @@
 "y": "2026"
 },
 "little-amelie-or-the-character-of-rain": {
-"c": [
-{
-"id": 682012,
-"o": "Amélie et la métaphysique des tubes",
-"t": "A Pequena Amélie",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 682012,
+"p": "/lvANsNcJJTuZTtR6BfJ0rEKNf0S.jpg",
+"pt": "A Pequena Amélie",
+"s": "ok",
+"t": "Amélie et la métaphysique des tubes",
+"y": "2025"
 },
 "little-trouble-girls": {
 "d": "2026-12-09",
@@ -6187,33 +5266,19 @@
 "y": "2025"
 },
 "living-the-land": {
-"c": [
-{
-"id": 1407925,
-"o": "The Living Land",
-"t": "The Living Land",
-"y": "1976"
-},
-{
-"id": 464105,
-"o": "Igodo: The Land of the Living Dead",
-"t": "Igodo: The Land of the Living Dead",
-"y": "1999"
-},
-{
-"id": 107534,
-"o": "Puff the Magic Dragon: The Land of the Living Lies",
-"t": "Puff the Magic Dragon: The Land of the Living Lies",
-"y": "1979"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1421153,
+"p": "/87npRz4iS8jp8PyUHV9e7hFkgm9.jpg",
+"pt": "生息之地",
+"s": "ok",
+"t": "Living the Land",
+"y": "2025"
 },
 "living-the-land-o-vento-e-imparavel": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "livros-restantes": {
 "d": "2026-12-09",
@@ -6234,22 +5299,13 @@
 "y": "2025"
 },
 "lorne": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1634949,
-"o": "Lorne",
+"p": "/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
+"pt": "Lorne",
+"s": "ok",
 "t": "Lorne",
 "y": "2026"
-},
-{
-"id": 503713,
-"o": "Lorne",
-"t": "Lorne",
-"y": "2016"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "louca-mente": {
 "d": "2026-12-09",
@@ -6270,37 +5326,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "lucky-strike": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1594914,
-"o": "Lucky Strike",
+"p": "/kzRAd7mj39ZY3FGNrDdZjqx56tn.jpg",
+"pt": "Lucky Strike",
+"s": "ok",
 "t": "Lucky Strike",
 "y": "2026"
-},
-{
-"id": 1825677,
-"o": "Lucky Strike",
-"t": "Lucky Strike",
-"y": "2015"
-},
-{
-"id": 1139428,
-"o": "Lucky Strike",
-"t": "Lucky Strike",
-"y": ""
-},
-{
-"id": 1426257,
-"o": "Lucky Strike",
-"t": "Lucky Strike",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "lucky-strikes": {
 "d": "2026-12-09",
@@ -6312,16 +5348,13 @@
 "y": "2024"
 },
 "lupin-the-iiird-the-movie-the-immortal-bloodline": {
-"c": [
-{
-"id": 1395140,
-"o": "LUPIN THE IIIRD THE MOVIE 不死身の血族",
-"t": "LUPIN THE IIIRD THE MOVIE 不死身の血族",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1395140,
+"p": "/2eRQeHpuFQ6Hj3d6xx7h37YPnMf.jpg",
+"pt": "LUPIN THE IIIRD THE MOVIE 不死身の血族",
+"s": "ok",
+"t": "LUPIN THE IIIRD: The Movie - The Immortal Bloodline",
+"y": "2025"
 },
 "m-butterfly": {
 "d": "2026-12-09",
@@ -6363,7 +5396,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "maddie-s-secret": {
 "d": "2026-12-09",
@@ -6399,7 +5433,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "magia-e-seducao-segredos-de-familia": {
 "d": "2026-12-09",
@@ -6411,34 +5446,13 @@
 "y": "2026"
 },
 "magic-hour": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1282774,
-"o": "Magic Hour",
+"p": "/h7rTMjq9h64IX7WSdR4pndFpzET.jpg",
+"pt": "Magic Hour",
+"s": "ok",
 "t": "Magic Hour",
 "y": "2026"
-},
-{
-"id": 429850,
-"o": "Magic Hour",
-"t": "Magic Hour",
-"y": "2015"
-},
-{
-"id": 404938,
-"o": "Magic Hour",
-"t": "Magic Hour",
-"y": "2015"
-},
-{
-"id": 1421542,
-"o": "Magic Hour",
-"t": "Magic Hour",
-"y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "magnolia": {
 "d": "2026-12-09",
@@ -6452,7 +5466,8 @@
 "mais-forte-do-que-eu": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "mais-uma-epoca-de-caca": {
 "d": "2026-12-09",
@@ -6479,7 +5494,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "mandalorian-grogu": {
 "d": "2026-12-09",
@@ -6493,7 +5509,8 @@
 "manhunter-the-final-cut": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "marama": {
 "d": "2026-12-09",
@@ -6541,7 +5558,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "marsupilami": {
 "d": "2026-12-09",
@@ -6591,7 +5609,8 @@
 "mektoub-meu-amor-canto-segundo": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "melania": {
 "d": "2026-12-09",
@@ -6605,7 +5624,8 @@
 "memoria-de-rapariga": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "memorias-do-carcere": {
 "d": "2026-12-09",
@@ -6653,7 +5673,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "mercy": {
 "d": "2026-12-09",
@@ -6674,34 +5695,13 @@
 "y": "2026"
 },
 "merrily-we-roll-along": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1306400,
-"o": "Merrily We Roll Along",
+"p": "/4PYxqAIl5LIpijwWl5a7X12CqA4.jpg",
+"pt": "Merrily We Roll Along",
+"s": "ok",
 "t": "Merrily We Roll Along",
 "y": "2025"
-},
-{
-"id": 247159,
-"o": "Merrily We Roll Along",
-"t": "Merrily We Roll Along",
-"y": "2013"
-},
-{
-"id": 1759629,
-"o": "Merrily We Roll Along",
-"t": "Merrily We Roll Along",
-"y": "2002"
-},
-{
-"id": 627012,
-"o": "Merrily We Roll Along",
-"t": "Merrily We Roll Along",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "mestres-da-ilusao-nada-e-o-que-parece": {
 "d": "2026-12-09",
@@ -6715,12 +5715,14 @@
 "met-live-in-hd-samson-et-dalila": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "met-opera-cosi-fan-tutti": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "meu-semba": {
 "d": "2026-12-09",
@@ -6795,7 +5797,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "miroirs-no-3": {
 "d": "2026-12-09",
@@ -6816,25 +5819,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "mistress-dispeller": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 951055,
-"o": "Mistress Dispeller",
+"p": "/h0gWCKUwROWll8ZzyEuaUJTsigA.jpg",
+"pt": "Mistress Dispeller",
+"s": "ok",
 "t": "Mistress Dispeller",
 "y": "2025"
-},
-{
-"id": 892939,
-"o": "Mistress Dispeller",
-"t": "Mistress Dispeller",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "misty-green": {
 "d": "2026-12-09",
@@ -6855,26 +5850,25 @@
 "y": "2026"
 },
 "mobile-suit-gundam-hathaway-the-sorcery-of-nymph-circe": {
-"c": [
-{
-"id": 910850,
-"o": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
-"t": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 910850,
+"p": "/nc6N2gh2fjlnY6q4R8ufLqDf10X.jpg",
+"pt": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女",
+"s": "ok",
+"t": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
+"y": "2026"
 },
 "mogwai-se-as-estrelas-tivessem-som": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "moonlight-10th-anniversary-remastered": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "morangos-silvestres": {
 "c": [
@@ -6886,7 +5880,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "mortal-kombat-ii": {
 "d": "2026-12-09",
@@ -6943,58 +5938,31 @@
 "y": "2026"
 },
 "mouse": {
-"c": [
-{
-"id": 1241052,
-"o": "Mouse",
-"t": "Mouse",
-"y": "2026"
-},
-{
-"id": 1481690,
-"o": "Mouse",
-"t": "Mouse",
-"y": "2026"
-},
-{
-"id": 1584054,
-"o": "Mouse!",
-"t": "Mouse!",
-"y": "2025"
-},
-{
-"id": 134900,
-"o": "Mouse",
-"t": "Mouse",
-"y": "1997"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1241052,
+"p": "/iKBFfOCdeu21lxxLxWaSAXxkmJ5.jpg",
+"pt": "Mouse",
+"s": "ok",
+"t": "Mouse",
+"y": "2026"
 },
 "mr-mrs-pardon": {
-"c": [
-{
-"id": 1563608,
-"o": "什么意思夫妇",
-"t": "什么意思夫妇",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1563608,
+"p": "/uofN38bDaG3qYeLoerXynlVRHRt.jpg",
+"pt": "什么意思夫妇",
+"s": "ok",
+"t": "Mr. & Mrs. Pardon",
+"y": "2026"
 },
 "mr-nobody-against-putin": {
-"c": [
-{
-"id": 1393151,
-"o": "Mr. Nobody mod Putin",
-"t": "Mr. Nobody Contra Putin",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1393151,
+"p": "/cgGp7lgFpiMOPKzNTaoxkfVcJVY.jpg",
+"pt": "Mr. Nobody Contra Putin",
+"s": "ok",
+"t": "Mr. Nobody mod Putin",
+"y": "2025"
 },
 "mr-nobody-contra-putin": {
 "d": "2026-12-09",
@@ -7024,28 +5992,13 @@
 "y": "2026"
 },
 "musk": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1096228,
-"o": "Musk",
+"p": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+"pt": "Musk",
+"s": "ok",
 "t": "Musk",
 "y": "2026"
-},
-{
-"id": 608259,
-"o": "Musk",
-"t": "Musk",
-"y": "2018"
-},
-{
-"id": 1229168,
-"o": "Musk",
-"t": "Musk",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "mutiny": {
 "d": "2026-12-09",
@@ -7066,22 +6019,13 @@
 "y": "1985"
 },
 "my-father-s-shadow": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1432605,
-"o": "My Father's Shadow",
+"p": "/oWFTMRTaFSmZQ88HkN5ggWCvLY1.jpg",
+"pt": "My Father's Shadow",
+"s": "ok",
 "t": "My Father's Shadow",
 "y": "2025"
-},
-{
-"id": 1082548,
-"o": "My Father's Shadow",
-"t": "My Father's Shadow",
-"y": "2014"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "my-undesirable-friends-part-ii-exile": {
 "d": "2026-12-09",
@@ -7095,7 +6039,8 @@
 "my-way-a-historia-de-uma-cancao": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "na-companhia-das-estrelas": {
 "d": "2026-12-09",
@@ -7109,7 +6054,8 @@
 "na-terra-dos-nossos-irmaos": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "namaslay": {
 "d": "2026-12-09",
@@ -7130,7 +6076,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "natal-amargo": {
 "d": "2026-12-09",
@@ -7142,28 +6089,13 @@
 "y": "2026"
 },
 "natchez": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1465655,
-"o": "Natchez",
+"p": "/5bQFpdYD5XEXeVRehRyHlgpspCU.jpg",
+"pt": "Natchez",
+"s": "ok",
 "t": "Natchez",
 "y": "2026"
-},
-{
-"id": 952399,
-"o": "Natchez",
-"t": "Natchez",
-"y": "1958"
-},
-{
-"id": 701415,
-"o": "Natchez",
-"t": "Natchez",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "naza": {
 "d": "2026-12-09",
@@ -7177,7 +6109,8 @@
 "neste-quarto-carminho": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "never-after-dark": {
 "d": "2026-12-09",
@@ -7200,67 +6133,35 @@
 "nico-salva-o-natal": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "night-king": {
-"c": [
-{
-"id": 1602727,
-"o": "夜王",
-"t": "夜王",
-"y": "2026"
-},
-{
-"id": 15005,
-"o": "One Night with the King",
-"t": "Uma Noite com o Rei",
-"y": "2006"
-},
-{
-"id": 1667205,
-"o": "夜王：導演版",
-"t": "夜王：導演版",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1602727,
+"p": "/zhehGvQSYbQVWTBU7mjeU5xn7dK.jpg",
+"pt": "夜王",
+"s": "ok",
+"t": "Night King",
+"y": "2026"
 },
 "night-nurse": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1596260,
-"o": "Night Nurse",
+"p": "/cvj1d5avMYRxK8FVpq07UqLrcbZ.jpg",
+"pt": "Night Nurse",
+"s": "ok",
 "t": "Night Nurse",
 "y": "2026"
-},
-{
-"id": 51394,
-"o": "Night Nurse",
-"t": "Night Nurse",
-"y": "1931"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "night-patrol": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1323625,
-"o": "Night Patrol",
+"p": "/7tAyZKZc1dQsu6ybfRTcIpjsbbK.jpg",
+"pt": "Night Patrol",
+"s": "ok",
 "t": "Night Patrol",
 "y": "2026"
-},
-{
-"id": 73621,
-"o": "Night Patrol",
-"t": "Night Patrol",
-"y": "1984"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "nimrods": {
 "d": "2026-12-09",
@@ -7281,7 +6182,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "nino": {
 "d": "2026-12-09",
@@ -7353,7 +6255,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "noite-de-estreia": {
 "c": [
@@ -7371,7 +6274,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "noite-e-dia": {
 "c": [
@@ -7383,7 +6287,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "noite-escura": {
 "d": "2026-12-09",
@@ -7422,7 +6327,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "nouvelle-vague": {
 "d": "2026-12-09",
@@ -7452,40 +6358,22 @@
 "y": "2026"
 },
 "nuisance-bear": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1595210,
-"o": "Nuisance Bear",
+"p": "/bo2HD9KNt9TggBYG23OsopGOjQK.jpg",
+"pt": "Nuisance Bear",
+"s": "ok",
 "t": "Nuisance Bear",
 "y": "2026"
 },
-{
-"id": 865342,
-"o": "Nuisance Bear",
-"t": "Nuisance Bear",
-"y": "2021"
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "nuremberg": {
-"c": [
-{
-"id": 1214931,
-"o": "Nuremberg",
-"t": "Nuremberga",
-"y": "2025"
-},
-{
-"id": 1045933,
-"o": "Nuremberg",
-"t": "Nuremberg",
-"y": "1996"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1214931,
+"p": "/vvEef27cnH1if0sUfN0WaSLlsTH.jpg",
+"pt": "Nuremberga",
+"s": "ok",
+"t": "Nuremberg",
+"y": "2025"
 },
 "nuremberga": {
 "d": "2026-12-09",
@@ -7499,7 +6387,8 @@
 "o-acidente-com-o-piano": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "o-agente-secreto": {
 "d": "2026-12-09",
@@ -7520,7 +6409,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-anjo": {
 "c": [
@@ -7538,7 +6428,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-barqueiro": {
 "d": "2026-12-09",
@@ -7561,7 +6452,8 @@
 "o-canto-das-arvores-esquecidas": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "o-caso-dos-estrangeiros": {
 "d": "2026-12-09",
@@ -7588,7 +6480,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-desprezo": {
 "c": [
@@ -7600,7 +6493,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-espelho": {
 "d": "2026-12-09",
@@ -7668,7 +6562,8 @@
 "o-fisico-ii": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "o-homem-mais-sortudo-da-america": {
 "d": "2026-12-09",
@@ -7689,30 +6584,23 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-homem-que-gostava-das-mulheres": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "o-horizon": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1070754,
-"o": "O Horizon",
+"p": "/8EeB8AFUh4Gxs8PuyWpive2KiEb.jpg",
+"pt": "O Horizon",
+"s": "ok",
 "t": "O Horizon",
 "y": "2026"
-},
-{
-"id": 587943,
-"o": "O Horizon",
-"t": "O Horizon",
-"y": "2018"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "o-idiota-sentimental": {
 "c": [
@@ -7724,7 +6612,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-intruso": {
 "c": [
@@ -7748,7 +6637,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-jacare": {
 "d": "2026-12-09",
@@ -7769,7 +6659,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-lugar-dos-sonhos": {
 "d": "2026-12-09",
@@ -7808,7 +6699,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-misterioso-olhar-do-flamingo": {
 "d": "2026-12-09",
@@ -7838,7 +6730,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-pantano": {
 "c": [
@@ -7856,7 +6749,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-passageiro-do-inferno": {
 "d": "2026-12-09",
@@ -7897,7 +6791,8 @@
 "o-professor-de-ingles": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "o-que-e-o-amor": {
 "c": [
@@ -7909,7 +6804,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-rapaz-da-ilha-de-amrum": {
 "d": "2026-12-09",
@@ -7984,7 +6880,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-setimo-selo": {
 "c": [
@@ -7996,7 +6893,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "o-silencio-de-julie": {
 "d": "2026-12-09",
@@ -8152,16 +7050,13 @@
 "y": "2019"
 },
 "once-upon-a-time-in-the-middle-east": {
-"c": [
-{
-"id": 1391021,
-"o": "欢迎来龙餐馆",
-"t": "欢迎来龙餐馆",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1391021,
+"p": "/2OJX7udqqpk5c82pXXdL2hnny0D.jpg",
+"pt": "欢迎来龙餐馆",
+"s": "ok",
+"t": "Once Upon a Time in the Middle East",
+"y": "2026"
 },
 "onde-aterrar": {
 "d": "2026-12-09",
@@ -8209,7 +7104,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "operacao-teerao": {
 "d": "2026-12-09",
@@ -8221,34 +7117,13 @@
 "y": "2026"
 },
 "orfeo": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1517117,
-"o": "Orfeo",
+"p": "/is8ESjWqjdlGXV2VzVXUezVESYe.jpg",
+"pt": "Orfeo",
+"s": "ok",
 "t": "Orfeo",
 "y": "2025"
-},
-{
-"id": 622251,
-"o": "Orfeo",
-"t": "Orfeo",
-"y": "2019"
-},
-{
-"id": 559456,
-"o": "Orfeo",
-"t": "Orfeo",
-"y": "1985"
-},
-{
-"id": 559440,
-"o": "Orfeo",
-"t": "Orfeo",
-"y": "2017"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "orlando-pantera": {
 "d": "2026-12-09",
@@ -8287,7 +7162,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "os-enforcados": {
 "d": "2026-12-09",
@@ -8362,7 +7238,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "os-respigadores-e-a-respigadora": {
 "d": "2026-12-09",
@@ -8383,7 +7260,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "os-sete-samurais": {
 "c": [
@@ -8395,7 +7273,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "other-mommy": {
 "d": "2026-12-09",
@@ -8470,81 +7349,37 @@
 "y": "2025"
 },
 "pan-s-labyrinth": {
-"c": [
-{
-"id": 1417,
-"o": "El laberinto del fauno",
-"t": "O Labirinto do Fauno",
-"y": "2006"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1417,
+"p": "/7F4L0taqP9AKVa885N8QtcrCAu0.jpg",
+"pt": "O Labirinto do Fauno",
+"s": "ok",
+"t": "El laberinto del fauno",
+"y": "2006"
 },
 "panda-plan-2-the-magical-tri": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "paper-tiger": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1381273,
-"o": "Paper Tiger",
-"t": "Paper Tiger - Negócios de Família",
+"p": "/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+"pt": "Paper Tiger - Negócios de Família",
+"s": "ok",
+"t": "Paper Tiger",
 "y": "2026"
 },
-{
-"id": 105240,
-"o": "Paper Tiger",
-"t": "Paper Tiger",
-"y": "1975"
-},
-{
-"id": 750140,
-"o": "Paper Tiger",
-"t": "Paper Tiger",
-"y": "2020"
-},
-{
-"id": 1775806,
-"o": "PAPER TIGER",
-"t": "PAPER TIGER",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "paradise-lost": {
-"c": [
-{
-"id": 184585,
-"o": "Paradise Lost",
-"t": "Paradise Lost",
-"y": "1999"
-},
-{
-"id": 697967,
-"o": "Paradise Lost",
-"t": "Paradise Lost",
-"y": "1971"
-},
-{
-"id": 520372,
-"o": "Paradise Lost?",
-"t": "Paradise Lost?",
-"y": "2015"
-},
-{
-"id": 1684642,
-"o": "Paradise Lost",
-"t": "Paradise Lost",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1708288,
+"p": "/hvNTmhTgxE7PKKLGlE5rCixHmTG.jpg",
+"pt": "Paradise Lost",
+"s": "ok",
+"t": "Paradise Lost",
+"y": "2026"
 },
 "paraiso": {
 "d": "2026-12-09",
@@ -8583,16 +7418,13 @@
 "y": "2026"
 },
 "pati-patni-aur-woh-do": {
-"c": [
-{
-"id": 1320660,
-"o": "पति पत्नी और वो दो",
-"t": "पति पत्नी और वो दो",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1320660,
+"p": "/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg",
+"pt": "पति पत्नी और वो दो",
+"s": "ok",
+"t": "Pati Patni Aur Woh Do",
+"y": "2026"
 },
 "paul-mccartney-man-on-the-run": {
 "c": [
@@ -8610,7 +7442,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "paw-patrol-the-dino-movie": {
 "d": "2026-12-09",
@@ -8640,7 +7473,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "pelo-adam": {
 "c": [
@@ -8652,7 +7486,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "perdidos-em-alto-mar": {
 "c": [
@@ -8664,12 +7499,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "perfeitos-a-francesa": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "perseguicao-em-taipei": {
 "c": [
@@ -8681,7 +7518,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "persepolis": {
 "d": "2026-12-09",
@@ -8722,7 +7560,8 @@
 "pinoccho-unstrung": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "plave-dash-quantum-leap-encore-in-cinemas": {
 "c": [
@@ -8734,7 +7573,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "playback": {
 "d": "2026-12-09",
@@ -8755,22 +7595,13 @@
 "y": "2024"
 },
 "pompei-below-the-clouds": {
-"c": [
-{
-"id": 1650222,
-"o": "POMPEI: BELOW THE CLOUDS | Making of the Score with Daniel Blumberg",
-"t": "POMPEI: BELOW THE CLOUDS | Making of the Score with Daniel Blumberg",
-"y": ""
-},
-{
+"d": "2026-12-09",
 "id": 1457188,
-"o": "Sotto le nuvole",
+"p": "/7s1BfDRHaCECwmAQIuHQ7yj9YjE.jpg",
+"pt": "Sotto le nuvole",
+"s": "ok",
 "t": "Sotto le nuvole",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "por-mais-um-dia": {
 "d": "2026-12-09",
@@ -8782,16 +7613,13 @@
 "y": "2026"
 },
 "port-of-shadows": {
-"c": [
-{
-"id": 46326,
-"o": "Le quai des brumes",
-"t": "Cais das Brumas",
-"y": "1938"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 46326,
+"p": "/vYwsxGSb1DrRHbH3dz4IcggsE9V.jpg",
+"pt": "Cais das Brumas",
+"s": "ok",
+"t": "Le quai des brumes",
+"y": "1938"
 },
 "portrait-of-an-artist-stephen-curry": {
 "d": "2026-12-09",
@@ -8893,7 +7721,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "primeira-pessoa-do-plural": {
 "d": "2026-12-09",
@@ -8932,46 +7761,22 @@
 "y": "2026"
 },
 "promised-sky": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1218412,
-"o": "Promis le ciel",
+"p": "/i2HNCMGzIuY4oQyDrI6zuTDrOfk.jpg",
+"pt": "Promis le ciel",
+"s": "ok",
 "t": "Promis le ciel",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "protector": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1383731,
-"o": "Protector",
+"p": "/l4WzNZC5o9KXnps4smVt45v1nYX.jpg",
+"pt": "Protector",
+"s": "ok",
 "t": "Protector",
 "y": "2026"
-},
-{
-"id": 491453,
-"o": "Protector",
-"t": "Protector",
-"y": "2017"
-},
-{
-"id": 911293,
-"o": "Protector",
-"t": "Protector",
-"y": "2021"
-},
-{
-"id": 842348,
-"o": "Protector",
-"t": "Protector",
-"y": "2014"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "psico": {
 "d": "2026-12-09",
@@ -8992,46 +7797,22 @@
 "y": "2026"
 },
 "psycho-killer": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1107166,
-"o": "Psycho Killer",
+"p": "/i6sBLrsepqINbIpxH790DU6jdjP.jpg",
+"pt": "Psycho Killer",
+"s": "ok",
 "t": "Psycho Killer",
 "y": "2026"
-},
-{
-"id": 1504576,
-"o": "Psycho Killer",
-"t": "Psycho Killer",
-"y": ""
-},
-{
-"id": 640974,
-"o": "Psycho Killer",
-"t": "Psycho Killer",
-"y": "2012"
-},
-{
-"id": 1412044,
-"o": "PSYCHO KILLER",
-"t": "PSYCHO KILLER",
-"y": "2024"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "puella-magi-madoka-magica-the-movie-walpurgisnacht-rising": {
-"c": [
-{
-"id": 822653,
-"o": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
-"t": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 822653,
+"p": "/tc7wW6whJSvxM9f5RdqmQVpdl6n.jpg",
+"pt": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
+"s": "ok",
+"t": "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
+"y": "2026"
 },
 "pulp-fiction": {
 "d": "2026-12-09",
@@ -9052,7 +7833,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "put-your-soul-on-your-hand-and-walk": {
 "d": "2026-12-09",
@@ -9100,59 +7882,47 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "rabb-da-radio-3": {
-"c": [
-{
-"id": 1211237,
-"o": "ਰੱਬ ਦਾ ਰੇਡੀਓ 3",
-"t": "ਰੱਬ ਦਾ ਰੇਡੀਓ 3",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1211237,
+"p": "/uXgnaogJMjzNs2pnZkcGM1EulOa.jpg",
+"pt": "ਰੱਬ ਦਾ ਰੇਡੀਓ 3",
+"s": "ok",
+"t": "Rabb Da Radio 3",
+"y": "2026"
 },
 "raios-e-sombras": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "raise-the-red-lantern": {
-"c": [
-{
-"id": 10404,
-"o": "大红灯笼高高挂",
-"t": "Esposas e Concubinas",
-"y": "1991"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 10404,
+"p": "/A49jkFKNWCzP2jooJDEnORRFUe9.jpg",
+"pt": "Esposas e Concubinas",
+"s": "ok",
+"t": "Raise the Red Lantern",
+"y": "1991"
 },
 "ramayana": {
-"c": [
-{
-"id": 656908,
-"o": "रामायणम्",
-"t": "Ramayana: A Ascenção De Uma Lenda",
-"y": "2026"
-},
-{
-"id": 1383500,
-"o": "रामायण: द्वितीय भाग",
-"t": "रामायण: द्वितीय भाग",
-"y": "2028"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 656908,
+"p": "/jGYEonRsD8sZYnXiEPYCdmJ1hDf.jpg",
+"pt": "Ramayana: A Ascenção De Uma Lenda",
+"s": "ok",
+"t": "Ramayana: Rise of a Legend",
+"y": "2026"
 },
 "ramayana-a-ascensao-de-uma-lenda": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "rate-it-x": {
 "d": "2026-12-09",
@@ -9182,7 +7952,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "ready-or-not-2-o-ritual": {
 "d": "2026-12-09",
@@ -9212,7 +7983,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "reflexo-num-diamante-morto": {
 "d": "2026-12-09",
@@ -9233,34 +8005,13 @@
 "y": "2026"
 },
 "remake": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1329909,
-"o": "Remake",
+"p": "/zcN0Sv43IKkp5jrr0kNgqSkkpOk.jpg",
+"pt": "Remake",
+"s": "ok",
 "t": "Remake",
 "y": "2026"
-},
-{
-"id": 176575,
-"o": "Remake",
-"t": "Remake - Revivendo a História",
-"y": "2006"
-},
-{
-"id": 367012,
-"o": "Remake",
-"t": "Remake",
-"y": "2003"
-},
-{
-"id": 292230,
-"o": "Remake",
-"t": "Remake",
-"y": "2014"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "reminders-of-him": {
 "d": "2026-12-09",
@@ -9290,34 +8041,13 @@
 "y": "2026"
 },
 "resurrection": {
-"c": [
-{
-"id": 10359,
-"o": "Resurrection",
-"t": "O Predador da Noite",
-"y": "1999"
-},
-{
-"id": 872497,
-"o": "Resurrection",
-"t": "Resurrection",
-"y": "2022"
-},
-{
-"id": 98864,
-"o": "Resurrection",
-"t": "Resurrection",
-"y": "1980"
-},
-{
-"id": 811114,
-"o": "Resurrection",
-"t": "Resurrection",
-"y": "2021"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1479767,
+"p": "/ws2fq3ek0qRPHfoZ00VRBv3fwNx.jpg",
+"pt": "Resurrection",
+"s": "ok",
+"t": "Resurrection",
+"y": "2026"
 },
 "return-to-silent-hill": {
 "d": "2026-12-09",
@@ -9329,34 +8059,13 @@
 "y": "2026"
 },
 "reunion": {
-"c": [
-{
-"id": 869597,
-"o": "Reunion",
-"t": "Reunion",
-"y": "2024"
-},
-{
-"id": 73931,
-"o": "Reunion",
-"t": "Reunion",
-"y": "1989"
-},
-{
-"id": 719033,
-"o": "Reunion",
-"t": "Reunion",
-"y": "2020"
-},
-{
-"id": 1365168,
-"o": "Reunion",
+"d": "2026-12-09",
+"id": 1415990,
+"p": "/tTfc8ZcZy0LkYQo9mUEGWbUlTYd.jpg",
+"pt": "Reunion",
+"s": "ok",
 "t": "Reunion",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "revolutionary-america": {
 "d": "2026-12-09",
@@ -9377,37 +8086,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "ricky": {
-"c": [
-{
-"id": 22136,
-"o": "Ricky",
-"t": "Ricky",
-"y": "2009"
-},
-{
+"d": "2026-12-09",
 "id": 1400736,
-"o": "Ricky",
+"p": "/2BMUYOPjWq7q5CXlWTK5gqDrLxG.jpg",
+"pt": "Ricky",
+"s": "ok",
 "t": "Ricky",
 "y": "2025"
-},
-{
-"id": 1781356,
-"o": "Ricky",
-"t": "Ricky",
-"y": "1996"
-},
-{
-"id": 1063339,
-"o": "Ricky",
-"t": "Ricky",
-"y": "2023"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "riefenstahl": {
 "c": [
@@ -9419,7 +8108,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "rocco-e-seus-irmaos": {
 "c": [
@@ -9431,7 +8121,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "rolling-loud-the-movie": {
 "d": "2026-12-09",
@@ -9452,7 +8143,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "romaria": {
 "d": "2026-12-09",
@@ -9520,31 +8212,17 @@
 "rza-s-one-spoon-of-chocolate": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "saccharine": {
-"c": [
-{
-"id": 1363387,
-"o": "Saccharine",
-"t": "Insaciável",
-"y": "2026"
-},
-{
-"id": 1815159,
-"o": "Saccharine",
-"t": "Saccharine",
-"y": "2026"
-},
-{
-"id": 972607,
-"o": "Saccharine",
-"t": "Saccharine",
-"y": "2022"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1363387,
+"p": "/wmkNbZ3KqGBsT9XP07PMoLHeOBa.jpg",
+"pt": "Insaciável",
+"s": "ok",
+"t": "Saccharine",
+"y": "2026"
 },
 "sacrificio": {
 "d": "2026-12-09",
@@ -9601,46 +8279,22 @@
 "y": "2026"
 },
 "scare-out": {
-"c": [
-{
-"id": 1447971,
-"o": "惊蛰无声",
-"t": "惊蛰无声",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1447971,
+"p": "/3cRjraNbOGGq3ewc40UOkXKIvV0.jpg",
+"pt": "惊蛰无声",
+"s": "ok",
+"t": "Scare Out",
+"y": "2026"
 },
 "scared-to-death": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1299357,
-"o": "Scared to Death",
+"p": "/ftuEpSaujftvfRFFFP6rQdWWVdo.jpg",
+"pt": "Scared to Death",
+"s": "ok",
 "t": "Scared to Death",
 "y": "2026"
-},
-{
-"id": 23622,
-"o": "Scared to Death",
-"t": "Scared to Death",
-"y": "1947"
-},
-{
-"id": 97942,
-"o": "Scared to Death",
-"t": "Scared to Death",
-"y": "1980"
-},
-{
-"id": 727111,
-"o": "Scared to Death",
-"t": "Scared to Death",
-"y": "2015"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "scarlet": {
 "d": "2026-12-09",
@@ -9679,64 +8333,22 @@
 "y": "2025"
 },
 "seclusion": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1110121,
-"o": "Seclusion",
+"p": "/3gS89TiAXIve1ScL44HeqYDoIRn.jpg",
+"pt": "Seclusion",
+"s": "ok",
 "t": "Seclusion",
 "y": "2025"
-},
-{
-"id": 369637,
-"o": "Seclusion",
-"t": "Seclusion",
-"y": "2015"
-},
-{
-"id": 243828,
-"o": "Seclusion",
-"t": "Seclusion",
-"y": "2006"
-},
-{
-"id": 1587522,
-"o": "Seclusion",
-"t": "Seclusion",
-"y": "2023"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "seeds": {
-"c": [
-{
-"id": 1005860,
-"o": "Seeds",
-"t": "Seeds",
-"y": "2024"
-},
-{
-"id": 88361,
-"o": "Seeds",
-"t": "Seeds",
-"y": "1968"
-},
-{
+"d": "2026-12-09",
 "id": 1400783,
-"o": "Seeds",
+"p": "/6H0TJFuihYtXeXc5WhrT5kyVtnv.jpg",
+"pt": "Seeds",
+"s": "ok",
 "t": "Seeds",
 "y": "2025"
-},
-{
-"id": 507498,
-"o": "Seeds",
-"t": "Seeds",
-"y": "2018"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "sem-alternativa": {
 "d": "2026-12-09",
@@ -9766,22 +8378,13 @@
 "y": "2026"
 },
 "sentimental-value": {
-"c": [
-{
-"id": 1105422,
-"o": "Sentimental Value",
-"t": "Sentimental Value",
-"y": "2023"
-},
-{
+"d": "2026-12-09",
 "id": 1697369,
-"o": "Sentimental Value",
+"p": "/9lKnSnTFCj8TVWPi5ENNgS6qrbq.jpg",
+"pt": "Sentimental Value",
+"s": "ok",
 "t": "Sentimental Value",
 "y": "2026"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "sentimento": {
 "d": "2026-12-09",
@@ -9802,16 +8405,13 @@
 "y": "2026"
 },
 "sheep-in-the-box": {
-"c": [
-{
-"id": 1553969,
-"o": "箱の中の羊",
-"t": "箱の中の羊",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1553969,
+"p": "/aUeOpkCfGJHgQYFy89vTb0OvgWF.jpg",
+"pt": "箱の中の羊",
+"s": "ok",
+"t": "Sheep in the Box",
+"y": "2026"
 },
 "shelby-oaks": {
 "d": "2026-12-09",
@@ -9853,7 +8453,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "shining": {
 "c": [
@@ -9865,7 +8466,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "shrek": {
 "d": "2026-12-09",
@@ -9994,7 +8596,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "solo-mio": {
 "d": "2026-12-09",
@@ -10051,58 +8654,31 @@
 "y": "2026"
 },
 "souleymane-s-story": {
-"c": [
-{
-"id": 1158996,
-"o": "L'Histoire de Souleymane",
-"t": "A História de Souleymane",
-"y": "2024"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1158996,
+"p": "/uTFRJuRzEkhnE87r2Px74GTJPgK.jpg",
+"pt": "A História de Souleymane",
+"s": "ok",
+"t": "L'Histoire de Souleymane",
+"y": "2024"
 },
 "sound-of-falling": {
-"c": [
-{
-"id": 1070498,
-"o": "The Sound of Things Falling",
-"t": "The Sound of Things Falling",
-"y": ""
-},
-{
+"d": "2026-12-09",
 "id": 1221061,
-"o": "In die Sonne schauen",
-"t": "Olhar o Sol",
+"p": "/g3HT9OV4Sra66Vm8CBFyuTFIktT.jpg",
+"pt": "Olhar o Sol",
+"s": "ok",
+"t": "In die Sonne schauen",
 "y": "2025"
 },
-{
-"id": 583447,
-"o": "墜落的聲音",
-"t": "墜落的聲音",
-"y": "2019"
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "spa-weekend": {
-"c": [
-{
-"id": 1341138,
-"o": "Spa Weekend",
-"t": "Escapadelas",
-"y": "2026"
-},
-{
-"id": 609433,
-"o": "Spa Weekend",
-"t": "Spa Weekend",
-"y": "2019"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1341138,
+"p": "/ddQ5ImCfaZ6tR8JwXbn3igDiEn3.jpg",
+"pt": "Escapadelas",
+"s": "ok",
+"t": "Spa Weekend",
+"y": "2026"
 },
 "spider-man-bnd": {
 "d": "2026-12-09",
@@ -10150,7 +8726,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "stand-by-me": {
 "c": [
@@ -10180,7 +8757,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "standout-the-ben-kjar-story": {
 "d": "2026-12-09",
@@ -10291,16 +8869,13 @@
 "y": "2024"
 },
 "tad-and-the-magic-lamp": {
-"c": [
-{
-"id": 1187326,
-"o": "Tadeo Jones y La Lámpara Maravillosa",
-"t": "Tad e a Lanterna Mágica",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1187326,
+"p": "/A0Zv41dEWpoZNV1eXMhZF16uSN2.jpg",
+"pt": "Tad e a Lanterna Mágica",
+"s": "ok",
+"t": "Tadeo Jones y La Lámpara Maravillosa",
+"y": "2026"
 },
 "tad-e-a-lanterna-magica": {
 "d": "2026-12-09",
@@ -10321,16 +8896,13 @@
 "y": "2025"
 },
 "tazza-the-song-of-beelzebub": {
-"c": [
-{
-"id": 1394740,
-"o": "타짜: 벨제붑의 노래",
-"t": "타짜: 벨제붑의 노래",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1394740,
+"p": "/ueigb5zra1tj6FTK9yhh2P33P9B.jpg",
+"pt": "타짜: 벨제붑의 노래",
+"s": "ok",
+"t": "Tazza: The Song of Beelzebub",
+"y": "2026"
 },
 "teenage-mutant-ninja-turtles-ii-the-secret-of-the-ooze": {
 "d": "2026-12-09",
@@ -10369,7 +8941,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "terminator-2-judgment-day": {
 "d": "2026-12-09",
@@ -10390,28 +8963,13 @@
 "y": "2026"
 },
 "terrestrial": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1479481,
-"o": "Terrestrial",
+"p": "/sHkkXROc8IVZ9vrVE4SWi6faQ8p.jpg",
+"pt": "Terrestrial",
+"s": "ok",
 "t": "Terrestrial",
 "y": "2026"
-},
-{
-"id": 1646142,
-"o": "Terrestrial",
-"t": "Terrestrial",
-"y": "2024"
-},
-{
-"id": 363880,
-"o": "Terrestrial",
-"t": "Terrestrial",
-"y": "2015"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "terror-na-auto-estrada": {
 "d": "2026-12-09",
@@ -10447,25 +9005,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "that-time-i-got-reincarnated-as-a-slime-the-movie-tears-of-the-azure-sea": {
-"c": [
-{
-"id": 876792,
-"o": "劇場版 転生したらスライムだった件 紅蓮の絆編",
-"t": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
-"y": "2022"
-},
-{
-"id": 1363974,
-"o": "劇場版 転生したらスライムだった件 蒼海の涙編",
-"t": "That Time I Got Reincarnated as a Slime O Filme: Lágrimas do Mar Azul-Celeste",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1363974,
+"p": "/cmYFNjvmWYwwwpcNdcyLE87LzoF.jpg",
+"pt": "That Time I Got Reincarnated as a Slime O Filme: Lágrimas do Mar Azul-Celeste",
+"s": "ok",
+"t": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+"y": "2026"
 },
 "the-ai-doc-or-how-i-became-an-apocaloptimist": {
 "d": "2026-12-09",
@@ -10495,16 +9045,13 @@
 "y": "2025"
 },
 "the-blue-trail": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1172265,
-"o": "O Último Azul",
+"p": "/4LV2kTS54D7v1da2ooQ8knhptLh.jpg",
+"pt": "O Último Azul",
+"s": "ok",
 "t": "O Último Azul",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-breadwinner": {
 "d": "2026-12-09",
@@ -10543,22 +9090,13 @@
 "y": "2026"
 },
 "the-choral": {
-"c": [
-{
-"id": 1262815,
-"o": "The Choral",
-"t": "The Choral",
-"y": "2025"
-},
-{
-"id": 1737059,
-"o": "The Choral",
-"t": "The Choral",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1262815,
+"p": "/7yzSUCZ3nFwQc3NQWVDLCqVQuMb.jpg",
+"pt": "The Choral",
+"s": "ok",
+"t": "The Choral",
+"y": "2025"
 },
 "the-christophers": {
 "d": "2026-12-09",
@@ -10579,28 +9117,13 @@
 "y": "2025"
 },
 "the-currents": {
-"c": [
-{
-"id": 282631,
-"o": "명량",
-"t": "The Admiral: Roaring Currents",
-"y": "2014"
-},
-{
-"id": 1387019,
-"o": "Under the Currents",
-"t": "Under the Currents",
-"y": "2024"
-},
-{
-"id": 1031084,
-"o": "Las corrientes",
-"t": "As Correntes",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1031084,
+"p": "/bLkEhV7GumbnJtj5bzTOELnzzVF.jpg",
+"pt": "As Correntes",
+"s": "ok",
+"t": "Las corrientes",
+"y": "2025"
 },
 "the-cycle-of-love": {
 "d": "2026-12-09",
@@ -10621,58 +9144,22 @@
 "y": "2026"
 },
 "the-deputy": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1291366,
-"o": "The Deputy",
+"p": "/qL654LNOfBu49e12jnnQIv6mny.jpg",
+"pt": "The Deputy",
+"s": "ok",
 "t": "The Deputy",
 "y": "2026"
 },
-{
-"id": 438169,
-"o": "The Deputy",
-"t": "The Deputy",
-"y": "2004"
-},
-{
-"id": 1122782,
-"o": "The Deputy",
-"t": "The Deputy",
-"y": "2017"
-},
-{
-"id": 228765,
-"o": "The Deputy",
-"t": "The Deputy",
-"y": "1926"
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "the-devil-queen": {
-"c": [
-{
-"id": 84584,
-"o": "Anthar l'invincibile",
-"t": "Anthar l'invincibile",
-"y": "1964"
-},
-{
-"id": 357817,
-"o": "The Devil's Pet",
-"t": "The Devil's Pet",
-"y": "1994"
-},
-{
+"d": "2026-12-09",
 "id": 259881,
-"o": "A Rainha Diaba",
+"p": "/nc4FPsnMQE66sA53RU24GtcsLmy.jpg",
+"pt": "A Rainha Diaba",
+"s": "ok",
 "t": "A Rainha Diaba",
 "y": "1974"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-devils": {
 "c": [
@@ -10690,7 +9177,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-dog-stars": {
 "d": "2026-12-09",
@@ -10729,7 +9217,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-end-of-oak-street": {
 "d": "2026-12-09",
@@ -10750,7 +9239,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-fast-and-the-furious": {
 "c": [
@@ -10768,37 +9258,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-fix": {
-"c": [
-{
-"id": 1228834,
-"o": "The Fix",
-"t": "Operação Teerão",
-"y": "2026"
-},
-{
-"id": 931940,
-"o": "The Fix",
-"t": "The Fix",
-"y": "2024"
-},
-{
-"id": 471905,
-"o": "The Fix",
-"t": "The Fix",
-"y": "2015"
-},
-{
-"id": 215517,
-"o": "The Fix",
-"t": "The Fix",
-"y": "1997"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1228834,
+"p": "/a1j5writymMPFPyOhBT7s1xX6v6.jpg",
+"pt": "Operação Teerão",
+"s": "ok",
+"t": "The Fix",
+"y": "2026"
 },
 "the-floaters": {
 "d": "2026-12-09",
@@ -10828,46 +9298,22 @@
 "y": "2026"
 },
 "the-gallerist": {
-"c": [
-{
-"id": 1379537,
-"o": "The Gallerist",
-"t": "A Galerista",
-"y": "2026"
-},
-{
-"id": 1021185,
-"o": "The Gallerist",
-"t": "The Gallerist",
-"y": "2021"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1379537,
+"p": "/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg",
+"pt": "A Galerista",
+"s": "ok",
+"t": "The Gallerist",
+"y": "2026"
 },
 "the-great-experiment": {
-"c": [
-{
-"id": 1139394,
-"o": "The Great Experiment",
-"t": "The Great Experiment",
-"y": "1915"
-},
-{
+"d": "2026-12-09",
 "id": 1620936,
-"o": "The Great Experiment",
+"p": "/vuSCWVIJgdrDEA4E615uvFnForP.jpg",
+"pt": "The Great Experiment",
+"s": "ok",
 "t": "The Great Experiment",
 "y": "2026"
-},
-{
-"id": 174249,
-"o": "The Great Experiment",
-"t": "The Great Experiment",
-"y": "1934"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-history-of-concrete": {
 "d": "2026-12-09",
@@ -10879,34 +9325,13 @@
 "y": "2026"
 },
 "the-hole": {
-"c": [
-{
-"id": 45650,
-"o": "The Hole",
-"t": "O Buraco",
-"y": "2009"
-},
-{
-"id": 467,
-"o": "The Hole",
-"t": "O Buraco do Medo",
-"y": "2001"
-},
-{
-"id": 1380833,
-"o": "The Hole",
-"t": "The Hole",
-"y": "2027"
-},
-{
-"id": 234523,
-"o": "The Hole",
-"t": "The Hole",
-"y": "1962"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1662491,
+"p": "/m7uq3MXRH1iVOAOjouDrHRi4B6s.jpg",
+"pt": "The Hole",
+"s": "ok",
+"t": "The Hole",
+"y": "2026"
 },
 "the-housemaid": {
 "d": "2026-12-09",
@@ -10945,34 +9370,22 @@
 "y": "2026"
 },
 "the-irregular-at-magic-high-school-the-movie-yotsuba-succession-arc": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1310387,
-"o": "魔法科高校の劣等生 四葉継承編",
-"t": "魔法科高校の劣等生 四葉継承編",
+"p": "/gQOebdabicgw4NsAtjGIS92ahE9.jpg",
+"pt": "魔法科高校の劣等生 四葉継承編",
+"s": "ok",
+"t": "The Irregular at Magic High School THE MOVIE - Yotsuba Succession Arc -",
 "y": "2026"
 },
-{
-"id": 431821,
-"o": "劇場版 魔法科高校の劣等生 星を呼ぶ少女",
-"t": "Gekijouban Mahouka Koukou no Rettousei - Hoshi o Yobu Shoujo",
-"y": "2017"
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "the-kidnapping-of-arabella": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1339666,
-"o": "Il rapimento di Arabella",
+"p": "/j0PfQapntNGYi4x0TvpNTJHTBSd.jpg",
+"pt": "Il rapimento di Arabella",
+"s": "ok",
 "t": "Il rapimento di Arabella",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-killer": {
 "c": [
@@ -10996,55 +9409,35 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-king-s-warden": {
-"c": [
-{
-"id": 1321179,
-"o": "왕과 사는 남자",
-"t": "왕과 사는 남자",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1321179,
+"p": "/kkJB3SeUJp7Y0IXXLkv5QZHJGkH.jpg",
+"pt": "왕과 사는 남자",
+"s": "ok",
+"t": "The King's Warden",
+"y": "2026"
 },
 "the-last-blossom": {
-"c": [
-{
-"id": 1294972,
-"o": "ホウセンカ",
-"t": "ホウセンカ",
-"y": "2025"
-},
-{
-"id": 276170,
-"o": "세상에서 가장 아름다운 이별",
-"t": "세상에서 가장 아름다운 이별",
-"y": "2011"
-},
-{
-"id": 1073792,
-"o": "La Última Flor Del Cerezo",
-"t": "La Última Flor Del Cerezo",
-"y": "2022"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1294972,
+"p": "/fZsog59guqRZ4Q2DqKCiLDLuyjz.jpg",
+"pt": "ホウセンカ",
+"s": "ok",
+"t": "The Last Blossom",
+"y": "2025"
 },
 "the-last-one-for-the-road": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1462322,
-"o": "Le città di pianura",
+"p": "/oxKw1UkPojpYoreMkjqCqjZ1dyG.jpg",
+"pt": "Le città di pianura",
+"s": "ok",
 "t": "Le città di pianura",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-last-picture-shows": {
 "d": "2026-12-09",
@@ -11056,22 +9449,13 @@
 "y": "2026"
 },
 "the-librarians": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1400379,
-"o": "The Librarians",
+"p": "/y3Mu9meJ5Uu1I6laCr3eG9b4Hl3.jpg",
+"pt": "The Librarians",
+"s": "ok",
 "t": "The Librarians",
 "y": "2025"
-},
-{
-"id": 146608,
-"o": "The Librarians",
-"t": "The Librarians",
-"y": "2004"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-loneliest-man-in-town": {
 "d": "2026-12-09",
@@ -11137,28 +9521,13 @@
 "y": "2025"
 },
 "the-marching-band": {
-"c": [
-{
-"id": 1749828,
-"o": "The Waller High School Marching Band: Metallicized | 2022 Season Multicam",
-"t": "The Waller High School Marching Band: Metallicized | 2022 Season Multicam",
-"y": "2022"
-},
-{
-"id": 992763,
-"o": "Musiko 2019 - The Grandest Marching Band Parade and Show Competition",
-"t": "Musiko 2019 - The Grandest Marching Band Parade and Show Competition",
-"y": "2019"
-},
-{
-"id": 1000866,
-"o": "En fanfare",
-"t": "Siga a Banda!",
-"y": "2024"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1000866,
+"p": "/bC0lsJDri1uQ6RG1lPKiQ4olMiE.jpg",
+"pt": "Siga a Banda!",
+"s": "ok",
+"t": "En fanfare",
+"y": "2024"
 },
 "the-master-o-mentor": {
 "d": "2026-12-09",
@@ -11170,39 +9539,19 @@
 "y": "2012"
 },
 "the-moment": {
-"c": [
-{
-"id": 1422562,
-"o": "The Moment",
-"t": "The Moment",
-"y": "2026"
-},
-{
-"id": 1630468,
-"o": "The Moment",
-"t": "The Moment",
-"y": "2026"
-},
-{
-"id": 174376,
-"o": "The Moment",
-"t": "The Moment",
-"y": "2013"
-},
-{
-"id": 1626468,
-"o": "The Moment",
-"t": "The Moment",
-"y": "2013"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1422562,
+"p": "/hEf7wxNGj3LZtG5OyplURHHWfxq.jpg",
+"pt": "The Moment",
+"s": "ok",
+"t": "The Moment",
+"y": "2026"
 },
 "the-moment-por-charli-xcx": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "the-money-maker-o-falsificador": {
 "c": [
@@ -11214,25 +9563,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-mongoose": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1294189,
-"o": "The Mongoose",
+"p": "/xznCtgX7opWfLKv6G1HF187hs1f.jpg",
+"pt": "The Mongoose",
+"s": "ok",
 "t": "The Mongoose",
 "y": "2026"
-},
-{
-"id": 1565305,
-"o": "The Mongoose",
-"t": "The Mongoose",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-mortuary-assistant": {
 "d": "2026-12-09",
@@ -11310,7 +9651,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-odyssey": {
 "d": "2026-12-09",
@@ -11340,16 +9682,13 @@
 "y": "2026"
 },
 "the-panda-adventure": {
-"c": [
-{
-"id": 1644945,
-"o": "熊猫奇遇记",
-"t": "熊猫奇遇记",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1644945,
+"p": "/sRtqBdHlZP2oIwZXLvQkVgDPUhD.jpg",
+"pt": "熊猫奇遇记",
+"s": "ok",
+"t": "The Panda Adventure",
+"y": "2026"
 },
 "the-paradise": {
 "c": [
@@ -11373,7 +9712,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-passion-of-the-christ": {
 "d": "2026-12-09",
@@ -11385,64 +9725,22 @@
 "y": "2004"
 },
 "the-piano": {
-"c": [
-{
-"id": 713,
-"o": "The Piano",
-"t": "O Piano",
-"y": "1993"
-},
-{
-"id": 555966,
-"o": "The Piano",
-"t": "The Piano",
-"y": "1971"
-},
-{
+"d": "2026-12-09",
 "id": 1484065,
-"o": "The Piano",
+"p": "/8AXlbK2iTbgGIvbp8FBxVwj4VO.jpg",
+"pt": "The Piano",
+"s": "ok",
 "t": "The Piano",
 "y": "2025"
-},
-{
-"id": 277160,
-"o": "The Piano",
-"t": "The Piano",
-"y": "2007"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-plague": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1370814,
-"o": "The Plague",
+"p": "/6JVYncJgP85QjDVwtlPoUhd42fB.jpg",
+"pt": "The Plague",
+"s": "ok",
 "t": "The Plague",
 "y": "2025"
-},
-{
-"id": 15420,
-"o": "The Plague",
-"t": "A Praga",
-"y": "2006"
-},
-{
-"id": 424662,
-"o": "The Plague",
-"t": "The Plague",
-"y": "2005"
-},
-{
-"id": 783839,
-"o": "The Plague",
-"t": "The Plague",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-pout-pout-fish": {
 "d": "2026-12-09",
@@ -11481,7 +9779,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-revenant": {
 "c": [
@@ -11505,7 +9804,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-rivals-of-amziah-king": {
 "d": "2026-12-09",
@@ -11517,46 +9817,22 @@
 "y": "2026"
 },
 "the-samurai-and-the-prisoner": {
-"c": [
-{
-"id": 1620313,
-"o": "黒牢城",
-"t": "O Samurai e o Prisioneiro",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1620313,
+"p": "/xcGs8iSlSHNCd6YhGs1Iwgv5OI5.jpg",
+"pt": "O Samurai e o Prisioneiro",
+"s": "ok",
+"t": "The Samurai and the Prisoner",
+"y": "2026"
 },
 "the-scout": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1403519,
-"o": "The Scout",
+"p": "/6cKjHu5Jog6wb65leue376lgSqY.jpg",
+"pt": "The Scout",
+"s": "ok",
 "t": "The Scout",
 "y": "2026"
-},
-{
-"id": 35233,
-"o": "The Scout",
-"t": "The Scout",
-"y": "1994"
-},
-{
-"id": 888212,
-"o": "The Scout",
-"t": "The Scout",
-"y": "2022"
-},
-{
-"id": 145616,
-"o": "The Scout",
-"t": "The Scout",
-"y": "2013"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-secret-agent": {
 "c": [
@@ -11586,7 +9862,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-secret-world-of-arrietty": {
 "c": [
@@ -11598,19 +9875,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-seduction-of-mimi": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 56153,
-"o": "Mimì metallurgico ferito nell'onore",
+"p": "/AaJteGPVfoMYwzHouZn0RrBBq2s.jpg",
+"pt": "Mimì metallurgico ferito nell'onore",
+"s": "ok",
 "t": "Mimì metallurgico ferito nell'onore",
 "y": "1972"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-sheep-detectives": {
 "d": "2026-12-09",
@@ -11640,58 +9915,22 @@
 "y": "2025"
 },
 "the-story-of-everything": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1650789,
-"o": "The Story of Everything",
+"p": "/vajGff87GT6JfCi45K4bPquLbom.jpg",
+"pt": "The Story of Everything",
+"s": "ok",
 "t": "The Story of Everything",
 "y": "2026"
 },
-{
-"id": 507443,
-"o": "The Story of Everything",
-"t": "The Story of Everything",
-"y": ""
-},
-{
-"id": 1053060,
-"o": "The Story of Everything",
-"t": "The Story of Everything",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "the-stranger": {
-"c": [
-{
-"id": 848791,
-"o": "The Stranger",
-"t": "The Stranger",
-"y": "2022"
-},
-{
-"id": 20246,
-"o": "The Stranger",
-"t": "O Estrangeiro",
-"y": "1946"
-},
-{
-"id": 38166,
-"o": "The Stranger",
-"t": "O Vingador",
-"y": "2010"
-},
-{
-"id": 56451,
-"o": "The Stranger",
-"t": "The Stranger",
-"y": "1995"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1581988,
+"p": "",
+"pt": "The Stranger",
+"s": "ok",
+"t": "The Stranger",
+"y": "2025"
 },
 "the-strangers-chapter-3": {
 "d": "2026-12-09",
@@ -11721,34 +9960,13 @@
 "y": "2025"
 },
 "the-sun-never-sets": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1490214,
-"o": "The Sun Never Sets",
+"p": "/hpzzGHyVN4nE0GzqoAu12ko6ER3.jpg",
+"pt": "The Sun Never Sets",
+"s": "ok",
 "t": "The Sun Never Sets",
 "y": "2026"
-},
-{
-"id": 235042,
-"o": "The Sun Never Sets",
-"t": "The Sun Never Sets",
-"y": "1939"
-},
-{
-"id": 1391612,
-"o": "The Sun Never Sets",
-"t": "The Sun Never Sets",
-"y": "2024"
-},
-{
-"id": 1058033,
-"o": "The Sun Never Sets",
-"t": "The Sun Never Sets",
-"y": "2012"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "the-testament-of-ann-lee": {
 "d": "2026-12-09",
@@ -11775,7 +9993,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "the-transformers-the-movie": {
 "d": "2026-12-09",
@@ -11796,88 +10015,40 @@
 "y": "2017"
 },
 "the-uprising": {
-"c": [
-{
-"id": 977942,
-"o": "The Uprising",
-"t": "A Revolta",
-"y": "2026"
-},
-{
-"id": 24630,
-"o": "The Uprising",
-"t": "The Uprising",
-"y": "2008"
-},
-{
-"id": 255556,
-"o": "The Uprising",
-"t": "The Uprising",
-"y": "2013"
-},
-{
-"id": 458422,
-"o": "The Uprising",
-"t": "The Uprising",
-"y": "2012"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 977942,
+"p": "/lPVbuSEkLdq9TO9bISWTk1saM4E.jpg",
+"pt": "A Revolta",
+"s": "ok",
+"t": "The Uprising",
+"y": "2026"
 },
 "the-voice-of-hind-rajab": {
-"c": [
-{
-"id": 1480382,
-"o": "صوت هند رجب",
-"t": "A Voz de Hind Rajab",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1480382,
+"p": "/s79PkUkRl601v4dVU38Sp1BeKbi.jpg",
+"pt": "A Voz de Hind Rajab",
+"s": "ok",
+"t": "The Voice of Hind Rajab",
+"y": "2025"
 },
 "the-weight": {
-"c": [
-{
-"id": 1433583,
-"o": "The Weight",
-"t": "A Peso de Ouro",
-"y": "2026"
-},
-{
-"id": 505413,
-"o": "The Weight",
-"t": "The Weight",
-"y": "2017"
-},
-{
-"id": 1381201,
-"o": "The Weight",
-"t": "The Weight",
-"y": ""
-},
-{
-"id": 1780869,
-"o": "The Weight",
-"t": "The Weight",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1433583,
+"p": "/ruFMBq3r5MhdDoYDcGAqy795Rw2.jpg",
+"pt": "A Peso de Ouro",
+"s": "ok",
+"t": "The Weight",
+"y": "2026"
 },
 "the-wizard-of-the-kremlin": {
-"c": [
-{
-"id": 1291659,
-"o": "Le Mage du Kremlin",
-"t": "O Mago do Kremlin",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1291659,
+"p": "/rZdkJ7byleiR2RtUWl69REH2RH9.jpg",
+"pt": "O Mago do Kremlin",
+"s": "ok",
+"t": "Le Mage du Kremlin",
+"y": "2026"
 },
 "the-work-in-progress": {
 "d": "2026-12-09",
@@ -11916,34 +10087,13 @@
 "y": "2026"
 },
 "this-is-not-a-test": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1428990,
-"o": "This Is Not a Test",
+"p": "/9ps2jm2lacM2l2AHzSw2EUOoSON.jpg",
+"pt": "This Is Not a Test",
+"s": "ok",
 "t": "This Is Not a Test",
 "y": "2026"
-},
-{
-"id": 32906,
-"o": "This Is Not a Test",
-"t": "This Is Not a Test",
-"y": "2009"
-},
-{
-"id": 109757,
-"o": "This Is Not a Test",
-"t": "This Is Not a Test",
-"y": "1962"
-},
-{
-"id": 730532,
-"o": "This is not a test",
-"t": "This is not a test",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "threeasfour-full-circle": {
 "d": "2026-12-09",
@@ -11973,19 +10123,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "tom-and-jerry-forbidden-compass": {
-"c": [
-{
-"id": 1497970,
-"o": "猫和老鼠：星盘奇缘",
-"t": "Tom e Jerry - A Bússola Perdida",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1497970,
+"p": "/237KcWBczlU4X06cSJ9Z6avcmnR.jpg",
+"pt": "Tom e Jerry - A Bússola Perdida",
+"s": "ok",
+"t": "Tom and Jerry: Forbidden Compass",
+"y": "2025"
 },
 "tom-e-jerry-a-bussola-perdida": {
 "d": "2026-12-09",
@@ -12021,7 +10169,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "top-gun-ases-indomaveis": {
 "d": "2026-12-09",
@@ -12051,58 +10200,22 @@
 "y": "2025"
 },
 "tow": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1244517,
-"o": "Tow",
+"p": "/nrULF6tc5ky5K5aLlNkxph8DVcB.jpg",
+"pt": "Tow",
+"s": "ok",
 "t": "Tow",
 "y": "2026"
 },
-{
-"id": 982467,
-"o": "Tow",
-"t": "Tow",
-"y": "2022"
-},
-{
-"id": 1610009,
-"o": "Tow",
-"t": "Tow",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
-},
 "toxic": {
-"c": [
-{
-"id": 13902,
-"o": "Toxic",
-"t": "Toxic",
-"y": "2008"
-},
-{
-"id": 1684833,
-"o": "Toxic",
-"t": "Toxic",
-"y": ""
-},
-{
-"id": 757677,
-"o": "Toxic",
-"t": "Toxic",
-"y": "2020"
-},
-{
-"id": 1717186,
-"o": "Toxic",
-"t": "Toxic",
-"y": ""
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1389620,
+"p": "/i9bCjlvIFqVWvuHIRNiTvZfkpfT.jpg",
+"pt": "Toxic",
+"s": "ok",
+"t": "Toxic",
+"y": "2025"
 },
 "toy-story-5": {
 "d": "2026-12-09",
@@ -12123,16 +10236,13 @@
 "y": "2026"
 },
 "traces-of-justice": {
-"c": [
-{
-"id": 1439171,
-"o": "神探之痕迹",
-"t": "神探之痕迹",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1439171,
+"p": "/jfDFyAb9DW6QczgNeieSzPOz1cT.jpg",
+"pt": "神探之痕迹",
+"s": "ok",
+"t": "Traces of Justice",
+"y": "2026"
 },
 "train-to-busan": {
 "d": "2026-12-09",
@@ -12171,7 +10281,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "truly-naked": {
 "d": "2026-12-09",
@@ -12237,43 +10348,26 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "two-pianos": {
-"c": [
-{
-"id": 818410,
-"o": "2 Pianos, 4 Hands",
-"t": "2 Pianos, 4 Hands",
-"y": "2021"
-},
-{
-"id": 905107,
-"o": "Glass - Double Concerto for Two Pianos",
-"t": "Glass - Double Concerto for Two Pianos",
-"y": "2016"
-},
-{
-"id": 959370,
-"o": "20th Century Music For Two Pianos: Gershwin - Stravinsky - Ives",
-"t": "20th Century Music For Two Pianos: Gershwin - Stravinsky - Ives",
-"y": "2000"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1331349,
+"p": "/cdLe3CLD3Q4uJXkDsjzJSd6CYSj.jpg",
+"pt": "Deux Pianos",
+"s": "ok",
+"t": "Deux Pianos",
+"y": "2025"
 },
 "two-prosecutors": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1257406,
-"o": "Deux procureurs",
+"p": "/2RnG8jrSpRYEoVpPZuY0eekcfA6.jpg",
+"pt": "Deux procureurs",
+"s": "ok",
 "t": "Deux procureurs",
 "y": "2025"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "ueck": {
 "d": "2026-12-09",
@@ -12324,12 +10418,14 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "um-toque-familiar": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "uma-mae-e-o-seu-filho": {
 "d": "2026-12-09",
@@ -12362,7 +10458,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "uma-mulher-sob-influencia": {
 "c": [
@@ -12374,7 +10471,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "uma-musume-pretty-derby-beginning-of-a-new-era": {
 "c": [
@@ -12386,7 +10484,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "uma-outra-mae": {
 "d": "2026-12-09",
@@ -12398,34 +10497,13 @@
 "y": "2026"
 },
 "underland": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1465717,
-"o": "Underland",
+"p": "/5vUYv6b4NWggG6stIJFRz3AmUCP.jpg",
+"pt": "Underland",
+"s": "ok",
 "t": "Underland",
 "y": "2026"
-},
-{
-"id": 572681,
-"o": "Underland",
-"t": "Underland",
-"y": "2018"
-},
-{
-"id": 1630587,
-"o": "Underland",
-"t": "Underland",
-"y": "2025"
-},
-{
-"id": 1466317,
-"o": "Underland",
-"t": "Underland",
-"y": ""
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "undertone": {
 "d": "2026-12-09",
@@ -12437,52 +10515,22 @@
 "y": "2026"
 },
 "unidentified": {
-"c": [
-{
-"id": 1647337,
-"o": "Unidentified",
-"t": "Unidentified",
-"y": ""
-},
-{
-"id": 37505,
-"o": "Unidentified",
-"t": "Unidentified",
-"y": "2006"
-},
-{
-"id": 243520,
-"o": "Unidentified",
-"t": "Unidentified",
-"y": "2013"
-},
-{
-"id": 745560,
-"o": "Unidentified",
-"t": "Unidentified",
-"y": "2013"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1531394,
+"p": "/rJymUF8emnplzxISPbNEAQerHzF.jpg",
+"pt": "unidentified",
+"s": "ok",
+"t": "unidentified",
+"y": "2025"
 },
 "union-county": {
-"c": [
-{
+"d": "2026-12-09",
 "id": 1482938,
-"o": "Union County",
+"p": "/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg",
+"pt": "Union County",
+"s": "ok",
 "t": "Union County",
 "y": "2026"
-},
-{
-"id": 663902,
-"o": "Union County",
-"t": "Union County",
-"y": "2020"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "v": {
 "d": "2026-12-09",
@@ -12530,16 +10578,13 @@
 "y": "1960"
 },
 "vanishing-point": {
-"c": [
-{
-"id": 1658653,
-"o": "消失的人",
-"t": "消失的人",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1658653,
+"p": "/v1mXfFXyAQRedKHIg1ji9gGKmSt.jpg",
+"pt": "消失的人",
+"s": "ok",
+"t": "Vanishing Point",
+"y": "2026"
 },
 "veludo-azul": {
 "d": "2026-12-09",
@@ -12587,7 +10632,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "viana-a-lenda-dos-coracoes-de-ouro": {
 "d": "2026-12-09",
@@ -12601,7 +10647,8 @@
 "victor-como-toda-a-gente": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "victorian-psycho": {
 "d": "2026-12-09",
@@ -12622,7 +10669,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "vidas-passadas": {
 "d": "2026-12-09",
@@ -12652,7 +10700,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "violent-night-2": {
 "d": "2026-12-09",
@@ -12664,28 +10713,22 @@
 "y": "2026"
 },
 "vishwanath-sons": {
-"c": [
-{
-"id": 1408162,
-"o": "விஸ்வநாத் & சன்ஸ்",
-"t": "விஸ்வநாத் & சன்ஸ்",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1408162,
+"p": "/f5yXF2vBOxZcPxvw1P7kXXqOVFV.jpg",
+"pt": "விஸ்வநாத் & சன்ஸ்",
+"s": "ok",
+"t": "Vishwanath & Sons",
+"y": "2026"
 },
 "vrushakarma": {
-"c": [
-{
-"id": 1395627,
-"o": "వృషకర్మ",
-"t": "వృషకర్మ",
-"y": "2026"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1395627,
+"p": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+"pt": "వృషకర్మ",
+"s": "ok",
+"t": "Vrushakarma",
+"y": "2026"
 },
 "wasteland-cop": {
 "d": "2026-12-09",
@@ -12753,12 +10796,6 @@
 "whisper-of-the-heart": {
 "c": [
 {
-"id": 1033977,
-"o": "A Whisper In the Island Of the Heart",
-"t": "A Whisper In the Island Of the Heart",
-"y": "2022"
-},
-{
 "id": 37797,
 "o": "耳をすませば",
 "t": "O Sussurro do Coração",
@@ -12772,37 +10809,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "whistle": {
-"c": [
-{
-"id": 1193501,
-"o": "Whistle",
-"t": "O Som da Morte",
-"y": "2026"
-},
-{
-"id": 32392,
-"o": "Whistle",
-"t": "Whistle",
-"y": "2002"
-},
-{
-"id": 1526225,
-"o": "Whistle",
-"t": "Whistle",
-"y": "2025"
-},
-{
-"id": 302241,
-"o": "Whistle",
-"t": "Whistle",
-"y": "2013"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1193501,
+"p": "/cPsvEpEzH93Eh4zPyLdwkpgxihl.jpg",
+"pt": "O Som da Morte",
+"s": "ok",
+"t": "Whistle",
+"y": "2026"
 },
 "wicked-for-good": {
 "d": "2026-12-09",
@@ -12870,7 +10887,8 @@
 "yalda-a-noite-do-perdao": {
 "c": [],
 "d": "2026-12-09",
-"s": "none"
+"s": "none",
+"v": 2
 },
 "yes": {
 "c": [
@@ -12900,7 +10918,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "yi-yi": {
 "d": "2026-12-09",
@@ -12939,7 +10958,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "you-me-tuscany": {
 "d": "2026-12-09",
@@ -12960,31 +10980,17 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "young-mothers": {
-"c": [
-{
-"id": 1242015,
-"o": "Jeunes mères",
-"t": "Jovens Mães",
-"y": "2025"
-},
-{
-"id": 682708,
-"o": "젊은 엄마 친구",
-"t": "젊은 엄마 친구",
-"y": "2018"
-},
-{
-"id": 1092238,
-"o": "젊은엄마네 하숙집",
-"t": "젊은엄마네 하숙집",
-"y": "2018"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 1242015,
+"p": "/Au3Lkbw24goVenVskAofyPxCHfS.jpg",
+"pt": "Jovens Mães",
+"s": "ok",
+"t": "Jeunes mères",
+"y": "2025"
 },
 "young-washington": {
 "d": "2026-12-09",
@@ -12996,28 +11002,13 @@
 "y": "2026"
 },
 "youngblood": {
-"c": [
-{
-"id": 17465,
-"o": "Youngblood",
-"t": "Veia de Campeão",
-"y": "1986"
-},
-{
+"d": "2026-12-09",
 "id": 1022046,
-"o": "Youngblood",
+"p": "/jEX9tAjzlQG165Uymjv6CrACEmU.jpg",
+"pt": "Youngblood",
+"s": "ok",
 "t": "Youngblood",
 "y": "2026"
-},
-{
-"id": 85651,
-"o": "Youngblood",
-"t": "Youngblood",
-"y": "1978"
-}
-],
-"d": "2026-12-09",
-"s": "review"
 },
 "your-mother-your-mother-your-mother": {
 "d": "2026-12-09",
@@ -13050,7 +11041,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "yunan": {
 "d": "2026-12-09",
@@ -13062,16 +11054,13 @@
 "y": "2025"
 },
 "zombie-land-saga-yumeginga-paradise": {
-"c": [
-{
-"id": 959646,
-"o": "劇場版 ゾンビランドサガ ゆめぎんがパラダイス",
-"t": "劇場版 ゾンビランドサガ ゆめぎんがパラダイス",
-"y": "2025"
-}
-],
 "d": "2026-12-09",
-"s": "review"
+"id": 959646,
+"p": "/wmsBwd3dtd9i1Pl6nDZyd0WlTeO.jpg",
+"pt": "劇場版 ゾンビランドサガ ゆめぎんがパラダイス",
+"s": "ok",
+"t": "Zombie Land Saga: Yumeginga Paradise",
+"y": "2025"
 },
 "zona-3": {
 "c": [
@@ -13095,7 +11084,8 @@
 }
 ],
 "d": "2026-12-09",
-"s": "review"
+"s": "review",
+"v": 2
 },
 "zoolander-2": {
 "d": "2026-12-09",
