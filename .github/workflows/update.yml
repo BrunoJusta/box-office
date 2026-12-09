@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,10 +23,12 @@ jobs:
           python-version: '3.12'
       - run: pip install -q openpyxl
       - name: Ir buscar os dados
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python scripts/update.py
       - name: Ver o que mudou
         run: |
-          git add -A films.csv market.csv titles.json data
+          git add -A films.csv market.csv titles.json tmdb.json data
           git diff --cached --stat
           git diff --cached -U0 -- films.csv | grep '^[+-]' | head -60 || true
       - name: Guardar
@@ -37,3 +39,6 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -q -m "Atualizar dados de box office ($(date -u +%Y-%m-%d))"
           git push
+      - name: Avisar se alguma fonte falhou
+        run: |
+          if [ -f .update_failed ]; then echo 'Fontes que falharam:'; cat .update_failed; exit 1; fi

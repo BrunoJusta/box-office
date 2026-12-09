@@ -10,7 +10,7 @@ Regras:
   - cada fonte e independente: se uma falhar, as outras atualizam na mesma
   - titles.json guarda as correspondencias de titulos e pode ser corrigido a mao
 """
-import csv, datetime, difflib, html, io, json, os, re, sys, time, unicodedata, urllib.request
+import csv, datetime, difflib, html, io, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'}
@@ -571,6 +571,121 @@ def portugal(st):
     say('Titulos: %d em portugues por falta de titulo ingles, %d iguais nas duas linguas' % (len(pend), same))
 
 
+# ---------- TMDB: titulo original e cartaz ----------
+# A chave vem do segredo TMDB_API_KEY e nunca e escrita em ficheiros nem no registo.
+# data/tmdb.json guarda o que ja foi procurado; data/tmdb_fix.json (opcional, a mao) fixa o id de um filme
+# ({"id-do-filme": 12345}) ou desliga-o ({"id-do-filme": 0}); data/tmdb_review.json lista os casos duvidosos.
+TMDB = 'https://api.themoviedb.org/3'
+
+
+def tm_get(path, key, **q):
+    q['api_key'] = key
+    u = TMDB + path + '?' + urllib.parse.urlencode(q)
+    for wait in (0, 2, 6):
+        time.sleep(wait)
+        try:
+            return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read().decode('utf-8'))
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 404):
+                raise RuntimeError('TMDB respondeu %d em %s' % (e.code, path))
+            err = 'HTTP %d' % e.code
+        except Exception as e:
+            err = type(e).__name__
+    raise RuntimeError('TMDB nao respondeu em %s (%s)' % (path, err))
+
+
+def latin(t):
+    return all(unicodedata.name(c, 'LATIN').startswith('LATIN') for c in t if c.isalpha())
+
+
+def tmdb(st):
+    key = os.environ.get('TMDB_API_KEY', '').strip()
+    cp, fp = os.path.join(ROOT, 'data', 'tmdb.json'), os.path.join(ROOT, 'data', 'tmdb_fix.json')
+    cache = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
+    fix = json.load(open(fp, encoding='utf-8')) if os.path.exists(fp) else {}
+    films = {}
+    for r in st.films:
+        f = films.setdefault(r['film'], dict(titles=[], year=None, pt=''))
+        for t in (r['title'], r.get('alt', '')):
+            if t and t not in f['titles']:
+                f['titles'].append(t)
+        if r['country'] == 'PT' and not f['pt']:
+            f['pt'] = r.get('alt') or r['title']
+        if r.get('release') and not f['year']:
+            f['year'] = int(str(r['release'])[:4])
+    today = datetime.date.today()
+    todo = []
+    for fid, f in films.items():
+        c = cache.get(fid)
+        if fid in fix and (not c or c.get('fix') != fix[fid]):
+            todo.append(fid)
+        elif not c:
+            todo.append(fid)
+        elif c.get('s') != 'ok' and fid not in fix and (today - datetime.date.fromisoformat(c['d'])).days >= 14:
+            todo.append(fid)
+    if not key:
+        say('TMDB: sem chave (segredo TMDB_API_KEY), titulos e cartazes ficam como estao;', len(todo), 'filmes por procurar')
+    done = 0
+
+    def entry(m, f):
+        title = m.get('original_title') or m.get('title') or ''
+        if not latin(title):
+            title = tm_get('/movie/%d' % m['id'], key, language='en-US').get('title') or title
+        return dict(s='ok', id=m['id'], t=clean(title), pt=clean(m.get('title') or ''), p=m.get('poster_path') or '', y=(m.get('release_date') or '')[:4], d=today.isoformat())
+
+    for fid in (todo if key else [])[:1500]:
+        f = films[fid]
+        try:
+            if fid in fix:
+                e = dict(s='off', d=today.isoformat()) if not fix[fid] else entry(tm_get('/movie/%d' % int(fix[fid]), key, language='pt-PT'), f)
+                e['fix'] = fix[fid]
+                cache[fid] = e
+                done += 1
+                continue
+            best, seen = None, []
+            for q in f['titles'][:3]:
+                res = tm_get('/search/movie', key, query=q, language='pt-PT', include_adult='false').get('results', [])
+                exact = [m for m in res if slug(q) in (slug(m.get('title', '')), slug(m.get('original_title', '')))]
+                seen += [m for m in (exact or res[:3]) if m['id'] not in [x['id'] for x in seen]]
+                if f['year']:
+                    good = [m for m in exact if (m.get('release_date') or '')[:4].isdigit() and -2 <= f['year'] - int(m['release_date'][:4]) <= 1]
+                else:
+                    good = exact if len(exact) == 1 else []
+                if good:
+                    best = max(good, key=lambda m: m.get('popularity', 0))
+                    break
+            if best:
+                cache[fid] = entry(best, f)
+            else:
+                cache[fid] = dict(s='review' if seen else 'none', d=today.isoformat(), c=[dict(id=m['id'], t=m.get('title', ''), o=m.get('original_title', ''), y=(m.get('release_date') or '')[:4]) for m in seen[:4]])
+            done += 1
+            time.sleep(0.03)
+        except Exception as e:
+            say('TMDB parou:', str(e)[:160])
+            break
+    os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
+    out, review = {}, []
+    for fid, f in films.items():
+        c = cache.get(fid)
+        if not c:
+            continue
+        if c.get('s') == 'ok':
+            o = dict(t=c['t'])
+            pt = f['pt'] or c.get('pt') or ''
+            if pt and slug(pt) != slug(c['t']):
+                o['pt'] = pt
+            if c.get('p'):
+                o['p'] = c['p']
+            out[fid] = o
+        elif c.get('s') == 'review':
+            review.append(dict(film=fid, titulos=f['titles'], ano=f['year'], candidatos=c.get('c', [])))
+    if '--dry' not in sys.argv:
+        json.dump(cache, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+        json.dump(review, open(os.path.join(ROOT, 'data', 'tmdb_review.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump(out, open(os.path.join(ROOT, 'tmdb.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    say('TMDB:', done, 'procurados agora,', len(out), 'filmes ligados de', len(films), ',', len(review), 'duvidosos em data/tmdb_review.json,', sum(1 for o in out.values() if o.get('p')), 'com cartaz')
+
+
 def main():
     st = Store()
     before = (len(st.films), len(st.market))
@@ -594,6 +709,10 @@ def main():
             failed.append(name + ': ' + repr(e)[:200] + ' ' + traceback.format_exc()[-300:].replace('\n', ' | '))
     for f in failed:
         say('FALHOU', f)
+    try:
+        tmdb(st)
+    except Exception as e:
+        say('TMDB falhou:', str(e)[:160])
     for r in st.films:
         for k in FH:
             r[k] = clean(r.get(k, ''))
@@ -603,6 +722,11 @@ def main():
     out = os.environ.get('GITHUB_STEP_SUMMARY')
     if out:
         open(out, 'a', encoding='utf-8').write('\n'.join('- ' + l for l in log) + '\n')
+    flag = os.path.join(ROOT, '.update_failed')
+    if os.path.exists(flag):
+        os.remove(flag)
+    if failed:
+        open(flag, 'w', encoding='utf-8').write('\n'.join(failed) + '\n')
     if len(failed) == 4:
         sys.exit(1)
 
