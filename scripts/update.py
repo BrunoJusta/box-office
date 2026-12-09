@@ -127,6 +127,12 @@ class Store:
         self.market = [r for r in self.market if not test(r)]
 
     def add(self, c, p, lab, title, gross='', adm='', est=0, cg='', ca='', chg='', rel='', dist='', film='', alt=''):
+        if title.endswith('…') or title.endswith('...'):
+            # a fonte corta os titulos compridos: usa o titulo completo ja conhecido
+            pre = title.rstrip('.…').strip()
+            fullt = sorted(t for t in self.known if t.startswith(pre) and not t.endswith('…') and not t.endswith('...'))
+            if fullt:
+                title = fullt[0]
         k = self.known.get(title, {})
         self.n += 1
         f = lambda v: '' if v is None or v == '' else str(int(round(v))) if isinstance(v, float) else str(v)
