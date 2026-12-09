@@ -621,7 +621,7 @@ def tmdb(st):
             todo.append(fid)
         elif not c:
             todo.append(fid)
-        elif c.get('s') != 'ok' and fid not in fix and (today - datetime.date.fromisoformat(c['d'])).days >= 14:
+        elif c.get('s') != 'ok' and fid not in fix and (c.get('v') != 2 or (today - datetime.date.fromisoformat(c['d'])).days >= 14):
             todo.append(fid)
     if not key:
         say('TMDB: sem chave (segredo TMDB_API_KEY), titulos e cartazes ficam como estao;', len(todo), 'filmes por procurar')
@@ -646,18 +646,26 @@ def tmdb(st):
             for q in f['titles'][:3]:
                 res = tm_get('/search/movie', key, query=q, language='pt-PT', include_adult='false').get('results', [])
                 exact = [m for m in res if slug(q) in (slug(m.get('title', '')), slug(m.get('original_title', '')))]
+                if not exact:
+                    # titulo sem traducao portuguesa no TMDB: compara com o titulo ingles
+                    en = tm_get('/search/movie', key, query=q, language='en-US', include_adult='false').get('results', [])
+                    ids = [m['id'] for m in en if slug(q) == slug(m.get('title', ''))]
+                    exact = [m for m in res if m['id'] in ids]
                 seen += [m for m in (exact or res[:3]) if m['id'] not in [x['id'] for x in seen]]
                 if f['year']:
                     good = [m for m in exact if (m.get('release_date') or '')[:4].isdigit() and -2 <= f['year'] - int(m['release_date'][:4]) <= 1]
                 else:
-                    good = exact if len(exact) == 1 else []
+                    # sem data de estreia nos dados: so serve um filme deste ano ou do anterior
+                    good = [m for m in exact if (m.get('release_date') or '')[:4] in (str(today.year), str(today.year - 1))]
+                    if not good and len(exact) == 1:
+                        good = exact
                 if good:
                     best = max(good, key=lambda m: m.get('popularity', 0))
                     break
             if best:
                 cache[fid] = entry(best, f)
             else:
-                cache[fid] = dict(s='review' if seen else 'none', d=today.isoformat(), c=[dict(id=m['id'], t=m.get('title', ''), o=m.get('original_title', ''), y=(m.get('release_date') or '')[:4]) for m in seen[:4]])
+                cache[fid] = dict(s='review' if seen else 'none', v=2, d=today.isoformat(), c=[dict(id=m['id'], t=m.get('title', ''), o=m.get('original_title', ''), y=(m.get('release_date') or '')[:4]) for m in seen[:4]])
             done += 1
             time.sleep(0.03)
         except Exception as e:
