@@ -52,3 +52,7 @@ O ficheiro `.github/workflows/update.yml` corre `scripts/update.py` às segundas
 - Portugal: ficheiro de rankings do ICA, encontrado em ica-ip.pt/pt/downloads/box-office. Todos os fins de semana do ano (40 filmes cada), o top 40 do ano e os meses. Um mês é a soma das semanas de quinta a quarta que o ICA atribui a esse mês; por filme só entram os 20 primeiros de cada semana.
 - `titles.json` guarda a correspondência entre o título português e o título mostrado. Para corrigir um título, muda o campo `title` dessa entrada e apaga o campo `auto`; a correção passa a valer nas atualizações seguintes.
 - `data/us_charts.json` é a cache das tabelas semanais dos EUA, para não voltar a pedir o ano inteiro em cada execução.
+
+## Instalar no telemóvel
+
+O site tem `manifest.webmanifest` e ícones (`favicon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`). No iPhone: Safari, Partilhar, "Adicionar ao ecrã principal". No Android: Chrome, menu, "Instalar app".
