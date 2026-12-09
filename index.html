@@ -124,7 +124,8 @@ body{margin:0;background-color:var(--color-bg)}
 .bo-rowbtn{color:var(--ink);width:100%;display:grid;grid-template-columns:22px minmax(0,1fr) auto;grid-template-areas:'rank title num' 'rank stats stats' 'rank sub sub' 'rank track track';gap:6px 10px;align-items:baseline;padding:14px 14px 12px;border:0;border-radius:18px;background-color:var(--chip);text-align:left;cursor:pointer}
 .bo-list[data-cols='plain'] .bo-rowbtn{grid-template-areas:'rank title num' 'rank sub sub' 'rank track track'}
 .bo-rank{grid-area:rank;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
-.bo-rowbtn[data-first] .bo-rank{color:var(--good);font-weight:600}
+.bo-rowbtn[data-first] .bo-rank{justify-self:start;align-items:center;min-width:22px;padding:2px 0;margin:-2px 0 0 -6px;border-radius:8px;background-color:var(--lime);color:#18181b;font-weight:600}
+.bo-rowbtn[data-first] .bo-mv{color:#18181b}
 .bo-t{grid-area:title;font-size:15px;font-weight:500;overflow-wrap:anywhere;min-width:0}
 .bo-num{grid-area:num;font-size:15px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
 .bo-stats2{grid-area:stats;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
@@ -143,7 +144,7 @@ body{margin:0;background-color:var(--color-bg)}
 .bo-up{color:var(--good)}
 .bo-track{grid-area:track;display:block;height:3px;border-radius:2px;background-color:var(--line);overflow:hidden;margin-top:2px}
 .bo-fill{display:block;height:100%;border-radius:2px;background-color:var(--bar);transform-origin:left center}
-.bo-fill.bo-first{background-color:var(--good)}
+.bo-fill.bo-first{background-color:var(--lime)}
 .bo-pillbtn{color:var(--ink);font-size:13px;align-self:center;height:40px;padding:0 18px;border:0;border-radius:999px;background-color:var(--chip);box-shadow:var(--sh);cursor:pointer}
 .bo-sheets{display:flex;flex-direction:column;gap:12px;min-height:160px}
 .bo-sheet-title{margin:0;font-size:22px;font-weight:300;letter-spacing:-0.02em;overflow-wrap:anywhere}
