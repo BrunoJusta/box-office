@@ -144,7 +144,8 @@ body{margin:0;background-color:var(--color-bg)}
 .bo-period{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .bo-filters .bo-toggle{display:flex;align-self:stretch;min-width:0}
 .bo-filters .bo-tg{flex:1 1 0;min-width:0;justify-content:center;padding:0 2px;height:40px;font-size:12px;white-space:nowrap}
-#bo-metric .bo-tg,#bo-scope .bo-tg{flex:1 1 auto}
+#bo-metric{grid-column:1 / -1}
+.bo-meta [data-field='change_pct']{white-space:nowrap}
 .bo-stepper .bo-round{width:40px;height:40px;flex:none}
 .bo .bo-viewsel{flex:1 1 auto;min-width:0;width:100%;height:44px}
 }
@@ -195,7 +196,6 @@ body{margin:0;background-color:var(--color-bg)}
 <div class='bo-stepper'><button type='button' class='bo-round' id='bo-prev' aria-label='Período anterior'><span class='bo-ic' data-draw='ic' data-ic='left'></span></button><label class='bo-sr' for='bo-view'>Escolher o período</label><select class='dash-select bo-viewsel' id='bo-view' name='view' data-draw='views' data-source='vistas'></select><button type='button' class='bo-round' id='bo-next' aria-label='Período seguinte'><span class='bo-ic' data-draw='ic' data-ic='right'></span></button></div>
 </div>
 <div class='bo-toggle' id='bo-metric' role='group' aria-label='Medida'><button type='button' class='bo-tg' data-metric='admissions' aria-pressed='true'><span class='bo-ic' data-draw='ic' data-ic='users'></span>Espectadores</button><button type='button' class='bo-tg' data-metric='gross' aria-pressed='false'><span class='bo-ic' data-draw='ic' data-ic='banknote'></span>Dinheiro</button></div>
-<div class='bo-toggle' id='bo-scope' role='group' aria-label='Valor mostrado'><button type='button' class='bo-tg' data-scope='period' aria-pressed='true'>No período</button><button type='button' class='bo-tg' data-scope='cum' aria-pressed='false'>Acumulado</button></div>
 </div>
 </aside>
 <div class='bo-main'>
@@ -339,7 +339,7 @@ return out;}});
 function views(){return rowsOf('vistas').slice().sort(function(a,b){return ORDER[a.period]-ORDER[b.period];});}
 function current(){var vs=views(),want=P().view,i;for(i=0;i<vs.length;i++){if(vs[i].id===want)return vs[i];}for(i=0;i<vs.length;i++){if(vs[i].country==='PT')return vs[i];}return vs[0]||null;}
 function metricOf(v){var m=P().metric==='gross'?'gross':'admissions';if(v){if(m==='gross'&&!v.com_receita)m='admissions';if(m==='admissions'&&!v.com_espectadores)m='gross';}return m;}
-function valueField(v){var m=metricOf(v);if(!v||v.period!=='week'||P().scope!=='cum')return m;return rowsOf('films').some(function(r){return r.view===v.id&&n(r['cum_'+m])!==null;})?'cum_'+m:m;}
+function valueField(v){return metricOf(v);}
 function siblings(){var v=current();return v?views().filter(function(x){return x.country===v.country&&x.period===v.period;}):[];}
 function step(d){var v=current(),sib=siblings(),i=v?sib.map(function(x){return x.id;}).indexOf(v.id):-1,t=sib[i+d];if(t)dash.setParams({view:t.id,all:false});}
 function viewRows(){var v=current();if(!v)return [];var m=metricOf(v),F=valueField(v),O=(F===m)?'cum_'+m:m,sort=P().sort||'rank';
@@ -438,7 +438,7 @@ ol.replaceChildren.apply(ol,shown.map(function(x){var r=x.r,li=el('li'),b=el('bu
 b.append(el('span','bo-rank',String(x.rank)));
 var body=el('span','bo-body');body.append(el('span','bo-t',r.title));
 var meta=el('span','bo-meta'),s;
-if(x.cum!==null){s=el('span');s.append(icon('ticket'));s.append(F===m?'Acumulado ':'No fim de semana ');s.append(valueNode(r,F===m?'cum_'+m:m,false));meta.append(s);}
+if(x.cum!==null){s=el('span');s.append(icon('ticket'));s.append(valueNode(r,'cum_'+m,false));s.append(' desde a estreia');meta.append(s);}
 if(x.ch!==null){s=el('span',x.ch>0?'bo-up':null);s.append(icon(x.ch>0?'up':'down'));s.append(mark(el('span',null,(x.ch>0?'+':'')+x.ch.toLocaleString('pt-PT')+' %'),'films','change_pct',r.id));s.append(' face à semana anterior');meta.append(s);}
 if(r.release){s=el('span');s.append(icon('week'));s.append('Estreia a '+fmtDate.format(new Date(r.release+'T00:00:00Z')));meta.append(s);}
 if(r.distributor){s=el('span');s.append(icon('film'));s.append(r.distributor);meta.append(s);}
