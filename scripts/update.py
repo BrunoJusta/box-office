@@ -100,10 +100,12 @@ class Store:
         self.titles = json.load(open(tp, encoding='utf-8')) if os.path.exists(tp) else {}
         # o que ja se sabe de cada filme, pelo titulo mostrado
         self.known = {}
+        self.usmeta = {}
         for r in self.films:
-            k = self.known.setdefault(r['title'], dict(film=r['film'], alt=r['alt'], release=r['release'], distributor=r['distributor']))
+            pt = r['country'] == 'PT'
+            k = self.known.setdefault(r['title'], dict(film=r['film'], alt=r['alt'], release='', distributor=''))
             for f in ('alt', 'release', 'distributor'):
-                if not k[f] and r[f]:
+                if not k[f] and r[f] and (pt or f == 'alt'):
                     k[f] = r[f]
         # correspondencias de titulos portugueses ja usadas na pagina
         for r in self.films:
@@ -136,13 +138,14 @@ class Store:
         k = self.known.get(title, {})
         self.n += 1
         f = lambda v: '' if v is None or v == '' else str(int(round(v))) if isinstance(v, float) else str(v)
+        meta = k if c == 'PT' else self.usmeta.get(title, {})
         row = dict(id='f%03d' % self.n, country=c, period=p, period_label=lab, title=title, gross=f(gross), admissions=f(adm), adm_est=str(est),
-                   cum_gross=f(cg), cum_admissions=f(ca), change_pct='' if chg in ('', None) else str(chg), release=rel or k.get('release', ''),
-                   distributor=dist or k.get('distributor', ''), film=film or k.get('film') or slug(title), alt=alt if alt else k.get('alt', ''), view=view(c, p, lab))
+                   cum_gross=f(cg), cum_admissions=f(ca), change_pct='' if chg in ('', None) else str(chg), release=rel or meta.get('release', ''),
+                   distributor=dist or meta.get('distributor', ''), film=film or k.get('film') or slug(title), alt=alt if alt else k.get('alt', ''), view=view(c, p, lab))
         if row['alt'] == row['title']:
             row['alt'] = ''
         self.films.append(row)
-        self.known.setdefault(title, dict(film=row['film'], alt=row['alt'], release=row['release'], distributor=row['distributor']))
+        self.known.setdefault(title, dict(film=row['film'], alt=row['alt'], release=row['release'] if c == 'PT' else '', distributor=row['distributor'] if c == 'PT' else ''))
         return row
 
     def add_market(self, c, p, lab, gross, adm, est):
@@ -276,25 +279,39 @@ def ticket_price(st):
     return 11.96
 
 
-def us_year(st, upto, ytot=0):
-    y = upto.year
+def us_year_fetch(st, y):
+    """Le o top anual dos EUA e guarda estreia e distribuidor de cada filme para as outras vistas."""
     page = get('https://www.the-numbers.com/market/%d/top-grossing-movies' % y).decode('utf-8', 'replace')
     t = [x for x in tables(page) if x and 'Movie' in x[0] and 'Tickets Sold' in x[0]][0]
     h = t[0]
     gi = [i for i, c in enumerate(h) if 'Gross' in c][0]
-    rows = [r for r in t[1:] if len(r) == len(h) and num(r[gi])]
-    if len(rows) < 20:
-        raise ValueError('tabela anual com poucas linhas')
-    lab = '%d até %d %s' % (y, upto.day, MES[upto.month - 1])
-    st.drop(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
-    for r in rows:
+    out = []
+    for r in t[1:]:
+        if len(r) != len(h) or not num(r[gi]):
+            continue
         rel = ''
         m = re.match(r'([A-Z][a-z]{2}) (\d{1,2}), (\d{4})', r[h.index('Release Date')])
         if m:
             rel = datetime.date(int(m.group(3)), MON[m.group(1)], int(m.group(2))).isoformat()
         dist = r[h.index('Distributor')]
         dist = '' if dist.endswith('…') or dist.endswith('...') else dist
-        st.add('US', 'year', lab, r[h.index('Movie')], num(r[gi]), num(r[h.index('Tickets Sold')]), 1, rel=rel, dist=dist)
+        out.append(dict(title=r[h.index('Movie')], gross=num(r[gi]), tickets=num(r[h.index('Tickets Sold')]), release=rel, distributor=dist))
+    if len(out) < 20:
+        raise ValueError('tabela anual com poucas linhas')
+    for o in out:
+        if not (o['title'].endswith('…') or o['title'].endswith('...')):
+            st.usmeta[o['title']] = dict(release=o['release'], distributor=o['distributor'])
+    return out
+
+
+def us_year(st, upto, ytot=0, rows=None):
+    y = upto.year
+    rows = rows or us_year_fetch(st, y)
+    lab = '%d até %d %s' % (y, upto.day, MES[upto.month - 1])
+    st.drop(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
+    st.drop(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
+    for o in rows:
+        st.add('US', 'year', lab, o['title'], o['gross'], o['tickets'], 1, rel=o['release'], dist=o['distributor'])
     # total anual de todas as salas: soma das semanas completas mais o ultimo fim de semana
     st.drop_market(lambda r: r['country'] == 'US' and r['period'] == 'year' and str(y) in r['period_label'])
     st.add_market('US', 'year', lab, ytot or None, ytot / ticket_price(st) if ytot else None, 1)
@@ -557,11 +574,16 @@ def main():
     failed = []
     today = datetime.date.today()
     upto, ytot = today - datetime.timedelta(days=1), 0
+    yrows = None
+    try:
+        yrows = us_year_fetch(st, (today - datetime.timedelta(days=3)).year)
+    except Exception as e:
+        failed.append('EUA ano (leitura): ' + repr(e)[:200])
     try:
         upto, ytot = us(st, today)
     except Exception as e:
         failed.append('EUA semanas: ' + repr(e)[:200])
-    for name, fn in (('EUA ano', lambda: us_year(st, upto, ytot)), ('Mundo', lambda: world(st, upto)), ('Portugal', lambda: portugal(st))):
+    for name, fn in (('EUA ano', lambda: us_year(st, upto, ytot, yrows)), ('Mundo', lambda: world(st, upto)), ('Portugal', lambda: portugal(st))):
         try:
             fn()
         except Exception as e:
