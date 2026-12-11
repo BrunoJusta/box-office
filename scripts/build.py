@@ -37,7 +37,7 @@ function parse(text){var lines=text.replace(/^\\uFEFF/,'').trim().split(/\\r?\\n
 function run(name){document.querySelectorAll('[data-draw]').forEach(function(e){if(e.getAttribute('data-draw')!==name||e.closest('[hidden]'))return;try{DRAW[name](e);}catch(x){console.error(name,x);}});}
 function all(){ON.forEach(function(f){try{f();}catch(x){console.error(x);}});Object.keys(DRAW).forEach(run);}
 function load(id,file){return fetch(file,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);var m=r.headers.get('last-modified');return r.text().then(function(t){DATA[id]={status:'ok',data:parse(t)};return m;});}).catch(function(){DATA[id]={status:'error',data:[]};return null;});}
-var YEARS=[],LOADED=null;
+var YEARS=[],LOADED=null,EXTRA={};
 function files(){var y=PARAMS.ano&&YEARS.indexOf(+PARAMS.ano)>0?PARAMS.ano:'';return y?['films-'+y+'.csv','market-'+y+'.csv']:['films.csv','market.csv'];}
 function loadData(){var f=files();if(LOADED===f[0]){all();return;}LOADED=f[0];DATA.films={status:'loading',data:[]};DATA.market={status:'loading',data:[]};window.dash.updated=null;all();
 Promise.all([load('films',f[0]),load('market',f[1])]).then(function(m){if(LOADED!==f[0])return;var d=m[0]?new Date(m[0]):null;if(d&&!isNaN(d)&&f[0]==='films.csv')window.dash.updated=d;all();});}
@@ -47,6 +47,7 @@ data:function(id){if(CALC[id]){var c=CALC[id];return {status:'ok',data:c.fn.appl
 calc:function(id,o){CALC[id]=o;},onData:function(f){ON.push(f);},
 draw:function(name,f){if(f){DRAW[name]=f;return;}run(name);},
 params:function(){return Object.assign({},PARAMS);},years:function(){return YEARS.slice();},
+extra:function(name){if(!EXTRA[name]){EXTRA[name]={status:'loading',data:null};fetch(name+'.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(o){EXTRA[name]={status:'ok',data:o};all();}).catch(function(){EXTRA[name]={status:'error',data:null};all();});}return EXTRA[name];},
 setParams:function(o){Object.assign(PARAMS,o);writeUrl();loadData();},
 resetParams:function(){PARAMS=Object.assign({},DEFAULTS);writeUrl();all();},setLink:function(){},refresh:function(){}};
 window.addEventListener('popstate',function(){PARAMS=readUrl();loadData();});
