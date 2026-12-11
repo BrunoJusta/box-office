@@ -458,8 +458,9 @@ def history(st, wb):
             url = links[-1] if links[-1].startswith('http') else 'https://www.ica-ip.pt' + links[-1]
             w2 = openpyxl.load_workbook(io.BytesIO(get(url)), data_only=True, read_only=True)
             rep_rows = [list(r) for r in w2['report'].iter_rows(values_only=True)]
-            hi = [i for i, r in enumerate(rep_rows) if r and slug(str(r[0] or '')) == 'ano'][0]
+            hi = [i for i, r in enumerate(rep_rows) if any(slug(str(c or '')) == 'ano' for c in r)][0]
             hh = rep_rows[hi]
+            cy = [i for i, c in enumerate(hh) if slug(str(c or '')) == 'ano'][0]
             ix = dict(s=col(hh, 'sess'), le=col(hh, 'estreadas'), lx=col(hh, 'exibidas'), a=col(hh, 'espectadores'), g=col(hh, 'rec'))
             try:
                 ix['apt'] = col(hh, 'espectadores', 'pt')
@@ -467,8 +468,8 @@ def history(st, wb):
                 pass
             new = []
             for r in rep_rows[hi + 1:]:
-                if isinstance(r[0], (int, float)) and 2000 < int(r[0]) < 2100 and isinstance(r[ix['a']], (int, float)):
-                    o = dict(y=int(r[0]))
+                if len(r) > cy and isinstance(r[cy], (int, float)) and 2000 < int(r[cy]) < 2100 and isinstance(r[ix['a']], (int, float)):
+                    o = dict(y=int(r[cy]))
                     for k, i in ix.items():
                         if isinstance(r[i], (int, float)):
                             o[k] = int(round(r[i]))

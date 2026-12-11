@@ -7,7 +7,7 @@ page = u.get('https://www.ica-ip.pt/pt/downloads/box-office/').decode('utf-8', '
 links = sorted(set(re.findall(r'[^"\']*rankings_\d{4}[^"\']*\.xlsx', page)), key=lambda x: re.search(r'rankings_(\d{4})', x).group(1))
 url = links[-1] if links[-1].startswith('http') else 'https://www.ica-ip.pt' + links[-1]
 wb = openpyxl.load_workbook(io.BytesIO(u.get(url)), data_only=True)
-for name, fn in (('nacionais', lambda: u.nationals(st, wb)), ('historico', lambda: u.history(st, wb)), ('estreias', lambda: u.upcoming(st))):
+for name, fn in (('historico', lambda: u.history(st, wb)),):
     try:
         fn()
         print('@@' + name + '@@' + open(name + '.json', encoding='utf-8').read().strip())
