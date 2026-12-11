@@ -288,6 +288,15 @@ button.bo-nrow{cursor:pointer}
 .bo-srow .bo-t{grid-area:auto;display:block}
 .bo-srow small{display:block;font-size:12px;color:var(--mut);margin-top:2px}
 .bo-srow .bo-go{font-size:12px;color:var(--mut);white-space:nowrap}
+.bo-ychart{display:flex;align-items:flex-end;gap:3px;height:200px;border-bottom:1px solid var(--line)}
+.bo-ybar{flex:1 1 0;min-width:0;height:100%;border:0;padding:0;margin:0;background:none;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;border-radius:5px 5px 0 0}
+.bo-ybar u{display:block;width:100%;border-radius:5px 5px 0 0;background-color:var(--bar);min-height:2px;transition:background-color 160ms ease}
+.bo-ybar[aria-pressed='true'] u{background-color:var(--lime);box-shadow:inset 0 0 0 1px rgba(24,24,27,0.14)}
+.bo-yaxis{display:flex;gap:3px;font-size:10px;color:var(--mut);margin-top:-6px}
+.bo-yaxis span{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap;overflow:visible}
+.bo-hm{display:flex;flex-wrap:wrap;margin:0 -2px}
+.bo-ysel{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.bo-ysel b{font-family:var(--display,inherit);font-size:24px;font-weight:500;letter-spacing:-0.03em}
 .bo-dlist{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
 .bo-drow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:14px 16px;border-radius:18px;background-color:var(--chip);box-shadow:var(--sh)}
 .bo-drow .bo-t{grid-area:auto}
@@ -344,6 +353,7 @@ button.bo-nrow{cursor:pointer}
 .bo-quad[data-n='2']{grid-template-columns:repeat(2,minmax(0,1fr))}
 .bo-quad[data-n='3']{grid-template-columns:repeat(3,minmax(0,1fr))}
 .bo-quad[data-n='5']{grid-template-columns:repeat(5,minmax(0,1fr))}
+.bo-quad[data-n='7']>div:last-child{grid-column:span 2}
 .bo-quad>div:last-child:nth-child(odd){grid-column:auto}
 }
 @media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-frow:hover,.bo-catrow:hover{background-color:var(--color-bg)}.bo-tg:hover{color:var(--ink)}.bo-round:hover:not(:disabled),.bo-pillbtn:hover{background-color:var(--color-bg)}}
@@ -398,7 +408,7 @@ button.bo-nrow{cursor:pointer}
 <div class='bo-top'>
 <div class='bo-brand'>box office</div>
 <div class='bo-pages' role='group' aria-label='Página'><button type='button' class='bo-tg' data-page='rank' aria-pressed='true'>Ranking</button><button type='button' class='bo-tg' data-page='films' aria-pressed='false'>Filmes</button><button type='button' class='bo-tg' id='bo-navmore' popovertarget='bo-menu' aria-pressed='false'><span>Mais</span><span class='bo-ic' data-draw='ic' data-ic='chev'></span></button></div>
-<div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button><button type='button' class='bo-mitem' data-goto='pt'>Cinema português</button><button type='button' class='bo-mitem' data-goto='soon'>Próximas estreias</button></div>
+<div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button><button type='button' class='bo-mitem' data-goto='pt'>Cinema português</button><button type='button' class='bo-mitem' data-goto='soon'>Próximas estreias</button><button type='button' class='bo-mitem' data-goto='hist'>Desde 2004</button></div>
 <form class='bo-searchbox' id='pesquisa' role='search'>
 <span class='bo-ic' data-draw='ic' data-ic='search'></span>
 <label class='bo-sr' for='bo-q'>Procurar um filme pelo nome</label>
@@ -452,6 +462,10 @@ button.bo-nrow{cursor:pointer}
 
 <section class='bo-section' data-sec='soon' hidden>
 <div class='bo-recs' data-draw='estreias'></div>
+</section>
+
+<section class='bo-section' data-sec='hist' hidden>
+<div class='bo-recs' data-draw='historico' data-source='market'></div>
 </section>
 
 <section class='bo-section' id='sec-film' hidden>
@@ -554,7 +568,7 @@ function TM(){var d=dash.data('tmdb');return (d&&d.status==='ok'&&d.data&&!Array
 function ttl(r){var t=TM()[r.film||r.id];return (t&&t.t)||r.title;}
 function poster(id,size,cls){var t=TM()[id];if(!t||!t.p)return null;var i=document.createElement('img');i.className=cls;i.src='https://image.tmdb.org/t/p/'+size+t.p;i.alt='';i.loading='lazy';i.decoding='async';return i;}
 function isNew(x){return x.ch===null&&x.cum!==null&&x.v!==null&&x.cum<=x.v;}
-var PAGES={records:'Recordes',dist:'Distribuidoras',pt:'Cinema português',soon:'Próximas estreias'};
+var PAGES={records:'Recordes',dist:'Distribuidoras',pt:'Cinema português',soon:'Próximas estreias',hist:'Desde 2004'};
 function mode(){var p=P().page;return P().film?'film':(query()?'films':(p==='films'||PAGES[p]?p:'rank'));}
 
 var seen={};
@@ -821,6 +835,38 @@ var ol=el('ol','bo-dlist');days[d].forEach(function(o){var li=el('li'),a=el('a',
 if(o.p){im=document.createElement('img');im.className='bo-thumb';im.src='https://image.tmdb.org/t/p/w154'+o.p;im.alt='';im.loading='lazy';im.decoding='async';}
 a.append(im||el('span','bo-thumb'));w.append(el('span','bo-t',o.t));if(o.pt)w.append(el('small',null,o.pt));a.append(w);a.append(el('span','bo-go','TMDB ↗'));li.append(a);ol.append(li);});out.push(ol);});
 out.push(el('p','bo-cap','As datas são preenchidas pela comunidade do TMDB. Os filmes maiores costumam estar certos; os mais pequenos podem faltar.'));
+box.replaceChildren.apply(box,out);});
+
+dash.draw('historico',function(box){var x=dash.extra?dash.extra('historico'):{status:'error'};
+if(x.status!=='ok'||!x.data){box.replaceChildren(el('p','bo-note',x.status==='error'?'Não foi possível carregar o histórico.':''));return;}
+var anos=(x.data.anos||[]).map(function(o){return Object.assign({},o);}).sort(function(a,b){return a.y-b.y;}),top=(x.data.top||[]).slice().sort(function(a,b){return b.a-a.a;}),out=[];
+var mk=rowsOf('market').filter(function(r){return r.country==='PT'&&r.period==='year'&&n(r.admissions)!==null;})[0],live=null;
+if(mk&&anos.length){var my=(String(mk.period_label).match(/20[0-9][0-9]/)||[])[0],lastY=anos[anos.length-1];if(my&&+my===lastY.y&&n(mk.admissions)>=lastY.a){lastY.a=n(mk.admissions);if(n(mk.gross)!==null)lastY.g=n(mk.gross);live=lastY.y;delete lastY.s;delete lastY.le;delete lastY.lx;delete lastY.apt;}else if(my&&+my>lastY.y){anos.push({y:+my,a:n(mk.admissions),g:n(mk.gross)});live=+my;}}
+var head=el('div','bo-rechead');head.append(el('h1',null,'Desde 2004'));head.append(el('span','bo-cap','A ida ao cinema em Portugal, ano a ano · Fonte: ICA'));out.push(head);
+if(anos.length){var M={a:['Espectadores',function(o){return o.a;},function(v){return show('admissions',v,'PT',false);}],g:['Receita',function(o){return o.g;},function(v){return show('gross',v,'PT',false);}],
+p:['Preço médio',function(o){return o.g&&o.a?o.g/o.a:null;},function(v){return v.toLocaleString('pt-PT',{minimumFractionDigits:2,maximumFractionDigits:2})+NB+'€';}],
+q:['Quota nacional',function(o){return o.apt&&o.a?o.apt/o.a*100:null;},function(v){return v.toLocaleString('pt-PT',{minimumFractionDigits:1,maximumFractionDigits:1})+NB+'%';}]};
+var hm=M[P().hm]?P().hm:'a',get=M[hm][1],fmt=M[hm][2],sel=anos.filter(function(o){return String(o.y)===String(P().hy);})[0]||anos[anos.length-1],max=0;anos.forEach(function(o){var v=get(o);if(v!==null&&v>max)max=v;});
+var full=anos.filter(function(o){return o.y!==live;}),best=null,worst=null;full.forEach(function(o){if(!best||o.a>best.a)best=o;if(!worst||o.a<worst.a)worst=o;});
+var grid=el('div','bo-recgrid');function card(cls,label,node,text){var c=el('div','bo-hl'+(cls?' '+cls:''));c.append(el('small',null,label));var h=el('span','bo-hl-n');h.append(node);c.append(h);if(text)c.append(el('span','bo-hl-t',text));grid.append(c);}
+var cur=anos[anos.length-1],ref=anos.filter(function(o){return o.y===2019;})[0];
+card('bo-hl-first',cur.y===live?cur.y+', até agora':String(cur.y),big(cur.a,'admissions','PT',false,true),ref&&ref.a?Math.round(cur.a/ref.a*100)+NB+'% do que foi 2019, o último ano antes da pandemia':'');
+if(best)card('','Melhor ano',big(best.a,'admissions','PT',false,false),String(best.y));
+if(worst)card('','Pior ano',big(worst.a,'admissions','PT',false,false),String(worst.y));
+out.push(grid);
+var cardc=el('section','bo-card bo-white'),tg=el('div','bo-hm');tg.setAttribute('role','group');tg.setAttribute('aria-label','Medida do gráfico');
+Object.keys(M).forEach(function(k){var b=el('button','bo-sortb',M[k][0]);b.type='button';b.setAttribute('aria-pressed',k===hm?'true':'false');b.addEventListener('click',function(){dash.setParams({hm:k==='a'?'':k});});tg.append(b);});cardc.append(tg);
+var sl=el('div','bo-ysel'),sv=get(sel);sl.append(el('span','bo-cap',sel.y+(sel.y===live?', até agora':'')));sl.append(el('b',null,sv===null?ND:fmt(sv)));cardc.append(sl);
+var ch=el('div','bo-ychart'),ax=el('div','bo-yaxis');anos.forEach(function(o,i){var v=get(o),b=el('button','bo-ybar'),u=el('u');b.type='button';b.setAttribute('aria-pressed',o===sel?'true':'false');b.setAttribute('aria-label',o.y+': '+(v===null?ND:fmt(v)));b.setAttribute('title',o.y+': '+(v===null?ND:fmt(v)));
+u.style.height=(max&&v!==null?Math.max(1,v/max*100):0).toFixed(2)+'%';b.append(u);b.addEventListener('click',function(){dash.setParams({hy:i===anos.length-1?'':String(o.y)});});ch.append(b);
+var lastI=anos.length-1,lab=i===0||i===lastI||(o.y%5===0&&i>1&&lastI-i>1);ax.append(el('span',null,lab?String(o.y):''));});
+cardc.append(ch);cardc.append(ax);out.push(cardc);
+var q=el('div','bo-quad'),prev=anos[anos.indexOf(sel)-1];function cell(label,txt2){var d=el('div');d.append(el('small',null,label));var h=el('span','bo-hl-n');h.append(el('span','bo-numtxt',txt2));d.append(h);q.append(d);}
+cell('Espectadores',show('admissions',sel.a,'PT',false));if(sel.g)cell('Receita',show('gross',sel.g,'PT',false));
+if(prev&&prev.a&&sel.y!==live)cell('Face a '+prev.y,pct((sel.a/prev.a-1)*100,'PT'));
+if(sel.g&&sel.a)cell('Preço médio do bilhete',M.p[2](sel.g/sel.a));if(sel.le)cell('Filmes estreados',String(sel.le));if(sel.s)cell('Sessões',show('admissions',sel.s,'PT',false));if(sel.apt&&sel.a)cell('Quota do cinema português',M.q[2](sel.apt/sel.a*100));
+q.setAttribute('data-n',String(q.children.length));var qh=el('div','bo-dhead'),qd=el('div');qd.append(el('h2','bo-h2',String(sel.y)));qd.append(el('span','bo-cap','Toca numa barra para ver outro ano'));qh.append(qd);out.push(qh);out.push(q);}
+if(top.length){var th=el('div','bo-dhead'),td=el('div');td.append(el('h2','bo-h2','Os filmes mais vistos desde 2004'));th.append(td);out.push(th);split(top,10,'Mostrar os '+top.length+' filmes').forEach(function(e){out.push(e);});}
 box.replaceChildren.apply(box,out);});
 
 dash.draw('film',function(box){var id=P().film;if(!id){box.replaceChildren();return;}

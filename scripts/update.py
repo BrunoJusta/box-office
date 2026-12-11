@@ -424,6 +424,66 @@ def nationals(st, wb):
     return ano, sempre
 
 
+def history(st, wb):
+    """Historico desde 2004: os filmes mais vistos (folha do ficheiro de rankings) e os totais de cada ano
+    (ficheiro 'Exibidos e Estreados' do ICA, que e grande e so muda de vez em quando: le-se no maximo uma vez por semana).
+    Escreve historico.json."""
+    import openpyxl
+    hp = os.path.join(ROOT, 'historico.json')
+    old = json.load(open(hp, encoding='utf-8')) if os.path.exists(hp) else {}
+    h, rows = ranked(wb, 'MAIS_VISTOS_DESDE_2004')
+    ct, ca, cg, cr = col(h, 'titulo'), col(h, 'espectadores'), col(h, 'receita'), col(h, 'estreia')
+    try:
+        cd = col(h, 'realizador')
+    except KeyError:
+        cd = None
+    top = []
+    for r in rows:
+        if not isinstance(r[ca], (int, float)):
+            continue
+        d = day(r[cr])
+        o = dict(t=clean(r[ct]), a=int(r[ca]), g=int(round(r[cg])) if isinstance(r[cg], (int, float)) else None, d=d.isoformat() if d else '')
+        if cd is not None and r[cd]:
+            o['real'] = clean(str(r[cd]))
+        f = film_of(st, o['t'])
+        if f:
+            o['f'] = f
+        top.append(o)
+    today = datetime.date.today()
+    anos, lido = old.get('anos', []), old.get('lido', '')
+    if not anos or not lido or (today - datetime.date.fromisoformat(lido)).days >= 7:
+        page = get('https://www.ica-ip.pt/pt/downloads/exibicao-e-distribuicao/').decode('utf-8', 'replace')
+        links = sorted(set(re.findall(r'[^"\']*exibidos_e_estreados[^"\']*\.xlsx', page)))
+        if links:
+            url = links[-1] if links[-1].startswith('http') else 'https://www.ica-ip.pt' + links[-1]
+            w2 = openpyxl.load_workbook(io.BytesIO(get(url)), data_only=True, read_only=True)
+            rep_rows = [list(r) for r in w2['report'].iter_rows(values_only=True)]
+            hi = [i for i, r in enumerate(rep_rows) if any(slug(str(c or '')) == 'ano' for c in r)][0]
+            hh = rep_rows[hi]
+            cy = [i for i, c in enumerate(hh) if slug(str(c or '')) == 'ano'][0]
+            ix = dict(s=col(hh, 'sess'), le=col(hh, 'estreadas'), lx=col(hh, 'exibidas'), a=col(hh, 'espectadores'), g=col(hh, 'rec'))
+            try:
+                ix['apt'] = col(hh, 'espectadores', 'pt')
+            except KeyError:
+                pass
+            new = []
+            for r in rep_rows[hi + 1:]:
+                if len(r) > cy and isinstance(r[cy], (int, float)) and 2000 < int(r[cy]) < 2100 and isinstance(r[ix['a']], (int, float)):
+                    o = dict(y=int(r[cy]))
+                    for k, i in ix.items():
+                        if isinstance(r[i], (int, float)):
+                            o[k] = int(round(r[i]))
+                    new.append(o)
+            if len(new) >= 10:
+                anos, lido = new, today.isoformat()
+    if '--dry' not in sys.argv:
+        with open(hp, 'w', encoding='utf-8') as f:
+            json.dump(dict(lido=lido, top=top, anos=anos), f, ensure_ascii=False, separators=(',', ':'))
+            f.write('\n')
+    say('Historico:', len(top), 'filmes mais vistos desde 2004,', len(anos), 'anos de totais')
+    return top, anos
+
+
 def pt_title(st, pt, orig='', iso='', usix=None):
     """Devolve (titulo mostrado, chave do filme, titulo portugues para a pesquisa)."""
     pt = clean(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', clean(pt)))
@@ -643,6 +703,10 @@ def portugal(st, which=-1):
             nationals(st, wb)
         except Exception as e:
             say('Cinema portugues falhou:', repr(e)[:160])
+        try:
+            history(st, wb)
+        except Exception as e:
+            say('Historico falhou:', repr(e)[:160])
     pend = sorted(v['pt'] for v in st.titles.values() if v.get('auto') == 'pt')
     same = sum(1 for v in st.titles.values() if v.get('auto') == 'original' and v['title'] == v['pt'])
     say('Titulos: %d em portugues por falta de titulo ingles, %d iguais nas duas linguas' % (len(pend), same))
