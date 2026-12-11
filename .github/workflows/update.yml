@@ -28,7 +28,7 @@ jobs:
         run: python scripts/update.py
       - name: Ver o que mudou
         run: |
-          git add -A films.csv market.csv titles.json tmdb.json data
+          git add -A -- '*.csv' '*.json' data
           git diff --cached --stat
           git diff --cached -U0 -- films.csv | grep '^[+-]' | head -60 || true
       - name: Guardar

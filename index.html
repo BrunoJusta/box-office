@@ -199,6 +199,7 @@ body{margin:0;background-color:var(--color-bg)}
 .bo-bar .bo-toggle:not([hidden]){display:flex;min-width:0;box-sizing:border-box}
 .bo-bar #bo-country{flex:1 1 0}
 .bo-bar #bo-ptype{order:3;flex:1 0 100%}
+.bo-bar #bo-ano{order:4}
 .bo-bar .bo-tg{flex:1 1 auto;justify-content:center;padding:0 8px;height:40px}
 .bo-bar #bo-metric{margin-left:0}
 .bo-bar #bo-metric .bo-tg{padding:0 14px}
@@ -388,6 +389,7 @@ button.bo-hl{cursor:pointer}
 </form>
 </div>
 <div class='bo-bar' id='barra'>
+<div class='bo-toggle' id='bo-ano' role='group' aria-label='Ano dos dados' hidden></div>
 <div class='bo-toggle' id='bo-country' role='group' aria-label='País'><button type='button' class='bo-tg' data-country='PT' aria-pressed='true'>Portugal</button><button type='button' class='bo-tg' data-country='US' aria-pressed='false'>EUA</button><button type='button' class='bo-tg' data-country='WW' aria-pressed='false'>Mundo</button></div>
 <div class='bo-toggle' id='bo-ptype' role='group' aria-label='Tipo de período'><button type='button' class='bo-tg' data-ptype='week' aria-pressed='true'>Fim de semana</button><button type='button' class='bo-tg' data-ptype='fullweek' aria-pressed='false'>Semana</button><button type='button' class='bo-tg' data-ptype='month' aria-pressed='false'>Mês</button><button type='button' class='bo-tg' data-ptype='year' aria-pressed='false'>Ano</button></div>
 <div class='bo-toggle' id='bo-metric' role='group' aria-label='Medida'><button type='button' class='bo-tg' data-metric='admissions' aria-pressed='true' title='Espectadores'><span class='bo-ic' data-draw='ic' data-ic='users'></span><span class='bo-tgl'>Espectadores</span></button><button type='button' class='bo-tg' data-metric='gross' aria-pressed='false' title='Receita'><span class='bo-ic' data-draw='ic' data-ic='banknote'></span><span class='bo-tgl'>Receita</span></button></div>
@@ -455,9 +457,9 @@ if(b)b.addEventListener('click',function(){var t=root.getAttribute('data-theme')
 if(mq&&mq.addEventListener)mq.addEventListener('change',function(e){var s=null;try{s=localStorage.getItem('bo-theme');}catch(x){}if(s!=='dark'&&s!=='light')apply(e.matches?'dark':'light');});})();
 </script>
 <script>
-/* Camada de dados: le films.csv e market.csv da mesma pasta e guarda os filtros no endereco. */
+/* Camada de dados: le os ficheiros CSV da mesma pasta (films.csv e market.csv para o ano mais recente, films-AAAA.csv e market-AAAA.csv para os anteriores, conforme years.json) e guarda os filtros no endereco. */
 (function(){
-var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',film:'',fall:false};
+var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',film:'',fall:false,ano:''};
 var DATA={films:{status:'loading',data:[]},market:{status:'loading',data:[]},tmdb:{status:'loading',data:{}}};
 var CALC={},DRAW={},ON=[],PARAMS={};
 function readUrl(){var u=new URLSearchParams(location.search),o={};Object.keys(DEFAULTS).forEach(function(k){o[k]=u.has(k)?(typeof DEFAULTS[k]==='boolean'?u.get(k)==='1':u.get(k)):DEFAULTS[k];});return o;}
@@ -466,19 +468,22 @@ function parse(text){var lines=text.replace(/^\uFEFF/,'').trim().split(/\r?\n/),
 function run(name){document.querySelectorAll('[data-draw]').forEach(function(e){if(e.getAttribute('data-draw')!==name||e.closest('[hidden]'))return;try{DRAW[name](e);}catch(x){console.error(name,x);}});}
 function all(){ON.forEach(function(f){try{f();}catch(x){console.error(x);}});Object.keys(DRAW).forEach(run);}
 function load(id,file){return fetch(file,{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);var m=r.headers.get('last-modified');return r.text().then(function(t){DATA[id]={status:'ok',data:parse(t)};return m;});}).catch(function(){DATA[id]={status:'error',data:[]};return null;});}
+var YEARS=[],LOADED=null;
+function files(){var y=PARAMS.ano&&YEARS.indexOf(+PARAMS.ano)>0?PARAMS.ano:'';return y?['films-'+y+'.csv','market-'+y+'.csv']:['films.csv','market.csv'];}
+function loadData(){var f=files();if(LOADED===f[0]){all();return;}LOADED=f[0];DATA.films={status:'loading',data:[]};DATA.market={status:'loading',data:[]};window.dash.updated=null;all();
+Promise.all([load('films',f[0]),load('market',f[1])]).then(function(m){if(LOADED!==f[0])return;var d=m[0]?new Date(m[0]):null;if(d&&!isNaN(d)&&f[0]==='films.csv')window.dash.updated=d;all();});}
 PARAMS=readUrl();
 window.dash={colors:['#15803d','#c2410c'],
 data:function(id){if(CALC[id]){var c=CALC[id];return {status:'ok',data:c.fn.apply(null,c.inputs.map(function(i){return DATA[i]?DATA[i].data:[];}))};}return DATA[id]||{status:'missing',data:[]};},
 calc:function(id,o){CALC[id]=o;},onData:function(f){ON.push(f);},
 draw:function(name,f){if(f){DRAW[name]=f;return;}run(name);},
-params:function(){return Object.assign({},PARAMS);},
-setParams:function(o){Object.assign(PARAMS,o);writeUrl();all();},
+params:function(){return Object.assign({},PARAMS);},years:function(){return YEARS.slice();},
+setParams:function(o){Object.assign(PARAMS,o);writeUrl();loadData();},
 resetParams:function(){PARAMS=Object.assign({},DEFAULTS);writeUrl();all();},setLink:function(){},refresh:function(){}};
-window.addEventListener('popstate',function(){PARAMS=readUrl();all();});
+window.addEventListener('popstate',function(){PARAMS=readUrl();loadData();});
 document.addEventListener('DOMContentLoaded',function(){all();
 fetch('tmdb.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(o){DATA.tmdb={status:'ok',data:o||{}};all();}).catch(function(){DATA.tmdb={status:'error',data:{}};});
-Promise.all([load('films','films.csv'),load('market','market.csv')]).then(function(m){var d=m[0]?new Date(m[0]):null,e=document.getElementById('bo-updated');if(d&&!isNaN(d))window.dash.updated=d;all();
-if(false){e.textContent='Dados atualizados a '+new Intl.DateTimeFormat('pt-PT',{day:'numeric',month:'long',year:'numeric'}).format(d);e.hidden=false;}});});
+fetch('years.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(y){if(Array.isArray(y))YEARS=y.map(Number).filter(function(v){return v>2000;});}).catch(function(){}).then(loadData);});
 })();
 </script>
 <script>
@@ -561,6 +566,10 @@ dash.onData(function(){
 var q=query(),v=current(),m=metricOf(v);
 document.querySelectorAll('.bo-sum .bo-hl-n').forEach(function(e,i){pop(e,'k'+i,(v?v.id:'')+m);});
 var md=mode(),off=md!=='rank';
+var yrs=dash.years?dash.years():[],ycur=String(P().ano||yrs[0]||'');
+document.querySelectorAll('#bo-ano').forEach(function(g){g.hidden=off||yrs.length<2;
+if(g.getAttribute('data-n')!==yrs.join(',')){g.setAttribute('data-n',yrs.join(','));g.replaceChildren.apply(g,yrs.map(function(y){var b=el('button','bo-tg',String(y));b.type='button';b.setAttribute('data-ano',String(y));b.addEventListener('click',function(){dash.setParams({ano:String(y)===String(yrs[0])?'':String(y),view:'',film:'',all:false});});return b;}));}
+g.querySelectorAll('[data-ano]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-ano')===ycur?'true':'false');});});
 document.querySelectorAll('#sec-rank,#titulo,#barra,#sec-totais').forEach(function(s){s.hidden=off;});
 document.querySelectorAll('#sec-films').forEach(function(s){s.hidden=md!=='films';});
 document.querySelectorAll('#sec-film').forEach(function(s){s.hidden=md!=='film';});
