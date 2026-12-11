@@ -28,7 +28,7 @@ body{margin:0;background-color:var(--color-bg)}
 """
 shim="""/* Camada de dados: le os ficheiros CSV da mesma pasta (films.csv e market.csv para o ano mais recente, films-AAAA.csv e market-AAAA.csv para os anteriores, conforme years.json) e guarda os filtros no endereco. */
 (function(){
-var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',film:'',fall:false,ano:''};
+var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',film:'',fall:false,ano:'',dw:''};
 var DATA={films:{status:'loading',data:[]},market:{status:'loading',data:[]},tmdb:{status:'loading',data:{}}};
 var CALC={},DRAW={},ON=[],PARAMS={};
 function readUrl(){var u=new URLSearchParams(location.search),o={};Object.keys(DEFAULTS).forEach(function(k){o[k]=u.has(k)?(typeof DEFAULTS[k]==='boolean'?u.get(k)==='1':u.get(k)):DEFAULTS[k];});return o;}
