@@ -279,6 +279,9 @@ button.bo-hl{cursor:pointer}
 .bo-cbar em{font-style:normal;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap;height:16px}
 .bo-cbar[data-on] em{color:var(--ink);font-weight:600}
 .bo-axis{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:var(--mut)}
+.bo-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:-8px}
+.bo-ext{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;background-color:var(--chip);box-shadow:var(--sh);color:var(--ink);font-size:13px;text-decoration:none;white-space:nowrap}
+.bo-ext b{font-weight:600;font-variant-numeric:tabular-nums}
 .bo-part{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:8px}
 .bo-film .bo-part+*{margin-top:-8px}
 .bo-split{gap:12px}
@@ -735,6 +738,12 @@ var wk=weeks(pt,'admissions'),latest=views().filter(function(x){return x.country
 var c0=when(pt.length?pt:rs);if(c0&&!pt.length)c0='';if(c0)head.append(el('span','bo-cap',c0));
 if(wk.length&&latest&&wk[wk.length-1].r.view===latest.id&&wk[wk.length-1].k)head.append(el('span','bo-pill bo-lime',wk[wk.length-1].k+'.º este fim de semana'));
 out.push(top);
+var lk=el('div','bo-links'),qn=encodeURIComponent(nm);function ext(label,href,note){var x=el('a','bo-ext');x.href=href;x.target='_blank';x.rel='noopener';if(note){x.append(el('b',null,note));x.append(' ');}x.append(label+' ↗');lk.append(x);}
+if(tmf.id&&tmf.r)ext('TMDB','https://www.themoviedb.org/movie/'+tmf.id,tmf.r.toLocaleString('pt-PT',{minimumFractionDigits:1,maximumFractionDigits:1}));
+ext('IMDb',tmf.i?'https://www.imdb.com/title/'+tmf.i+'/':'https://www.imdb.com/find/?s=tt&q='+qn);
+ext('Letterboxd',tmf.id?'https://letterboxd.com/tmdb/'+tmf.id+'/':'https://letterboxd.com/search/films/'+qn+'/');
+ext('Rotten Tomatoes','https://www.rottentomatoes.com/search?search='+qn);
+out.push(lk);
 if(pt.length){var q1=quad();
 if(n(tot.pt_espectadores)!==null)q1.cell('Espectadores',mark(big(n(tot.pt_espectadores),'admissions','PT',false,false),'totais','pt_espectadores',id));
 if(n(tot.pt_receita)!==null)q1.cell('Receita',mark(big(n(tot.pt_receita),'gross','PT',false,false),'totais','pt_receita',id));
