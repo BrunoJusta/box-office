@@ -375,6 +375,55 @@ def day(v):
     return None
 
 
+def ranked(wb, name):
+    """Folha do ICA com uma tabela numerada: devolve o cabecalho e as linhas que comecam por um numero."""
+    rows = sheet(wb, name)
+    hi = [i for i, r in enumerate(rows) if r and slug(str(r[0] or '')).split('-')[0] == 'n'][0]
+    return rows[hi], [r for r in rows[hi + 1:] if str(r[0] or '').strip().isdigit() and r[1]]
+
+
+def film_of(st, pt):
+    """Chave do filme no site, se o titulo portugues ja for conhecido."""
+    return st.titles.get(slug(clean(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', clean(pt)))), {}).get('film', '')
+
+
+def nationals(st, wb):
+    """Cinema portugues: estreias nacionais do ano e os filmes nacionais mais vistos desde 2004. Escreve nacionais.json."""
+    def read(name, extra):
+        h, rows = ranked(wb, name)
+        ct, ca, cg, cr = col(h, 'titulo'), col(h, 'espectadores'), col(h, 'receita'), col(h, 'estreia')
+        opt = {}
+        for k, w in extra.items():
+            try:
+                opt[k] = col(h, w)
+            except KeyError:
+                pass
+        out = []
+        for r in rows:
+            if not isinstance(r[ca], (int, float)):
+                continue
+            d = day(r[cr])
+            o = dict(t=clean(r[ct]), a=int(r[ca]), g=int(round(r[cg])) if isinstance(r[cg], (int, float)) else None, d=d.isoformat() if d else '')
+            for k, i in opt.items():
+                if r[i] not in (None, ''):
+                    o[k] = int(r[i]) if isinstance(r[i], (int, float)) else clean(str(r[i]))
+            f = film_of(st, o['t'])
+            if f:
+                o['f'] = f
+            out.append(o)
+        return out
+    ano = read('ESTREIAS NACIONAIS', dict(tipo='tipo', real='realizador', prod='produtor', dist='distribuidor', s='sess'))
+    sempre = read('NACIONAIS', dict(tipo='tipo', real='realizador', s='sess'))
+    if not ano and not sempre:
+        raise ValueError('folhas de filmes nacionais sem dados')
+    if '--dry' not in sys.argv:
+        with open(os.path.join(ROOT, 'nacionais.json'), 'w', encoding='utf-8') as f:
+            json.dump(dict(ano=ano, sempre=sempre), f, ensure_ascii=False, separators=(',', ':'))
+            f.write('\n')
+    say('Cinema portugues:', len(ano), 'estreias nacionais do ano,', sum(o['a'] for o in ano), 'espectadores;', len(sempre), 'mais vistos desde 2004')
+    return ano, sempre
+
+
 def pt_title(st, pt, orig='', iso='', usix=None):
     """Devolve (titulo mostrado, chave do filme, titulo portugues para a pesquisa)."""
     pt = clean(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', clean(pt)))
@@ -589,6 +638,11 @@ def portugal(st, which=-1):
             st.add('PT', 'year', ylab, title, float(r[cg]), int(r[ca]), 0, dist=clean(r[cdist]), film=film, alt=alt)
         st.add_market('PT', 'year', ylab, yg, ya, 0)
         say('Portugal ano:', ylab, len(rows), 'filmes,', int(ya), 'espectadores,', int(yg), 'euros')
+    if which == -1:
+        try:
+            nationals(st, wb)
+        except Exception as e:
+            say('Cinema portugues falhou:', repr(e)[:160])
     pend = sorted(v['pt'] for v in st.titles.values() if v.get('auto') == 'pt')
     same = sum(1 for v in st.titles.values() if v.get('auto') == 'original' and v['title'] == v['pt'])
     say('Titulos: %d em portugues por falta de titulo ingles, %d iguais nas duas linguas' % (len(pend), same))

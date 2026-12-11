@@ -270,6 +270,19 @@ button.bo-hl{cursor:pointer}
 .bo-mark small{font-size:12px;color:var(--mut)}
 .bo-markl{display:flex;flex-wrap:wrap;gap:6px}
 .bo-markb{border:0;font-family:inherit;font-size:13px;color:var(--ink);background-color:var(--card);min-height:32px;padding:0 12px;border-radius:999px;cursor:pointer;text-align:left}
+.bo-nrow{border:0;margin:0;font-family:inherit;color:var(--ink);text-align:left;width:100%;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:14px 16px;border-radius:18px;background-color:var(--chip);box-shadow:var(--sh)}
+button.bo-nrow{cursor:pointer}
+.bo-nrow[data-p]{grid-template-columns:34px minmax(0,1fr) auto}
+.bo-nrow[data-p] .bo-thumb{grid-area:auto;grid-row:1 / 4;margin:0}
+.bo-nrow .bo-t,.bo-nrow .bo-num{grid-area:auto}
+.bo-nrow .bo-sub{grid-area:auto;grid-column:-3 / -1}
+.bo-nrow[data-p] .bo-sub{grid-column:2 / -1}
+.bo-nrow .bo-track{grid-area:auto;grid-column:-3 / -1;margin-top:4px}
+.bo-nrow[data-p] .bo-track{grid-column:2 / -1}
+.bo-more-d summary{cursor:pointer;list-style:none;align-self:center;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background-color:var(--chip);box-shadow:var(--sh);font-size:13px;width:max-content;margin:0 auto}
+.bo-more-d summary::-webkit-details-marker{display:none}
+.bo-more-d[open] summary{display:none}
+.bo-more-d .bo-dlist{margin-top:0}
 .bo-dlist{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
 .bo-drow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:14px 16px;border-radius:18px;background-color:var(--chip);box-shadow:var(--sh)}
 .bo-drow .bo-t{grid-area:auto}
@@ -380,7 +393,7 @@ button.bo-hl{cursor:pointer}
 <div class='bo-top'>
 <div class='bo-brand'>box office</div>
 <div class='bo-pages' role='group' aria-label='Página'><button type='button' class='bo-tg' data-page='rank' aria-pressed='true'>Ranking</button><button type='button' class='bo-tg' data-page='films' aria-pressed='false'>Filmes</button><button type='button' class='bo-tg' id='bo-navmore' popovertarget='bo-menu' aria-pressed='false'><span>Mais</span><span class='bo-ic' data-draw='ic' data-ic='chev'></span></button></div>
-<div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button></div>
+<div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button><button type='button' class='bo-mitem' data-goto='pt'>Cinema português</button></div>
 <form class='bo-searchbox' id='pesquisa' role='search'>
 <span class='bo-ic' data-draw='ic' data-ic='search'></span>
 <label class='bo-sr' for='bo-q'>Procurar um filme pelo nome</label>
@@ -426,6 +439,10 @@ button.bo-hl{cursor:pointer}
 
 <section class='bo-section' data-sec='dist' hidden>
 <div class='bo-recs' data-draw='dist' data-source='films'></div>
+</section>
+
+<section class='bo-section' data-sec='pt' hidden>
+<div class='bo-recs' data-draw='nacionais' data-source='films'></div>
 </section>
 
 <section class='bo-section' id='sec-film' hidden>
@@ -528,7 +545,7 @@ function TM(){var d=dash.data('tmdb');return (d&&d.status==='ok'&&d.data&&!Array
 function ttl(r){var t=TM()[r.film||r.id];return (t&&t.t)||r.title;}
 function poster(id,size,cls){var t=TM()[id];if(!t||!t.p)return null;var i=document.createElement('img');i.className=cls;i.src='https://image.tmdb.org/t/p/'+size+t.p;i.alt='';i.loading='lazy';i.decoding='async';return i;}
 function isNew(x){return x.ch===null&&x.cum!==null&&x.v!==null&&x.cum<=x.v;}
-var PAGES={records:'Recordes',dist:'Distribuidoras'};
+var PAGES={records:'Recordes',dist:'Distribuidoras',pt:'Cinema português'};
 function mode(){var p=P().page;return P().film?'film':(query()?'films':(p==='films'||PAGES[p]?p:'rank'));}
 
 var seen={};
@@ -756,6 +773,31 @@ if(vs.length){var cur=vs.filter(function(x){return x.id===P().dw;})[0]||vs[0],ix
 var dh=el('div','bo-dhead'),tx=el('div'),nav=el('span','bo-steps');tx.append(el('h2','bo-h2','No fim de semana'));tx.append(el('span','bo-cap',cur.period_label));
 function step(ic,label,to){var b=el('button','bo-round');b.type='button';b.setAttribute('aria-label',label);b.append(icon(ic));b.disabled=!to;if(to)b.addEventListener('click',function(){dash.setParams({dw:to.id===vs[0].id?'':to.id});});return b;}
 nav.append(step('left','Fim de semana anterior',vs[ix+1]||null));nav.append(step('right','Fim de semana seguinte',ix>0?vs[ix-1]:null));dh.append(tx);dh.append(nav);out.push(dh);if(w)out.push(w);}
+box.replaceChildren.apply(box,out);});
+
+function natList(list,max,first){var any=list.filter(function(o){return o.f&&TM()[o.f]&&TM()[o.f].p;}).length*2>=list.length,ol=el('ol','bo-dlist');
+list.forEach(function(o,i){var known=o.f&&rowsOf('totais').some(function(x){return x.id===o.f;}),b=el(known?'button':'div','bo-nrow'),li=el('li'),nm=known?ttl({film:o.f,title:o.t}):String(o.t).replace(/ [(](19|20)[0-9][0-9][)]$/,'');
+if(known){b.type='button';b.setAttribute('aria-label','Abrir a página de '+nm);b.addEventListener('click',function(){openFilm(o.f);});}
+if(any){b.setAttribute('data-p','1');b.append((o.f&&poster(o.f,'w92','bo-thumb'))||el('span','bo-thumb'));}
+var tt=el('span','bo-t');tt.append(el('span','bo-rk',(first+i)+'. '));tt.append(nm);b.append(tt);b.append(el('span','bo-num',show('admissions',o.a,'PT',true)));
+var bits=[];if(o.d)bits.push((first>1||!o.dist?'':'Estreia a ')+dmy(o.d));if(o.real)bits.push(o.real);if(o.dist)bits.push(o.dist);if(o.tipo&&o.tipo!=='Ficção')bits.push(o.tipo);
+b.append(el('span','bo-sub',bits.join(' · ')));var t=el('span','bo-track'),f=el('span','bo-fill');f.style.setProperty('--w',String(max?Math.max(0.01,o.a/max):0));t.append(f);b.append(t);li.append(b);ol.append(li);});return ol;}
+function split(list,keep,label){var max=list.length?list[0].a:0,out=[natList(list.slice(0,keep),max,1)];
+if(list.length>keep){var d=el('details','bo-more-d'),sm=el('summary',null,label);d.append(sm);d.append(natList(list.slice(keep),max,keep+1));out.push(d);}return out;}
+dash.draw('nacionais',function(box){var x=dash.extra?dash.extra('nacionais'):{status:'error'};
+if(x.status!=='ok'||!x.data){box.replaceChildren(el('p','bo-note',x.status==='error'?'Não foi possível carregar os dados do cinema português.':''));return;}
+var ano=(x.data.ano||[]).slice().sort(function(a,b){return b.a-a.a;}),sempre=(x.data.sempre||[]).slice().sort(function(a,b){return b.a-a.a;}),out=[];
+var yr=null;ano.forEach(function(o){if(o.d&&(!yr||o.d.slice(0,4)>yr))yr=o.d.slice(0,4);});
+var head=el('div','bo-rechead');head.append(el('h1',null,'Cinema português'));head.append(el('span','bo-cap','Filmes nacionais em sala'+(yr?' em '+yr:'')+' · Fonte: ICA'));out.push(head);
+if(ano.length){var sum=0;ano.forEach(function(o){sum+=o.a;});var mk=rowsOf('market').filter(function(r){return r.country==='PT'&&r.period==='year'&&n(r.admissions)!==null;})[0],grid=el('div','bo-recgrid');
+function card(cls,label,node,text){var c=el('div','bo-hl'+(cls?' '+cls:''));c.append(el('small',null,label));var h=el('span','bo-hl-n');h.append(node);c.append(h);if(text)c.append(el('span','bo-hl-t',text));grid.append(c);}
+card('bo-hl-first','Espectadores de filmes portugueses',big(sum,'admissions','PT',false,true),'');
+if(mk&&yr&&String(mk.period_label).indexOf(yr)>=0&&n(mk.admissions)>0)card('','Quota do mercado',el('span','bo-numtxt',(sum/n(mk.admissions)*100).toLocaleString('pt-PT',{minimumFractionDigits:1,maximumFractionDigits:1})+NB+'%'),'dos espectadores de todas as salas');
+card('','Filmes em sala',el('span','bo-numtxt',String(ano.length)),ano.filter(function(o){return o.tipo==='Documentário';}).length+' documentários');
+out.push(grid);var ph=el('div','bo-dhead'),pd=el('div');pd.append(el('h2','bo-h2','Os mais vistos'+(yr?' de '+yr:'')));ph.append(pd);out.push(ph);
+split(ano,10,'Mostrar os '+ano.length+' filmes').forEach(function(e){out.push(e);});}
+if(sempre.length){var sh=el('div','bo-dhead'),sd=el('div');sd.append(el('h2','bo-h2','Os mais vistos desde 2004'));sh.append(sd);out.push(sh);
+split(sempre,10,'Mostrar os '+sempre.length+' filmes').forEach(function(e){out.push(e);});}
 box.replaceChildren.apply(box,out);});
 
 dash.draw('film',function(box){var id=P().film;if(!id){box.replaceChildren();return;}
