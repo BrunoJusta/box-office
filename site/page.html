@@ -283,6 +283,11 @@ button.bo-nrow{cursor:pointer}
 .bo-more-d summary::-webkit-details-marker{display:none}
 .bo-more-d[open] summary{display:none}
 .bo-more-d .bo-dlist{margin-top:0}
+.bo-srow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:72px;box-sizing:border-box;padding:10px 16px 10px 12px;border-radius:18px;background-color:var(--chip);box-shadow:var(--sh);color:var(--ink);text-decoration:none}
+.bo-srow .bo-thumb{grid-area:auto;width:48px;height:72px;margin:0;border-radius:8px}
+.bo-srow .bo-t{grid-area:auto;display:block}
+.bo-srow small{display:block;font-size:12px;color:var(--mut);margin-top:2px}
+.bo-srow .bo-go{font-size:12px;color:var(--mut);white-space:nowrap}
 .bo-dlist{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
 .bo-drow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:14px 16px;border-radius:18px;background-color:var(--chip);box-shadow:var(--sh)}
 .bo-drow .bo-t{grid-area:auto}
@@ -393,7 +398,7 @@ button.bo-nrow{cursor:pointer}
 <div class='bo-top'>
 <div class='bo-brand'>box office</div>
 <div class='bo-pages' role='group' aria-label='Página'><button type='button' class='bo-tg' data-page='rank' aria-pressed='true'>Ranking</button><button type='button' class='bo-tg' data-page='films' aria-pressed='false'>Filmes</button><button type='button' class='bo-tg' id='bo-navmore' popovertarget='bo-menu' aria-pressed='false'><span>Mais</span><span class='bo-ic' data-draw='ic' data-ic='chev'></span></button></div>
-<div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button><button type='button' class='bo-mitem' data-goto='pt'>Cinema português</button></div>
+<div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button><button type='button' class='bo-mitem' data-goto='pt'>Cinema português</button><button type='button' class='bo-mitem' data-goto='soon'>Próximas estreias</button></div>
 <form class='bo-searchbox' id='pesquisa' role='search'>
 <span class='bo-ic' data-draw='ic' data-ic='search'></span>
 <label class='bo-sr' for='bo-q'>Procurar um filme pelo nome</label>
@@ -443,6 +448,10 @@ button.bo-nrow{cursor:pointer}
 
 <section class='bo-section' data-sec='pt' hidden>
 <div class='bo-recs' data-draw='nacionais' data-source='films'></div>
+</section>
+
+<section class='bo-section' data-sec='soon' hidden>
+<div class='bo-recs' data-draw='estreias'></div>
 </section>
 
 <section class='bo-section' id='sec-film' hidden>
@@ -545,7 +554,7 @@ function TM(){var d=dash.data('tmdb');return (d&&d.status==='ok'&&d.data&&!Array
 function ttl(r){var t=TM()[r.film||r.id];return (t&&t.t)||r.title;}
 function poster(id,size,cls){var t=TM()[id];if(!t||!t.p)return null;var i=document.createElement('img');i.className=cls;i.src='https://image.tmdb.org/t/p/'+size+t.p;i.alt='';i.loading='lazy';i.decoding='async';return i;}
 function isNew(x){return x.ch===null&&x.cum!==null&&x.v!==null&&x.cum<=x.v;}
-var PAGES={records:'Recordes',dist:'Distribuidoras',pt:'Cinema português'};
+var PAGES={records:'Recordes',dist:'Distribuidoras',pt:'Cinema português',soon:'Próximas estreias'};
 function mode(){var p=P().page;return P().film?'film':(query()?'films':(p==='films'||PAGES[p]?p:'rank'));}
 
 var seen={};
@@ -798,6 +807,20 @@ out.push(grid);var ph=el('div','bo-dhead'),pd=el('div');pd.append(el('h2','bo-h2
 split(ano,10,'Mostrar os '+ano.length+' filmes').forEach(function(e){out.push(e);});}
 if(sempre.length){var sh=el('div','bo-dhead'),sd=el('div');sd.append(el('h2','bo-h2','Os mais vistos desde 2004'));sh.append(sd);out.push(sh);
 split(sempre,10,'Mostrar os '+sempre.length+' filmes').forEach(function(e){out.push(e);});}
+box.replaceChildren.apply(box,out);});
+
+dash.draw('estreias',function(box){var x=dash.extra?dash.extra('estreias'):{status:'error'};
+if(x.status!=='ok'||!x.data){box.replaceChildren(el('p','bo-note',x.status==='error'?'Não foi possível carregar as próximas estreias.':''));return;}
+var DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],now=new Date(),today=now.getFullYear()+'-'+String(now.getMonth()+101).slice(1)+'-'+String(now.getDate()+100).slice(1);
+var list=(x.data.filmes||[]).filter(function(o){return o.d&&o.d>=today;}),out=[],head=el('div','bo-rechead');
+head.append(el('h1',null,'Próximas estreias'));head.append(el('span','bo-cap','Em Portugal, nas próximas duas semanas · Fonte: TMDB'));out.push(head);
+if(!list.length){out.push(el('p','bo-note','O TMDB não tem estreias registadas em Portugal para as próximas duas semanas.'));box.replaceChildren.apply(box,out);return;}
+var days={},order=[];list.forEach(function(o){if(!days[o.d]){days[o.d]=[];order.push(o.d);}days[o.d].push(o);});
+order.sort().forEach(function(d){var p=d.split('-'),dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2])),h=el('div','bo-dhead'),hd=el('div');hd.append(el('h2','bo-h2',DIAS[dt.getUTCDay()]+', '+(+p[2])+' '+MES[+p[1]-1]));h.append(hd);out.push(h);
+var ol=el('ol','bo-dlist');days[d].forEach(function(o){var li=el('li'),a=el('a','bo-srow'),w=el('span'),im=null;a.href='https://www.themoviedb.org/movie/'+o.id;a.target='_blank';a.rel='noopener';
+if(o.p){im=document.createElement('img');im.className='bo-thumb';im.src='https://image.tmdb.org/t/p/w154'+o.p;im.alt='';im.loading='lazy';im.decoding='async';}
+a.append(im||el('span','bo-thumb'));w.append(el('span','bo-t',o.t));if(o.pt)w.append(el('small',null,o.pt));a.append(w);a.append(el('span','bo-go','TMDB ↗'));li.append(a);ol.append(li);});out.push(ol);});
+out.push(el('p','bo-cap','As datas são preenchidas pela comunidade do TMDB. Os filmes maiores costumam estar certos; os mais pequenos podem faltar.'));
 box.replaceChildren.apply(box,out);});
 
 dash.draw('film',function(box){var id=P().film;if(!id){box.replaceChildren();return;}

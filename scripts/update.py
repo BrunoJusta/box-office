@@ -798,6 +798,45 @@ def tmdb(st):
     say('TMDB:', done, 'procurados agora,', len(out), 'filmes ligados de', len(films), ',', len(review), 'duvidosos em data/tmdb_review.json,', sum(1 for o in out.values() if o.get('p')), 'com cartaz,', rated, 'notas atualizadas')
 
 
+def upcoming(st):
+    """Proximas estreias em Portugal segundo o TMDB (datas preenchidas pela comunidade): duas semanas. Escreve estreias.json."""
+    key = os.environ.get('TMDB_API_KEY', '').strip()
+    if not key:
+        say('Estreias: sem chave do TMDB, fica como esta')
+        return
+    t = datetime.date.today()
+    end = t + datetime.timedelta(days=14)
+    res, page = [], 1
+    while page <= 4:
+        r = tm_get('/discover/movie', key, region='PT', language='pt-PT', sort_by='primary_release_date.asc', with_release_type='2|3', page=page,
+                   **{'release_date.gte': t.isoformat(), 'release_date.lte': end.isoformat()})
+        res += r.get('results', [])
+        if page >= int(r.get('total_pages') or 1):
+            break
+        page += 1
+    out, seen = [], set()
+    for m in res:
+        d = (m.get('release_date') or '')[:10]
+        if m.get('id') in seen or not d or not (t.isoformat() <= d <= end.isoformat()):
+            continue
+        seen.add(m['id'])
+        orig = clean(m.get('original_title') or '')
+        pt = clean(m.get('title') or '')
+        o = dict(id=m['id'], t=orig if orig and latin(orig) else pt, d=d, pop=round(float(m.get('popularity') or 0), 1))
+        if pt and slug(pt) != slug(o['t']):
+            o['pt'] = pt
+        if m.get('poster_path'):
+            o['p'] = m['poster_path']
+        out.append(o)
+    out.sort(key=lambda o: (o['d'], -o['pop']))
+    if '--dry' not in sys.argv:
+        with open(os.path.join(ROOT, 'estreias.json'), 'w', encoding='utf-8') as f:
+            json.dump(dict(de=t.isoformat(), ate=end.isoformat(), filmes=out), f, ensure_ascii=False, separators=(',', ':'))
+            f.write('\n')
+    say('Estreias:', len(out), 'filmes entre', t.isoformat(), 'e', end.isoformat())
+    return out
+
+
 def main():
     st = Store()
     before = (len(st.films), len(st.market))
@@ -844,6 +883,10 @@ def main():
         tmdb(st)
     except Exception as e:
         say('TMDB falhou:', str(e)[:160])
+    try:
+        upcoming(st)
+    except Exception as e:
+        say('Estreias falharam:', str(e)[:160])
     for r in st.films:
         for k in FH:
             r[k] = clean(r.get(k, ''))
