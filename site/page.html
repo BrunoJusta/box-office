@@ -237,7 +237,17 @@ button.bo-hl{cursor:pointer}
 .bo-fhead .bo-pill{font-size:12px;height:22px;padding:0 9px}
 .bo-quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background-color:var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--sh)}
 .bo-quad>div{background-color:var(--chip);padding:14px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.bo-quad small{font-size:12px;color:var(--mut)}
+.bo-quad small{font-size:12px;color:var(--mut);display:flex;align-items:center;gap:2px;min-height:18px}
+.bo-tipb{border:0;background:none;padding:0;margin:-8px 0;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;color:var(--mut);cursor:pointer;border-radius:999px}
+.bo-tipb .bo-ic svg{width:15px;height:15px}
+.bo-tip{position:fixed;inset:auto;margin:0;border:0;padding:14px 16px;border-radius:16px;background-color:var(--chip);color:var(--ink);box-shadow:0 12px 32px rgba(0,0,0,0.24),0 0 0 1px var(--line);font-size:13px;line-height:1.45;width:min(300px,calc(100vw - 24px));box-sizing:border-box}
+.bo-tip p{margin:0 0 8px}
+.bo-tip b{font-weight:600}
+.bo-tipc{display:flex;flex-direction:column;gap:4px;margin:0;padding-top:8px;border-top:1px solid var(--line)}
+.bo-tip .bo-tipc{margin:0}
+.bo-tipc>span{display:flex;justify-content:space-between;gap:12px}
+.bo-tipc>span>span{color:var(--mut)}
+.bo-tipc b{font-variant-numeric:tabular-nums;white-space:nowrap}
 .bo-quad>div:last-child:nth-child(odd){grid-column:1 / -1}
 .bo-white{background-color:var(--chip);box-shadow:var(--sh)}
 .bo-cardhead{display:flex;flex-direction:column;gap:2px}
@@ -882,7 +892,16 @@ function weeks(list,f){var w=list.filter(function(r){return r.period==='week';})
 w.best=null;w.forEach(function(o){var a=n(o.r[f]);o.k=a===null?null:films.filter(function(x){return x.view===o.r.view&&n(x[f])!==null&&n(x[f])>a;}).length+1;if(o.k!==null&&(w.best===null||o.k<w.best))w.best=o.k;});return w;}
 function opening(w){var op=null;w.forEach(function(o){var rel=o.r.release?Date.parse(o.r.release+'T00:00:00Z'):null;if(!op&&rel!==null&&rel>=o.s[0]-3*86400000&&rel<=o.s[1])op=o;});return op;}
 function legs(total,first){if(total===null||first===null||!(first>0)||total<first)return null;return el('span','bo-numtxt',(total/first).toLocaleString('pt-PT',{minimumFractionDigits:1,maximumFractionDigits:1})+'×');}
-function quad(){var q=el('div','bo-quad');q.cell=function(label,node){var d=el('div');d.append(el('small',null,label));var h=el('span','bo-hl-n');h.append(node);d.append(h);q.append(d);};return q;}
+var tipN=0;
+function quad(){var q=el('div','bo-quad');q.cell=function(label,node,tip){var d=el('div'),sm=el('small',null,label);d.append(sm);
+if(tip){tipN+=1;var id='bo-tip-'+tipN,b=el('button','bo-tipb'),p=el('div','bo-tip');b.type='button';b.setAttribute('aria-label','O que é o '+label.toLowerCase());b.setAttribute('title','Como é calculado');b.setAttribute('popovertarget',id);b.append(icon('info'));
+p.id=id;p.setAttribute('popover','');p.append.apply(p,tip);sm.append(b);d.append(p);
+p.addEventListener('toggle',function(ev){if(ev.newState!=='open')return;var r=b.getBoundingClientRect(),w=p.offsetWidth,h=p.offsetHeight,x=Math.max(12,Math.min(window.innerWidth-w-12,r.left-16)),y=r.bottom+8;if(y+h>window.innerHeight-12)y=Math.max(12,r.top-h-8);p.style.left=x+'px';p.style.top=y+'px';});}
+var h=el('span','bo-hl-n');h.append(node);d.append(h);q.append(d);};return q;}
+function legsTip(total,first,field,c,where){var m=(total/first).toLocaleString('pt-PT',{minimumFractionDigits:1,maximumFractionDigits:1})+'×',unit=field==='admissions'?' espectadores':'',p1=el('p'),p2=el('p'),p3=el('p','bo-tipc');
+p1.append(el('b',null,'Multiplicador'));p2.textContent='O total do filme a dividir pelo fim de semana de estreia. Quanto mais alto, mais tempo o filme aguentou em sala.';
+function line(k,v){var s=el('span');s.append(el('span',null,k));s.append(el('b',null,v));return s;}
+p3.append(line('Total '+where,show(field,total,c,false)+unit));p3.append(line('Fim de semana de estreia',show(field,first,c,false)+unit));p3.append(line('Total a dividir pela estreia',m));return [p1,p2,p3];}
 function chart(wk,f,c,title){var max=0,pk=0;wk.forEach(function(o,i){o.v=n(o.r[f])||0;if(o.v>max){max=o.v;pk=i;}});
 var card=el('section','bo-card bo-white'),hd=el('div','bo-cardhead');hd.append(el('h3','bo-h2',title));hd.append(el('span','bo-cap',(f==='gross'?'Receita':'Espectadores')+' por fim de semana'));card.append(hd);
 var ch=el('div',wk.length<=4?'bo-chart':'bo-chart bo-many'),few=wk.length<=4;ch.style.gap=(wk.length>8?4:10)+'px';
@@ -908,7 +927,7 @@ if(n(tot.pt_espectadores)!==null)q1.cell('Espectadores',mark(big(n(tot.pt_espect
 if(n(tot.pt_receita)!==null)q1.cell('Receita',mark(big(n(tot.pt_receita),'gross','PT',false,false),'totais','pt_receita',id));
 if(wk.length)q1.cell('Fins de semana no ranking',el('span','bo-numtxt',String(wk.length)));
 if(wk.best!==null)q1.cell('Melhor posição',el('span','bo-numtxt',wk.best+'.º'));
-var op1=wk.length>=2?opening(wk):null,lg1=op1?legs(n(tot.pt_espectadores),n(op1.r.admissions)):null;if(lg1)q1.cell('Multiplicador',lg1);
+var op1=wk.length>=2?opening(wk):null,lg1=op1?legs(n(tot.pt_espectadores),n(op1.r.admissions)):null;if(lg1)q1.cell('Multiplicador',lg1,legsTip(n(tot.pt_espectadores),n(op1.r.admissions),'admissions','PT','em Portugal'));
 if(q1.children.length){q1.setAttribute('data-n',String(q1.children.length));out.push(part('Em Portugal',''));out.push(q1);}
 if(wk.length>=2)out.push(chart(wk,wk.every(function(o){return n(o.r.admissions)!==null;})?'admissions':'gross','PT','Percurso em Portugal'));}
 var us=n(tot.eua_receita),ww=n(tot.mundo_receita);
@@ -918,7 +937,7 @@ if(us!==null)q2.cell('Receita',mark(big(us,'gross','US',false,false),'totais','e
 if(op&&n(op.r.gross)!==null)q2.cell('Fim de semana de estreia',mark(big(n(op.r.gross),'gross','US',false,false),'films','gross',op.r.id));
 if(uw.length)q2.cell('Fins de semana no ranking',el('span','bo-numtxt',String(uw.length)));
 if(uw.best!==null)q2.cell('Melhor posição',el('span','bo-numtxt',uw.best+'.º'));
-var lg2=op&&uw.length>=2?legs(us,n(op.r.gross)):null;if(lg2)q2.cell('Multiplicador',lg2);
+var lg2=op&&uw.length>=2?legs(us,n(op.r.gross)):null;if(lg2)q2.cell('Multiplicador',lg2,legsTip(us,n(op.r.gross),'gross','US','nos EUA'));
 if(q2.children.length){q2.setAttribute('data-n',String(q2.children.length));out.push(part('Nos EUA',when(usr)));out.push(q2);}
 if(uw.length>=2)out.push(chart(uw,'gross','US','Percurso nos EUA'));}
 if(ww!==null){var wr=rs.filter(function(r){return r.country==='WW';})[0],q3=quad(),pos=wr?films.filter(function(x){return x.view===wr.view&&n(x.gross)!==null&&n(x.gross)>n(wr.gross);}).length+1:null;
