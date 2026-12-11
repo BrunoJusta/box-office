@@ -92,8 +92,16 @@ def key_us(t):
 
 class Store:
     def __init__(self):
-        self.films = list(csv.DictReader(open(os.path.join(ROOT, 'films.csv'), encoding='utf-8'), delimiter=';'))
-        self.market = list(csv.DictReader(open(os.path.join(ROOT, 'market.csv'), encoding='utf-8'), delimiter=';'))
+        # films.csv e market.csv tem o ano mais recente; os anos anteriores ficam em films-AAAA.csv e market-AAAA.csv
+        self.films, self.market = [], []
+        for name, rows in (('films', self.films), ('market', self.market)):
+            for f in [name + '.csv'] + sorted(x for x in os.listdir(ROOT) if re.fullmatch(name + r'-20\d\d\.csv', x)):
+                if os.path.exists(os.path.join(ROOT, f)):
+                    rows += list(csv.DictReader(open(os.path.join(ROOT, f), encoding='utf-8'), delimiter=';'))
+        for i, r in enumerate(self.films, 1):
+            r['id'] = 'f%03d' % i
+        for i, r in enumerate(self.market, 1):
+            r['id'] = 'm%02d' % i
         self.n = max([int(r['id'][1:]) for r in self.films] + [0])
         self.m = max([int(re.sub(r'\D', '', r['id']) or 0) for r in self.market] + [0])
         tp = os.path.join(ROOT, 'titles.json')
@@ -169,17 +177,26 @@ class Store:
         def k(r):
             y, m, d = when(r['period_label'])
             return (co.get(r['country'], 9), po.get(r['period'], 9), -y, -m, -d)
+        # a mesma linha lida duas vezes (semana que atravessa dois anos, ficheiro lido duas vezes): fica a ultima
+        last = {}
+        for i, r in enumerate(self.films):
+            last[(r['view'], r['title'], r['release'])] = i
+        self.films = [r for i, r in enumerate(self.films) if last[(r['view'], r['title'], r['release'])] == i]
         self.films = [r for _, r in sorted(enumerate(self.films), key=lambda x: (k(x[1]), x[0]))]
         self.market = [r for _, r in sorted(enumerate(self.market), key=lambda x: (k(x[1]), x[0]))]
-        for i, r in enumerate(self.films, 1):
-            r['id'] = 'f%03d' % i
-        for i, r in enumerate(self.market, 1):
-            r['id'] = 'm%02d' % i
-        for name, rows, head in (('films.csv', self.films, FH), ('market.csv', self.market, MH)):
-            with open(os.path.join(ROOT, name), 'w', newline='', encoding='utf-8') as f:
-                w = csv.DictWriter(f, fieldnames=head, delimiter=';', quoting=csv.QUOTE_NONE, escapechar='\\')
-                w.writeheader()
-                w.writerows(rows)
+        years = sorted({when(r['period_label'])[0] for r in self.films if when(r['period_label'])[0]}, reverse=True)
+        for name, rows, head, pat in (('films', self.films, FH, 'f%03d'), ('market', self.market, MH, 'm%02d')):
+            for y in years:
+                part = [dict(r) for r in rows if when(r['period_label'])[0] == y or (y == years[0] and not when(r['period_label'])[0])]
+                for i, r in enumerate(part, 1):
+                    r['id'] = pat % i
+                with open(os.path.join(ROOT, name + ('.csv' if y == years[0] else '-%d.csv' % y)), 'w', newline='', encoding='utf-8') as f:
+                    w = csv.DictWriter(f, fieldnames=head, delimiter=';', quoting=csv.QUOTE_NONE, escapechar='\\')
+                    w.writeheader()
+                    w.writerows(part)
+        with open(os.path.join(ROOT, 'years.json'), 'w', encoding='utf-8') as f:
+            json.dump(years, f)
+            f.write('\n')
         with open(os.path.join(ROOT, 'titles.json'), 'w', encoding='utf-8') as f:
             json.dump(self.titles, f, ensure_ascii=False, indent=1, sort_keys=True)
             f.write('\n')
@@ -226,8 +243,8 @@ def chart(cache, kind, fri, today):
     return cache.get(k)
 
 
-def us(st, today):
-    year = (today - datetime.timedelta(days=3)).year
+def us(st, today, year=None):
+    year = year or (today - datetime.timedelta(days=3)).year
     cp = os.path.join(ROOT, 'data', 'us_charts.json')
     cache = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
     price = ticket_price(st)
@@ -283,7 +300,7 @@ def ticket_price(st):
     return 11.96
 
 
-def us_year_fetch(st, y):
+def us_year_fetch(st, y, need=20):
     """Le o top anual dos EUA e guarda estreia e distribuidor de cada filme para as outras vistas."""
     page = get('https://www.the-numbers.com/market/%d/top-grossing-movies' % y).decode('utf-8', 'replace')
     t = [x for x in tables(page) if x and 'Movie' in x[0] and 'Tickets Sold' in x[0]][0]
@@ -300,7 +317,7 @@ def us_year_fetch(st, y):
         dist = r[h.index('Distributor')]
         dist = '' if dist.endswith('…') or dist.endswith('...') else dist
         out.append(dict(title=r[h.index('Movie')], gross=num(r[gi]), tickets=num(r[h.index('Tickets Sold')]), release=rel, distributor=dist))
-    if len(out) < 20:
+    if len(out) < need:
         raise ValueError('tabela anual com poucas linhas')
     for o in out:
         st.usmeta[st.fulltitle(o['title'])] = dict(release=o['release'], distributor=o['distributor'])
@@ -321,13 +338,13 @@ def us_year(st, upto, ytot=0, rows=None):
     say('EUA ano:', lab, len(rows), 'filmes')
 
 
-def world(st, upto):
+def world(st, upto, need=20):
     y = upto.year
     page = get('https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-%d' % y).decode('utf-8', 'replace')
     t = [x for x in tables(page) if x and 'Movie' in x[0] and 'Worldwide Box Office' in x[0]][0]
     h = t[0]
     rows = [r for r in t[1:] if len(r) == len(h) and num(r[h.index('Worldwide Box Office')])]
-    if len(rows) < 20:
+    if len(rows) < need:
         raise ValueError('tabela mundial com poucas linhas')
     lab = '%d até %d %s' % (y, upto.day, MES[upto.month - 1])
     st.drop(lambda r: r['country'] == 'WW' and r['period'] == 'year' and str(y) in r['period_label'])
@@ -398,13 +415,17 @@ def base(t):
     return slug(re.sub(r'\s*\((19|20)\d\d\)\s*$', '', clean(t)))
 
 
-def portugal(st):
+def portugal(st, which=-1):
+    """which=-1 le o ficheiro do ano mais recente do ICA; which=-2 le o do ano anterior, para o fechar em janeiro."""
     import openpyxl
     page = get('https://www.ica-ip.pt/pt/downloads/box-office/').decode('utf-8', 'replace')
     links = sorted(set(re.findall(r'[^"\']*rankings_\d{4}[^"\']*\.xlsx', page)), key=lambda u: re.search(r'rankings_(\d{4})', u).group(1))
     if not links:
         raise ValueError('ficheiro de rankings do ICA nao encontrado')
-    url = links[-1] if links[-1].startswith('http') else 'https://www.ica-ip.pt' + links[-1]
+    if len(links) < -which:
+        say('ICA: nao ha ficheiro do ano anterior para fechar')
+        return
+    url = links[which] if links[which].startswith('http') else 'https://www.ica-ip.pt' + links[which]
     say('ICA:', url)
     wb = openpyxl.load_workbook(io.BytesIO(get(url)), data_only=True)
     usix = st.us_index()
@@ -465,7 +486,9 @@ def portugal(st):
         sun = max(ends, key=ends.get)
         out.append((sun, rows, c_rel, c_g, c_a))
     out.sort(key=lambda x: x[0])
-    year = out[-1][0].year
+    # o ano do ficheiro e o da maioria dos fins de semana (o ultimo pode acabar ja em janeiro do ano seguinte)
+    ys = [x[0].year for x in out]
+    year = max(set(ys), key=ys.count)
     # o fim de semana mais recente primeiro, para os titulos originais ficarem registados
     for r in out[-1][1]:
         resolve(clean(r[1]))
@@ -699,17 +722,36 @@ def main():
     before = (len(st.films), len(st.market))
     failed = []
     today = datetime.date.today()
+    year = (today - datetime.timedelta(days=3)).year
     upto, ytot = today - datetime.timedelta(days=1), 0
+    # nas primeiras semanas do ano as listas anuais tem poucos filmes: nao e uma falha
+    need = 20 if (today - datetime.date(year, 1, 1)).days > 45 else 1
+    # em janeiro fecha-se primeiro o ano anterior: ultimas semanas, totais finais e ficheiro do ICA desse ano
+    if today.month == 1 and year == today.year:
+        py, end = year - 1, datetime.date(year - 1, 12, 31)
+        steps = []
+        try:
+            pupto, pytot = us(st, today, py)
+            steps.append(('EUA ano', lambda: us_year(st, end, pytot, us_year_fetch(st, py))))
+        except Exception as e:
+            failed.append('Fecho de %d, EUA semanas: %s' % (py, repr(e)[:200]))
+        steps += [('Mundo', lambda: world(st, end)), ('Portugal', lambda: portugal(st, -2))]
+        for name, fn in steps:
+            try:
+                fn()
+            except Exception as e:
+                failed.append('Fecho de %d, %s: %s' % (py, name, repr(e)[:200]))
+        say('Fecho de', py, 'feito')
     yrows = None
     try:
-        yrows = us_year_fetch(st, (today - datetime.timedelta(days=3)).year)
+        yrows = us_year_fetch(st, year, need)
     except Exception as e:
         failed.append('EUA ano (leitura): ' + repr(e)[:200])
     try:
-        upto, ytot = us(st, today)
+        upto, ytot = us(st, today, year)
     except Exception as e:
         failed.append('EUA semanas: ' + repr(e)[:200])
-    for name, fn in (('EUA ano', lambda: us_year(st, upto, ytot, yrows)), ('Mundo', lambda: world(st, upto)), ('Portugal', lambda: portugal(st))):
+    for name, fn in (('EUA ano', lambda: us_year(st, upto, ytot, yrows)), ('Mundo', lambda: world(st, upto, need)), ('Portugal', lambda: portugal(st))):
         try:
             fn()
         except Exception as e:
@@ -735,7 +777,7 @@ def main():
         os.remove(flag)
     if failed:
         open(flag, 'w', encoding='utf-8').write('\n'.join(failed) + '\n')
-    if len(failed) == 4:
+    if len([f for f in failed if not f.startswith('Fecho')]) == 4:
         sys.exit(1)
 
 
