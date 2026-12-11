@@ -654,7 +654,17 @@ def tmdb(st):
         title = m.get('original_title') or m.get('title') or ''
         if not latin(title):
             title = tm_get('/movie/%d' % m['id'], key, language='en-US').get('title') or title
-        return dict(s='ok', id=m['id'], t=clean(title), pt=clean(m.get('title') or ''), p=m.get('poster_path') or '', y=(m.get('release_date') or '')[:4], d=today.isoformat())
+        e = dict(s='ok', id=m['id'], t=clean(title), pt=clean(m.get('title') or ''), p=m.get('poster_path') or '', y=(m.get('release_date') or '')[:4], d=today.isoformat())
+        if 'imdb_id' in m:
+            rate(e, m)
+        return e
+
+    def rate(e, m):
+        # nota e numero de votos do TMDB, e o codigo do IMDb para a ligacao direta
+        e['i'] = m.get('imdb_id') or ''
+        e['r'] = round(float(m.get('vote_average') or 0), 1)
+        e['n'] = int(m.get('vote_count') or 0)
+        e['rd'] = today.isoformat()
 
     for fid in (todo if key else [])[:1500]:
         f = films[fid]
@@ -694,6 +704,17 @@ def tmdb(st):
         except Exception as e:
             say('TMDB parou:', str(e)[:160])
             break
+    # ligacoes e notas: o codigo do IMDb so vem na ficha do filme; as notas refrescam de 14 em 14 dias
+    stale = [fid for fid, c in cache.items() if fid in films and c.get('s') == 'ok' and c.get('id') and ('i' not in c or (today - datetime.date.fromisoformat(c.get('rd', '2000-01-01'))).days >= 14)]
+    rated = 0
+    for fid in (stale if key else [])[:1200]:
+        try:
+            rate(cache[fid], tm_get('/movie/%d' % int(cache[fid]['id']), key, language='pt-PT'))
+            rated += 1
+            time.sleep(0.03)
+        except Exception as e:
+            say('TMDB notas pararam:', str(e)[:160])
+            break
     os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
     out, review = {}, []
     for fid, f in films.items():
@@ -707,6 +728,12 @@ def tmdb(st):
                 o['pt'] = pt
             if c.get('p'):
                 o['p'] = c['p']
+            if c.get('id'):
+                o['id'] = c['id']
+            if c.get('i'):
+                o['i'] = c['i']
+            if c.get('r') and c.get('n', 0) >= 10:
+                o['r'] = c['r']
             out[fid] = o
         elif c.get('s') == 'review':
             review.append(dict(film=fid, titulos=f['titles'], ano=f['year'], candidatos=c.get('c', [])))
@@ -714,7 +741,7 @@ def tmdb(st):
         json.dump(cache, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
         json.dump(review, open(os.path.join(ROOT, 'data', 'tmdb_review.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         json.dump(out, open(os.path.join(ROOT, 'tmdb.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
-    say('TMDB:', done, 'procurados agora,', len(out), 'filmes ligados de', len(films), ',', len(review), 'duvidosos em data/tmdb_review.json,', sum(1 for o in out.values() if o.get('p')), 'com cartaz')
+    say('TMDB:', done, 'procurados agora,', len(out), 'filmes ligados de', len(films), ',', len(review), 'duvidosos em data/tmdb_review.json,', sum(1 for o in out.values() if o.get('p')), 'com cartaz,', rated, 'notas atualizadas')
 
 
 def main():
