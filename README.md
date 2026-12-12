@@ -59,6 +59,8 @@ O site tem `manifest.webmanifest` e ícones (`favicon.svg`, `apple-touch-icon.pn
 
 ## Como o site é feito
 
+As regras de design (cores, tipografia, componentes, filtros) estão em [DESIGN.md](DESIGN.md). Qualquer alteração visual segue esse documento.
+
 - `site/page.html` é a página (HTML, CSS e JavaScript). `python scripts/build.py` gera o `index.html` a partir dela. Não editar o `index.html` à mão.
 - `scripts/update.py` vai buscar os dados e é corrido pela GitHub Action.
 - `films.csv` e `market.csv` têm o ano mais recente. Quando o ano muda, o anterior passa para `films-AAAA.csv` e `market-AAAA.csv`, e `years.json` lista os anos disponíveis. O site mostra um filtro de ano quando há mais de um.
