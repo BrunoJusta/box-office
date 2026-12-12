@@ -848,10 +848,10 @@ dash.draw('estreias',function(box){var x=dash.extra?dash.extra('estreias'):{stat
 if(x.status!=='ok'||!x.data){box.replaceChildren(el('p','bo-note',x.status==='error'?'Não foi possível carregar as próximas estreias.':''));return;}
 var DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],now=new Date(),today=now.getFullYear()+'-'+String(now.getMonth()+101).slice(1)+'-'+String(now.getDate()+100).slice(1);
 var list=(x.data.filmes||[]).filter(function(o){return o.d&&o.d>=today;}),out=[],head=el('div','bo-rechead');
-head.append(el('h1',null,'Próximas estreias'));head.append(el('span','bo-cap','Em Portugal, nas próximas duas semanas · Fonte: TMDB'));out.push(head);
-if(!list.length){out.push(el('p','bo-note','O TMDB não tem estreias registadas em Portugal para as próximas duas semanas.'));box.replaceChildren.apply(box,out);return;}
+head.append(el('h1',null,'Próximas estreias'));head.append(el('span','bo-cap','Em Portugal, nos próximos dois meses · Fonte: TMDB'));out.push(head);
+if(!list.length){out.push(el('p','bo-note','O TMDB não tem estreias registadas em Portugal para os próximos dois meses.'));box.replaceChildren.apply(box,out);return;}
 var days={},order=[];list.forEach(function(o){if(!days[o.d]){days[o.d]=[];order.push(o.d);}days[o.d].push(o);});
-order.sort().forEach(function(d){var p=d.split('-'),dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2])),h=el('div','bo-dhead'),hd=el('div');hd.append(el('h2','bo-h2',DIAS[dt.getUTCDay()]+', '+(+p[2])+' '+MES[+p[1]-1]));h.append(hd);out.push(h);
+order.sort().forEach(function(d){var p=d.split('-'),dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2])),h=el('div','bo-dhead'),hd=el('div');hd.append(el('h2','bo-h2',DIAS[dt.getUTCDay()]+', '+(+p[2])+' '+MES[+p[1]-1]+(+p[0]!==now.getFullYear()?' '+p[0]:'')));h.append(hd);out.push(h);
 var ol=el('ol','bo-dlist');days[d].forEach(function(o){var li=el('li'),a=el('a','bo-srow'),w=el('span'),im=null;a.href='https://www.themoviedb.org/movie/'+o.id;a.target='_blank';a.rel='noopener';
 if(o.p){im=document.createElement('img');im.className='bo-thumb';im.src='https://image.tmdb.org/t/p/w154'+o.p;im.alt='';im.loading='lazy';im.decoding='async';}
 a.append(im||el('span','bo-thumb'));w.append(el('span','bo-t',o.t));if(o.pt)w.append(el('small',null,o.pt));a.append(w);a.append(el('span','bo-go','TMDB ↗'));li.append(a);ol.append(li);});out.push(ol);});

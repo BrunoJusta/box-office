@@ -10,6 +10,7 @@ Regras:
   - cada fonte e independente: se uma falhar, as outras atualizam na mesma
   - titles.json guarda as correspondencias de titulos e pode ser corrigido a mao
 """
+import calendar
 import csv, datetime, difflib, html, io, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -863,15 +864,17 @@ def tmdb(st):
 
 
 def upcoming(st):
-    """Proximas estreias em Portugal segundo o TMDB (datas preenchidas pela comunidade): duas semanas. Escreve estreias.json."""
+    """Proximas estreias em Portugal segundo o TMDB (datas preenchidas pela comunidade): dois meses. Escreve estreias.json."""
     key = os.environ.get('TMDB_API_KEY', '').strip()
     if not key:
         say('Estreias: sem chave do TMDB, fica como esta')
         return
     t = datetime.date.today()
-    end = t + datetime.timedelta(days=14)
+    m2 = t.month + 2
+    y2, m2 = t.year + (m2 - 1) // 12, (m2 - 1) % 12 + 1
+    end = datetime.date(y2, m2, min(t.day, calendar.monthrange(y2, m2)[1]))
     res, page = [], 1
-    while page <= 4:
+    while page <= 12:
         r = tm_get('/discover/movie', key, region='PT', language='pt-PT', sort_by='primary_release_date.asc', with_release_type='2|3', page=page,
                    **{'release_date.gte': t.isoformat(), 'release_date.lte': end.isoformat()})
         res += r.get('results', [])
