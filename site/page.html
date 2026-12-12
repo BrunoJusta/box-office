@@ -321,7 +321,16 @@ button.bo-nrow{cursor:pointer}
 .bo-all summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:2px;border-radius:8px}
 .bo-all summary::-webkit-details-marker{display:none}
 .bo-all[open] summary{margin-bottom:8px}
-.bo-foot{display:flex;justify-content:center;padding:4px 0}
+.bo-foot{margin-top:16px;padding:16px 0 20px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.bo-foot1{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px}
+.bo-footn{font-family:var(--display,inherit);font-size:16px;font-weight:600;letter-spacing:-0.03em}
+.bo-footb{border:0;background:none;margin:0 -8px 0 0;padding:0 8px;min-height:40px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;border-radius:10px}
+.bo-footb:hover{background-color:var(--card)}
+.bo-foot2{margin:0;font-size:12px;line-height:1.5;color:var(--mut)}
+.bo-foot2 a{color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--mut) 40%,transparent);text-underline-offset:3px}
+.bo-foot2 a:hover{color:var(--ink)}
+.bo-hl-y{font-size:32px;line-height:1}
+.bo-hl-t b{font-weight:600;font-variant-numeric:tabular-nums}
 .bo-about{position:fixed;inset:0;margin:auto 12px 12px;box-sizing:border-box;width:auto;max-width:480px;max-height:85dvh;overflow-y:auto;border:0;padding:18px;border-radius:24px;background-color:var(--chip);color:var(--ink);box-shadow:0 18px 48px rgba(0,0,0,0.28);font-size:13px;line-height:1.45}
 .bo-about::backdrop{background-color:rgba(0,0,0,0.4)}
 .bo-about h2{margin:0 44px 10px 0;font-family:var(--display,inherit);font-size:20px;font-weight:500;letter-spacing:-0.02em}
@@ -477,7 +486,8 @@ button.bo-nrow{cursor:pointer}
 <div class='bo-scroll'><table class='bo-table' id='tabela-totais' data-source='market' data-row-key='id'><thead><tr><th data-field='period_label'>Período</th><th data-field='admissions'>Espectadores</th><th data-field='gross'>Receita</th></tr></thead><tbody data-draw='mrows'></tbody></table></div>
 </div>
 
-<div class='bo-foot'><button type='button' class='bo-pillbtn' data-about>Sobre os dados</button></div>
+<footer class='bo-foot'><div class='bo-foot1'><span class='bo-footn'>box office</span><button type='button' class='bo-footb' data-about>Sobre os dados</button></div>
+<p class='bo-foot2'><span data-draw='footupd'></span>Dados do <a href='https://www.ica-ip.pt/pt/downloads/box-office/' target='_blank' rel='noopener'>ICA</a>, <a href='https://www.the-numbers.com/' target='_blank' rel='noopener'>The Numbers</a> e <a href='https://www.themoviedb.org/' target='_blank' rel='noopener'>TMDB</a></p></footer>
 <dialog class='bo-about' id='bo-about' aria-labelledby='bo-about-t'>
 <button type='button' class='bo-round bo-x' id='bo-about-x' aria-label='Fechar'><span class='bo-ic' data-draw='ic' data-ic='x'></span></button>
 <h2 id='bo-about-t'>Sobre os dados</h2>
@@ -658,6 +668,7 @@ if(d)bits.push(d);else if(v.period==='month')bits.push('Soma das semanas do mês
 bits.push('Fonte: '+(v.country==='PT'?'ICA':'The Numbers'));if(dash.updated)bits.push('Atualizado a '+dash.updated.getDate()+' '+MES[dash.updated.getMonth()]);
 e.replaceChildren(el('span',null,bits.join(' · ')),icon('info'));});
 dash.draw('updated',function(e){e.textContent=dash.updated?'Atualizado a '+dash.updated.getDate()+' '+MES[dash.updated.getMonth()]+' '+dash.updated.getFullYear()+'. Há dados novos às segundas, terças e quintas.':'Há dados novos às segundas, terças e quintas.';});
+dash.draw('footupd',function(e){e.textContent=dash.updated?'Atualizado a '+dash.updated.getDate()+' '+MES[dash.updated.getMonth()]+' '+dash.updated.getFullYear()+' · ':'';});
 dash.draw('tmdbsrc',function(e){if(!Object.keys(TM()).length){e.replaceChildren();return;}var p=el('p','bo-src'),a=el('a',null,'TMDB ↗');a.href='https://www.themoviedb.org/';a.target='_blank';a.rel='noopener';p.append(el('span',null,'Títulos e cartazes'),a);
 e.replaceChildren(p,el('p','bo-cap','Este site usa a API do TMDB, mas não é apoiado nem certificado pelo TMDB.'));});
 dash.draw('count',function(e){var v=current();e.textContent=v?(v.filmes===1?'1 filme':v.filmes+' filmes'):'';});
@@ -851,8 +862,10 @@ var full=anos.filter(function(o){return o.y!==live;}),best=null,worst=null;full.
 var grid=el('div','bo-recgrid');function card(cls,label,node,text){var c=el('div','bo-hl'+(cls?' '+cls:''));c.append(el('small',null,label));var h=el('span','bo-hl-n');h.append(node);c.append(h);if(text)c.append(el('span','bo-hl-t',text));grid.append(c);}
 var cur=anos[anos.length-1],ref=anos.filter(function(o){return o.y===2019;})[0];
 card('bo-hl-first',cur.y===live?cur.y+', até agora':String(cur.y),big(cur.a,'admissions','PT',false,true),ref&&ref.a?Math.round(cur.a/ref.a*100)+NB+'% do que foi 2019, o último ano antes da pandemia':'');
-if(best)card('','Melhor ano',big(best.a,'admissions','PT',false,false),String(best.y));
-if(worst)card('','Pior ano',big(worst.a,'admissions','PT',false,false),String(worst.y));
+function ycard(label,o,note){var c=el('div','bo-hl');c.append(el('small',null,label));var h=el('span','bo-hl-n bo-hl-y');h.append(el('span','bo-numtxt',String(o.y)));c.append(h);var t=el('span','bo-hl-t');t.append(el('b',null,show('admissions',o.a,'PT',false)),' espectadores');c.append(t);if(note)c.append(el('span','bo-hl-d',note));grid.append(c);}
+function drop(o){var prev=anos.filter(function(x){return x.y===o.y-1;})[0];if(!prev||!prev.a||o.a>=prev.a)return '';var txt='menos '+pct((o.a/prev.a-1)*100,'PT').slice(1)+' do que em '+prev.y;return o.y===2020?'O primeiro ano da pandemia: '+txt:txt.charAt(0).toUpperCase()+txt.slice(1);}
+if(best)ycard('Melhor ano',best,'O valor mais alto desde '+anos[0].y);
+if(worst)ycard('Pior ano',worst,drop(worst));
 out.push(grid);
 var cardc=el('section','bo-card bo-white'),tg=el('div','bo-hm');tg.setAttribute('role','group');tg.setAttribute('aria-label','Medida do gráfico');
 Object.keys(M).forEach(function(k){var b=el('button','bo-sortb',M[k][0]);b.type='button';b.setAttribute('aria-pressed',k===hm?'true':'false');b.addEventListener('click',function(){dash.setParams({hm:k==='a'?'':k});});tg.append(b);});cardc.append(tg);
