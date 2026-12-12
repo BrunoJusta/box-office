@@ -211,8 +211,6 @@ button.bo-hl{cursor:pointer}
 .bo-thumb{grid-area:p;display:block;width:34px;height:51px;border-radius:7px;object-fit:cover;background-color:var(--card);align-self:start;margin-top:2px}
 .bo-list[data-p='1'] .bo-rowbtn{grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:'p title num' 'p stats stats' 'p sub sub' 'p track track'}
 .bo-list[data-p='1'][data-cols='plain'] .bo-rowbtn{grid-template-areas:'p title num' 'p sub sub' 'p track track'}
-.bo-frow[data-p]{grid-template-columns:40px minmax(0,1fr) auto}
-.bo-frow .bo-thumb{grid-area:auto;width:40px;height:60px;margin:0;align-self:center}
 .bo-ftop{display:flex;gap:14px;align-items:flex-start}
 .bo-ftop .bo-poster{width:104px;height:156px;border-radius:10px;background-color:var(--card)}
 .bo-neg{color:var(--bad)}
@@ -224,11 +222,15 @@ button.bo-hl{cursor:pointer}
 .bo-sortb{border:0;background:none;font-family:inherit;height:36px;padding:0 10px;border-radius:999px;color:var(--mut);font-size:13px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;cursor:pointer}
 .bo-sortb[aria-pressed='true']{background-color:var(--chip);color:var(--ink);font-weight:500;box-shadow:var(--sh)}
 .bo-sortb .bo-ic svg{width:13px;height:13px}
-.bo-found{display:flex;flex-direction:column;gap:8px;min-height:160px}
-.bo-frow{border:0;margin:0;font-family:inherit;color:var(--ink);text-align:left;cursor:pointer;width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;min-height:64px;box-sizing:border-box;padding:10px 16px;border-radius:18px;background-color:var(--chip);box-shadow:var(--sh)}
-.bo-frow .bo-t,.bo-frow .bo-num{grid-area:auto}
-.bo-frow .bo-t{display:block}
-.bo-frow small{display:block;font-size:12px;color:var(--mut);margin-top:2px;overflow-wrap:anywhere}
+.bo-found{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;align-content:start;min-height:160px}
+.bo-found>p{grid-column:1 / -1;margin:0}
+.bo-frow{border:0;margin:0;padding:0;background:none;font-family:inherit;color:var(--ink);text-align:left;cursor:pointer;display:flex;flex-direction:column;min-width:0;border-radius:12px}
+.bo-frow .bo-thumb{grid-area:auto;align-self:stretch;width:100%;height:auto;aspect-ratio:2 / 3;margin:0 0 8px;border-radius:12px}
+.bo-frow .bo-nop{display:flex;align-items:flex-end;box-sizing:border-box;padding:10px;overflow:hidden;font-family:var(--display,inherit);font-size:14px;font-weight:500;letter-spacing:-0.02em;line-height:1.1;color:var(--mut);overflow-wrap:anywhere}
+.bo-frow .bo-t{grid-area:auto;font-size:13px;font-weight:500;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bo-frow .bo-num{grid-area:auto;font-size:12px;color:var(--mut);margin-top:2px;text-align:left}
+@container (min-width:520px){.bo-found{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 12px}}
+@container (min-width:760px){.bo-found{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 16px}.bo-frow .bo-thumb{border-radius:14px}}
 .bo-film{display:flex;flex-direction:column;gap:20px}
 .bo-back{align-self:flex-start;border:0;background:none;padding:0 8px 0 0;margin:0;font-family:inherit;font-size:13px;color:var(--mut);min-height:44px;cursor:pointer;border-radius:8px}
 .bo-fhead{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
@@ -375,7 +377,7 @@ button.bo-nrow{cursor:pointer}
 .bo-quad[data-n='7']>div:last-child{grid-column:span 2}
 .bo-quad>div:last-child:nth-child(odd){grid-column:auto}
 }
-@media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-frow:hover,.bo-catrow:hover{background-color:var(--color-bg)}.bo-tg:hover{color:var(--ink)}.bo-round:hover:not(:disabled),.bo-pillbtn:hover{background-color:var(--color-bg)}}
+@media (hover:hover) and (pointer:fine){.bo-rowbtn:hover,.bo-catrow:hover{background-color:var(--color-bg)}.bo-frow .bo-thumb{transition:transform 180ms var(--ease)}.bo-frow:hover .bo-thumb{transform:translateY(-2px)}.bo-tg:hover{color:var(--ink)}.bo-round:hover:not(:disabled),.bo-pillbtn:hover{background-color:var(--color-bg)}}
 @media (prefers-reduced-motion:no-preference){
 .bo-view,.bo-tg,.bo-hl,.bo-pillbtn,.bo-round,.bo-sortb{transition:transform 140ms var(--ease)}
 .bo-view:active,.bo-tg:active,button.bo-hl:active,.bo-pillbtn:active,.bo-round:active,.bo-sortb:active{transform:scale(0.97)}
@@ -738,11 +740,9 @@ document.querySelectorAll('#bo-fmore').forEach(function(b){b.hidden=all||list.le
 if(dash.data('films').status==='error'){box.replaceChildren(el('p','bo-note','Não foi possível carregar os filmes. Atualiza a página para tentar outra vez.'));return;}
 if(!list.length){box.replaceChildren(el('p','bo-cap',dash.data('films').status==='ok'?'Nenhum filme encontrado. Experimenta o título original ou só uma palavra.':''));return;}
 var out=[el('p','bo-cap',(list.length===1?'1 filme':list.length.toLocaleString('pt-PT')+' filmes')+' · espectadores em Portugal desde a estreia')];
-var fp=shown.some(function(o){return tm[o.id]&&tm[o.id].p;});
-shown.forEach(function(o){var nm=ttl(o),b=el('button','bo-frow'),w=el('span'),alt=(tm[o.id]&&tm[o.id].pt)||(names[o.id]||[]).filter(function(t){return t!==nm;})[0];b.type='button';b.setAttribute('aria-label','Abrir a página de '+nm);
-if(fp){b.setAttribute('data-p','1');b.append(poster(o.id,'w92','bo-thumb')||el('span','bo-thumb'));}
-w.append(el('span','bo-t',nm));if(alt)w.append(el('small',null,alt));b.append(w);
-var x=n(o.pt_espectadores);b.append(x===null?el('span'):mark(el('span','bo-num',show('admissions',x,'PT',false)),'totais','pt_espectadores',o.id));
+shown.forEach(function(o){var nm=ttl(o),b=el('button','bo-frow'),ps=poster(o.id,'w342','bo-thumb');b.type='button';b.setAttribute('aria-label','Abrir a página de '+nm);
+if(!ps){ps=el('span','bo-thumb bo-nop',nm);ps.setAttribute('aria-hidden','true');}b.append(ps,el('span','bo-t',nm));
+var x=n(o.pt_espectadores);b.append(x===null?el('span','bo-num',ND):mark(el('span','bo-num',show('admissions',x,'PT',false)),'totais','pt_espectadores',o.id));
 b.addEventListener('click',function(){openFilm(o.id);});out.push(b);});
 box.replaceChildren.apply(box,out);});
 
