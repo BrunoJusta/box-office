@@ -329,6 +329,26 @@ button.bo-nrow{cursor:pointer}
 .bo-drow .bo-track{grid-area:auto;grid-column:1 / -1;margin-top:4px}
 .bo-drow[data-rest] .bo-t{color:var(--mut);font-family:inherit;letter-spacing:0}
 .bo-dhead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bo-dbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.bo-dwk{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut)}
+.bo-dgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.bo-dc{display:grid;grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:'logo name pct' 'logo site pct' 'meta meta meta' 'top top top';gap:2px 12px;align-items:center;padding:16px;border-radius:22px;background-color:var(--chip);box-shadow:var(--sh)}
+.bo-dlogo{grid-area:logo;width:48px;height:48px;border-radius:14px;background-color:var(--card);display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:var(--display,inherit);font-weight:600;font-size:16px;letter-spacing:-0.02em;color:var(--mut)}
+.bo-dlogo[data-img]{background-color:#ffffff;box-shadow:inset 0 0 0 1px rgba(24,24,27,0.08)}
+.bo-dlogo img{width:30px;height:30px;object-fit:contain;display:block}
+.bo-dname{grid-area:name;align-self:end;font-size:15px;font-weight:500;line-height:1.2;min-width:0;overflow-wrap:anywhere}
+.bo-dpct{grid-area:pct;font-family:var(--display,inherit);font-size:26px;font-weight:500;letter-spacing:-0.03em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bo-dsite{grid-area:site;align-self:start;justify-self:start;font-size:12px;color:var(--mut);white-space:nowrap;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--mut) 40%,transparent);text-underline-offset:3px;padding:4px 0}
+span.bo-dsite{text-decoration:none}
+.bo-dmeta{grid-area:meta;font-size:13px;margin-top:8px}
+.bo-dmeta b{font-weight:600;font-variant-numeric:tabular-nums}
+.bo-dtop{grid-area:top;font-size:12px;color:var(--mut);min-height:1em}
+.bo-dc[data-first]{background-color:var(--lime);color:#18181b;box-shadow:none}
+.bo-dc[data-first] .bo-dlogo:not([data-img]){background-color:rgba(24,24,27,0.1);color:#18181b}
+.bo-dc[data-first] .bo-dsite,.bo-dc[data-first] .bo-dtop{color:inherit;opacity:0.75}
+.bo-drest{margin:0;font-size:12px;line-height:1.6;color:var(--mut)}
+@container (min-width:520px){.bo-dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (min-width:760px){.bo-dgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.bo-dc{grid-template-columns:48px minmax(0,1fr);grid-template-areas:'logo name' 'logo site' 'pct pct' 'meta meta' 'top top';align-content:start;padding:18px}.bo-dpct{font-size:34px;margin-top:18px}.bo-dmeta{margin-top:2px}.bo-dc[data-first]{grid-column:span 2}.bo-dc[data-first] .bo-dpct{font-size:52px}}
 .bo-dhead>div{display:flex;flex-direction:column;gap:2px;min-width:0}
 .bo-part{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:8px}
 .bo-film .bo-part+*{margin-top:-8px}
@@ -828,29 +848,36 @@ var m=el('div','bo-mark'),l=el('div','bo-markl');m.append(el('small',null,names[
 if(any)out.push(marks);
 box.replaceChildren.apply(box,out);});
 
+var DSITE={'NOS Lusomundo Audiovisuais':'cinemas.nos.pt','Cinemundo':'cinemundo.pt','Pris Audiovisuais':'pris.pt','Big Picture 2 Films':'bigpicturefilms.pt','Films4you':'films4you.pt','Alambique':'alambique.pt','Leopardo Filmes':'leopardofilmes.com','UCI':'ucicinemas.pt','Midas Filmes':'midas-filmes.pt','Outsider Films':'outsider-films.pt','Projetos Paralelos':'zeroemcomportamento.org'};
 dash.draw('dist',function(box){var films=rowsOf('films'),pt=films.filter(function(r){return r.country==='PT';}),mk=rowsOf('market').filter(function(r){return r.country==='PT';});
 var fw=pt.filter(function(r){return r.period==='fullweek'&&n(r.admissions)!==null;}),wk=pt.filter(function(r){return r.period==='week'&&n(r.admissions)!==null;});
 if(!fw.length&&!wk.length){box.replaceChildren(el('p','bo-note',dash.data('films').status==='ok'?'Ainda não há dados de Portugal para este ano.':''));return;}
 var of={};pt.forEach(function(r){if(r.distributor&&!of[r.film])of[r.film]=r.distributor;});
+function logo(name){var w=el('span','bo-dlogo'),ini=name.replace(/[^0-9A-Za-zÀ-ÿ ]/g,'').split(' ').filter(function(x){return x.length>1;}).slice(0,2).map(function(x){return x.charAt(0).toUpperCase();}).join('')||name.charAt(0).toUpperCase(),site=DSITE[name];w.setAttribute('aria-hidden','true');w.textContent=ini;
+if(site){var im=document.createElement('img');im.alt='';im.width=30;im.height=30;im.decoding='async';im.addEventListener('load',function(){if(im.naturalWidth>=32){w.textContent='';w.setAttribute('data-img','1');w.append(im);}});im.src='https://www.google.com/s2/favicons?sz=128&domain='+site;}return w;}
 function share(rows,total,restLabel){var by={},sum=0;rows.forEach(function(r){var d=r.distributor||of[r.film]||'',a=n(r.admissions);if(!d||d==='N/D')return;var o=by[d]||(by[d]={name:d,a:0,films:{},top:null});o.a+=a;sum+=a;o.films[r.film]=(o.films[r.film]||0)+a;});
 var list=Object.keys(by).map(function(k){return by[k];}).sort(function(a,b){return b.a-a.a;});if(!list.length)return null;
-total=Math.max(total||0,sum);var ol=el('ol','bo-dlist'),lead=list[0].a,shown=list.slice(0,8),others=list.slice(8),oa=0;others.forEach(function(o){oa+=o.a;});
+total=Math.max(total||0,sum);var ol=el('ol','bo-dgrid'),shown=list.slice(0,12),others=list.slice(12),oa=0,rest=[];others.forEach(function(o){oa+=o.a;});
 function p1(x){return (x/total*100).toLocaleString('pt-PT',{minimumFractionDigits:1,maximumFractionDigits:1})+NB+'%';}
-function row(name,a,sub,rest){var li=el('li','bo-drow');if(rest)li.setAttribute('data-rest','1');li.append(el('span','bo-t',name));li.append(el('span','bo-num',p1(a)));li.append(el('span','bo-sub',sub));var t=el('span','bo-track'),f=el('span','bo-fill');f.style.setProperty('--w',String(lead?Math.max(0.01,Math.min(1,a/lead)):0));t.append(f);li.append(t);return li;}
-shown.forEach(function(o){var ids=Object.keys(o.films).sort(function(a,b){return o.films[b]-o.films[a];}),tr=rows.filter(function(r){return r.film===ids[0];})[0];
-ol.append(row(o.name,o.a,show('admissions',o.a,'PT',false)+' espectadores · '+(ids.length===1?'1 filme':ids.length+' filmes')+(tr?' · mais visto: '+ttl(tr):''),false));});
-if(oa>0)ol.append(row(others.length===1?'Outra distribuidora':'Outras '+others.length+' distribuidoras',oa,show('admissions',oa,'PT',false)+' espectadores',true));
-if(total-sum>total*0.001)ol.append(row(restLabel,total-sum,show('admissions',total-sum,'PT',false)+' espectadores',true));
-return ol;}
+shown.forEach(function(o,i){var ids=Object.keys(o.films).sort(function(a,b){return o.films[b]-o.films[a];}),tr=rows.filter(function(r){return r.film===ids[0];})[0],li=el('li','bo-dc'),site=DSITE[o.name],sn,mt=el('span','bo-dmeta');if(i===0)li.setAttribute('data-first','1');
+if(site){sn=el('a','bo-dsite',site+' ↗');sn.href='https://'+site+'/';sn.target='_blank';sn.rel='noopener';sn.setAttribute('aria-label','Site da '+o.name);}else sn=el('span','bo-dsite','');
+mt.append(el('b',null,show('admissions',o.a,'PT',false)),' espectadores · '+(ids.length===1?'1 filme':ids.length+' filmes'));
+li.append(logo(o.name),el('span','bo-dname',o.name),el('span','bo-dpct',p1(o.a)),sn,mt,el('span','bo-dtop',tr?'Mais visto: '+ttl(tr):''));ol.append(li);});
+if(oa>0)rest.push((others.length===1?'Outra distribuidora':'Outras '+others.length+' distribuidoras')+': '+p1(oa));
+if(total-sum>total*0.001)rest.push(restLabel+': '+p1(total-sum));
+return [ol].concat(rest.length?[el('p','bo-drest',rest.join(' · '))]:[]);}
 var out=[],yr=null;fw.concat(wk).forEach(function(r){var s=range(r.period_label);if(!yr&&s)yr=new Date(s[1]).getUTCFullYear();});
+var vs=views().filter(function(x){return x.country==='PT'&&x.period==='week';}),dw=P().dw||'',wkd=(!!dw&&vs.length>0)||!fw.length;
 var head=el('div','bo-rechead');head.append(el('h1',null,'Distribuidoras'));head.append(el('span','bo-cap','Portugal, quota de espectadores'+(yr?' em '+yr:'')));out.push(head);
-if(fw.length){var mt=0;mk.forEach(function(r){if(r.period==='fullweek'&&n(r.admissions)!==null)mt+=n(r.admissions);});var y=share(fw,mt,'Filmes fora dos 20 primeiros de cada semana');
-if(y){var ph=el('div','bo-dhead'),pd=el('div');pd.append(el('h2','bo-h2','No ano'));pd.append(el('span','bo-cap','Soma das semanas completas'));ph.append(pd);out.push(ph);out.push(y);}}
-var vs=views().filter(function(x){return x.country==='PT'&&x.period==='week';});
-if(vs.length){var cur=vs.filter(function(x){return x.id===P().dw;})[0]||vs[0],ix=vs.indexOf(cur),rows=wk.filter(function(r){return r.view===cur.id;}),m=mk.filter(function(r){return r.view===cur.id;})[0],w=share(rows,m?n(m.admissions):0,'Filmes fora do ranking');
-var dh=el('div','bo-dhead'),tx=el('div'),nav=el('span','bo-steps');tx.append(el('h2','bo-h2','No fim de semana'));tx.append(el('span','bo-cap',cur.period_label));
-function step(ic,label,to){var b=el('button','bo-round');b.type='button';b.setAttribute('aria-label',label);b.append(icon(ic));b.disabled=!to;if(to)b.addEventListener('click',function(){dash.setParams({dw:to.id===vs[0].id?'':to.id});});return b;}
-nav.append(step('left','Fim de semana anterior',vs[ix+1]||null));nav.append(step('right','Fim de semana seguinte',ix>0?vs[ix-1]:null));dh.append(tx);dh.append(nav);out.push(dh);if(w)out.push(w);}
+var bar=el('div','bo-dbar'),tg=el('div','bo-toggle');tg.setAttribute('role','group');tg.setAttribute('aria-label','Período');
+function opt(label,on,to,off){var b=el('button','bo-tg',label);b.type='button';b.setAttribute('aria-pressed',on?'true':'false');b.disabled=!!off;b.addEventListener('click',function(){dash.setParams({dw:to});});tg.append(b);}
+opt('No ano',!wkd,'',!fw.length);opt('No fim de semana',wkd,'w',!vs.length);bar.append(tg);out.push(bar);
+if(!wkd){var mt=0;mk.forEach(function(r){if(r.period==='fullweek'&&n(r.admissions)!==null)mt+=n(r.admissions);});var y=share(fw,mt,'Filmes fora dos 20 primeiros de cada semana');
+if(y)out=out.concat(y);out.push(el('p','bo-cap','No ano: soma das semanas completas.'));}
+else{var cur=vs.filter(function(x){return x.id===dw;})[0]||vs[0],ix=vs.indexOf(cur),rows=wk.filter(function(r){return r.view===cur.id;}),m=mk.filter(function(r){return r.view===cur.id;})[0],w=share(rows,m?n(m.admissions):0,'Filmes fora do ranking');
+var dwk=el('div','bo-dwk'),nav=el('span','bo-steps');dwk.append(el('span',null,cur.period_label));
+function step(ic,label,to){var b=el('button','bo-round');b.type='button';b.setAttribute('aria-label',label);b.append(icon(ic));b.disabled=!to;if(to)b.addEventListener('click',function(){dash.setParams({dw:to.id===vs[0].id?'w':to.id});});return b;}
+nav.append(step('left','Fim de semana anterior',vs[ix+1]||null));nav.append(step('right','Fim de semana seguinte',ix>0?vs[ix-1]:null));dwk.append(nav);bar.append(dwk);if(w)out=out.concat(w);}
 box.replaceChildren.apply(box,out);});
 
 function natList(list,max,first){var any=list.filter(function(o){return o.f&&TM()[o.f]&&TM()[o.f].p;}).length*2>=list.length,ol=el('ol','bo-dlist');
