@@ -255,6 +255,18 @@ button.bo-hl{cursor:pointer}
 .bo-sortb{border:0;background:none;font-family:inherit;height:36px;padding:0 10px;border-radius:999px;color:var(--mut);font-size:13px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;cursor:pointer}
 .bo-sortb[aria-pressed='true']{background-color:var(--chip);color:var(--ink);font-weight:500;box-shadow:var(--sh)}
 .bo-sortb .bo-ic svg{width:13px;height:13px}
+.bo-fctl{display:flex;flex-wrap:wrap;gap:8px}
+.bo-dd{border:0;margin:0;font-family:inherit;font-size:13px;color:var(--ink);display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 12px 0 14px;border-radius:999px;background-color:var(--chip);box-shadow:var(--sh);cursor:pointer;min-width:0;max-width:100%}
+.bo-dd>.bo-ic{color:var(--mut)}
+.bo-dd>.bo-ic svg{width:16px;height:16px}
+.bo-dd>.bo-ic:last-child svg{width:14px;height:14px}
+.bo-ddl{color:var(--mut)}
+.bo-ddv{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bo-ddm .bo-mitem{display:flex;align-items:center;gap:10px}
+.bo-ddm .bo-mitem .bo-ic{color:var(--mut)}
+.bo-ddm .bo-mitem[aria-checked='true']{background-color:var(--card);font-weight:500}
+.bo-ddm .bo-mitem[aria-checked='true'] .bo-ic{color:var(--ink)}
+.bo-ddt{font-size:12px;color:var(--mut);padding:2px 12px 6px}
 .bo-found{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px;align-content:start;min-height:160px}
 .bo-found>p{grid-column:1 / -1;margin:0}
 .bo-frow{border:0;margin:0;padding:0;background:none;font-family:inherit;color:var(--ink);text-align:left;cursor:pointer;display:flex;flex-direction:column;min-width:0;border-radius:12px}
@@ -503,6 +515,7 @@ button.bo-nrow{cursor:pointer}
 
 <section class='bo-section' id='sec-films' hidden>
 <h1 class='bo-sr'>Filmes</h1>
+<div class='bo-fctl' data-draw='fctl' data-source='totais'></div>
 <div class='bo-found' data-draw='found' data-source='totais' aria-live='polite'></div>
 <button type='button' class='bo-pillbtn' id='bo-fmore' hidden>Mostrar todos os filmes</button>
 </section>
@@ -568,7 +581,7 @@ if(mq&&mq.addEventListener)mq.addEventListener('change',function(e){var s=null;t
 <script>
 /* Camada de dados: le os ficheiros CSV da mesma pasta (films.csv e market.csv para o ano mais recente, films-AAAA.csv e market-AAAA.csv para os anteriores, conforme years.json) e guarda os filtros no endereco. */
 (function(){
-var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',film:'',fall:false,ano:'',dw:'',hm:'',hy:''};
+var DEFAULTS={view:'',q:'',metric:'admissions',sort:'rank',all:false,scope:'period',page:'rank',film:'',fall:false,ano:'',dw:'',hm:'',hy:'',fs:'',fy:''};
 var DATA={films:{status:'loading',data:[]},market:{status:'loading',data:[]},tmdb:{status:'loading',data:{}}};
 var CALC={},DRAW={},ON=[],PARAMS={};
 function readUrl(){var u=new URLSearchParams(location.search),o={};Object.keys(DEFAULTS).forEach(function(k){o[k]=u.has(k)?(typeof DEFAULTS[k]==='boolean'?u.get(k)==='1':u.get(k)):DEFAULTS[k];});return o;}
@@ -639,7 +652,8 @@ v.filmes+=1;if(r.gross!==null&&r.gross!==undefined&&r.gross!=='')v.com_receita+=
 return out;}});
 dash.calc('totais',{inputs:['films'],title:'Totais por filme',description:'O maior valor acumulado de cada filme em Portugal, nos EUA e no mundo.',fn:function(films){
 var m={},out=[];function num(x){return (x===null||x===undefined||x==='')?null:+x;}function up(o,k,x){if(x!==null&&(o[k]===null||x>o[k]))o[k]=x;}
-(films||[]).forEach(function(r){if(r.period==='month')return;var o=m[r.film];if(!o){o=m[r.film]={id:r.film,title:r.title,pt_espectadores:null,pt_receita:null,eua_receita:null,mundo_receita:null};out.push(o);}
+(films||[]).forEach(function(r){if(r.period==='month')return;var o=m[r.film];if(!o){o=m[r.film]={id:r.film,title:r.title,pt_espectadores:null,pt_receita:null,eua_receita:null,mundo_receita:null,estreia:''};out.push(o);}
+if(r.release&&(!o.estreia||String(r.release)<o.estreia))o.estreia=String(r.release);
 var wk=r.period==='week'||r.period==='fullweek',g=num(wk?r.cum_gross:r.gross),a=num(wk?r.cum_admissions:r.admissions);
 if(r.country==='PT'){up(o,'pt_espectadores',a);up(o,'pt_receita',g);}else if(r.country==='US'){up(o,'eua_receita',g);}else if(r.country==='WW'){up(o,'mundo_receita',g);}});
 return out;}});
@@ -808,19 +822,39 @@ var track=el('span','bo-track'),fill=el('span',x.rank===1?'bo-fill bo-first':'bo
 b.addEventListener('click',function(){openFilm(r.film);});li.append(b);return li;});
 ol.replaceChildren.apply(ol,items);});
 
+var FSORT={'':['Espectadores em Portugal','pt_espectadores','admissions','PT','espectadores em Portugal desde a estreia'],ptg:['Receita em Portugal','pt_receita','gross','PT','receita em Portugal desde a estreia'],us:['Receita nos EUA','eua_receita','gross','US','receita nos EUA'],ww:['Receita mundial','mundo_receita','gross','WW','receita mundial'],'new':['Estreia mais recente','estreia','','','data de estreia em Portugal'],az:['A a Z','pt_espectadores','admissions','PT','espectadores em Portugal desde a estreia']};
+function fsort(){var k=P().fs||'';return FSORT[k]?k:'';}
+function fyears(){var c={},ys;rowsOf('totais').forEach(function(o){var y=String(o.estreia||'').slice(0,4);if(y)c[y]=(c[y]||0)+1;});ys=Object.keys(c).filter(function(y){return c[y]>=10;}).sort().reverse();var min=ys.length?ys[ys.length-1]:'',old=!!min&&Object.keys(c).some(function(y){return y<min;});return {ys:ys,min:min,old:old};}
+function fyear(){var y=String(P().fy||''),f=fyears();return (y==='old'&&f.old)||f.ys.indexOf(y)>=0?y:'';}
+var FICON={'':'users',ptg:'banknote',us:'banknote',ww:'banknote','new':'film',az:'sort'};
+dash.draw('fctl',function(box){if(!rowsOf('totais').length){box.replaceChildren();return;}
+function dd(id,ic,label,title,items){var cur=items.filter(function(it){return it[1];})[0]||items[0],b=el('button','bo-dd'),m=el('div','bo-cal bo-menu bo-ddm');b.type='button';b.setAttribute('popovertarget','bo-dd-'+id);b.setAttribute('aria-label',title+': '+cur[0]);
+b.append(icon(ic));if(label)b.append(el('span','bo-ddl',label));b.append(el('span','bo-ddv',cur[0]),icon('chev'));
+m.id='bo-dd-'+id;m.setAttribute('popover','');m.setAttribute('role','menu');m.setAttribute('aria-label',title);m.append(el('div','bo-ddt',title));
+items.forEach(function(it){var o=el('button','bo-mitem');o.type='button';o.setAttribute('role','menuitemradio');o.setAttribute('aria-checked',it[1]?'true':'false');o.append(icon(it[3]||ic),el('span',null,it[0]));o.addEventListener('click',function(){if(m.hidePopover)m.hidePopover();it[2]();});m.append(o);});
+m.addEventListener('toggle',function(ev){if(ev.newState!=='open')return;var r=b.getBoundingClientRect();m.style.inset=window.innerWidth>=700?(Math.round(r.bottom)+8)+'px auto auto '+Math.max(12,Math.round(r.left))+'px':'';});
+return [b,m];}
+var cs=fsort(),cy=fyear(),f=fyears(),out=[];
+out=out.concat(dd('fs','sort','','Ordenar por',Object.keys(FSORT).map(function(k){return [FSORT[k][0],k===cs,function(){dash.setParams({fs:k,fall:false});},FICON[k]];})));
+if(f.ys.length){var ys=[['Todos os anos',cy==='',function(){dash.setParams({fy:'',fall:false});}]];f.ys.forEach(function(y){ys.push([y,cy===y,function(){dash.setParams({fy:y,fall:false});}]);});if(f.old)ys.push(['Antes de '+f.min,cy==='old',function(){dash.setParams({fy:'old',fall:false});}]);out=out.concat(dd('fy','year','Estreia','Ano de estreia',ys));}
+var yrs=dash.years?dash.years():[],ycur=String(P().ano||yrs[0]||'');
+if(yrs.length>1)out=out.concat(dd('ano','month','Dados de','Ano dos dados',yrs.map(function(y){return [String(y),String(y)===ycur,function(){dash.setParams({ano:String(y)===String(yrs[0])?'':String(y),view:'',fy:'',fall:false});}];})));
+box.replaceChildren.apply(box,out);});
 dash.draw('found',function(box){var q=query(),names={};
 var tm=TM();rowsOf('films').forEach(function(r){var a=names[r.film]||(names[r.film]=[]),t0=tm[r.film]||{};[t0.t,t0.pt,r.title,r.alt].forEach(function(t){if(t&&a.indexOf(t)<0)a.push(t);});});
 function z(x){x=n(x);return x===null?-1:x;}
-var list=rowsOf('totais').filter(function(o){return !q||(names[o.id]||[]).some(function(t){return norm(t).indexOf(q)>=0;});});
-list.sort(function(a,b){return (z(b.pt_espectadores)-z(a.pt_espectadores))||(z(b.mundo_receita)-z(a.mundo_receita))||(z(b.eua_receita)-z(a.eua_receita));});
+var cs=fsort(),S=FSORT[cs],cy=fyear(),fmin=fyears().min;
+var list=rowsOf('totais').filter(function(o){if(q&&!(names[o.id]||[]).some(function(t){return norm(t).indexOf(q)>=0;}))return false;if(!cy)return true;var y=String(o.estreia||'').slice(0,4);return !!y&&(cy==='old'?y<fmin:y===cy);});
+function base(a,b){return (z(b.pt_espectadores)-z(a.pt_espectadores))||(z(b.mundo_receita)-z(a.mundo_receita))||(z(b.eua_receita)-z(a.eua_receita));}
+list.sort(cs==='az'?function(a,b){return ttl(a).localeCompare(ttl(b),'pt',{sensitivity:'base',numeric:true});}:cs==='new'?function(a,b){var x=a.estreia||'',y=b.estreia||'';return (x===y?0:(x>y?-1:1))||base(a,b);}:function(a,b){return (z(b[S[1]])-z(a[S[1]]))||base(a,b);});
 var all=!!P().fall||!!q,shown=all?list:list.slice(0,60);
 document.querySelectorAll('#bo-fmore').forEach(function(b){b.hidden=all||list.length<=60;});
 if(dash.data('films').status==='error'){box.replaceChildren(el('p','bo-note','Não foi possível carregar os filmes. Atualiza a página para tentar outra vez.'));return;}
-if(!list.length){box.replaceChildren(el('p','bo-cap',dash.data('films').status==='ok'?'Nenhum filme encontrado. Experimenta o título original ou só uma palavra.':''));return;}
-var out=[el('p','bo-cap',(list.length===1?'1 filme':list.length.toLocaleString('pt-PT')+' filmes')+' · espectadores em Portugal desde a estreia')];
+if(!list.length){box.replaceChildren(el('p','bo-cap',dash.data('films').status!=='ok'?'':(cy&&q?'Nenhum filme encontrado com este ano de estreia. Experimenta escolher Todos.':'Nenhum filme encontrado. Experimenta o título original ou só uma palavra.')));return;}
+var out=[el('p','bo-cap',(list.length===1?'1 filme':list.length.toLocaleString('pt-PT')+' filmes')+' · '+S[4])];
 shown.forEach(function(o){var nm=ttl(o),b=el('button','bo-frow'),ps=poster(o.id,'w342','bo-thumb');b.type='button';b.setAttribute('aria-label','Abrir a página de '+nm);
 if(!ps){ps=el('span','bo-thumb bo-nop',nm);ps.setAttribute('aria-hidden','true');}b.append(ps,el('span','bo-t',nm));
-var x=n(o.pt_espectadores);b.append(x===null?el('span','bo-num',ND):mark(el('span','bo-num',show('admissions',x,'PT',false)),'totais','pt_espectadores',o.id));
+if(cs==='new'){b.append(el('span','bo-num',dmy(o.estreia)||ND));}else{var x=n(o[S[1]]);b.append(x===null?el('span','bo-num',ND):mark(el('span','bo-num',show(S[2],x,S[3],false)),'totais',S[1],o.id));}
 b.addEventListener('click',function(){openFilm(o.id);});out.push(b);});
 box.replaceChildren.apply(box,out);});
 
