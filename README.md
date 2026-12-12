@@ -37,7 +37,7 @@ CSV separado por ponto e vírgula, com cabeçalho, sem aspas, em UTF-8.
 ## Endereços diretos
 
 Os filtros ficam no endereço, por isso podes partilhar uma vista ou uma pesquisa:
-`?view=us-year-2026-ate-6-dez`, `?q=aranha`, `?metric=gross`, `?page=films`, `?scope=cum`.
+`?view=us-year-2026-ate-6-dez`, `?q=aranha`, `?sort=gross`, `?page=films`, `?scope=cum`.
 
 ## Local
 

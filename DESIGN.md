@@ -68,6 +68,7 @@ Regra geral: a estrutura fica quieta (fundos, botões, bordas e navegação em n
 - O ícone toma a cor do texto a que pertence, normalmente `--mut`. Nunca tem cor própria.
 - Sem emoji na interface.
 - Significados fixos: `users` = espectadores, `banknote` = receita, `year` = ano ou data, `film` = filme ou estreia, `sort` = ordenação.
+- Um número de espectadores leva sempre o ícone `users` antes. Um valor em dinheiro não leva ícone, porque o símbolo da moeda já diz o que é. O `banknote` fica para opções de menu.
 
 ## 6. Filtros e ordenação (regra)
 
@@ -92,8 +93,7 @@ Ficam fora desta regra a navegação entre páginas (Ranking, Filmes, Mais), a p
 
 Estes controlos são anteriores à regra e ainda usam botões em fila ou seletores:
 
-- Ranking: ordenação da lista (`.bo-sort`).
-- Ranking: país, período, medida e ano na barra do topo.
+- Ranking: país, período e ano na barra do topo.
 - Distribuidoras: "No ano" e "No fim de semana".
 - Desde 2004: medida do gráfico (Espectadores, Receita, Preço médio, Quota nacional).
 
@@ -105,7 +105,7 @@ Etiqueta pequena, número grande, uma linha de contexto. É só números e texto
 
 ### Linha do ranking (`.bo-rowbtn`)
 
-Posição, cartaz pequeno, título, número e variação. Toda a linha abre a página do filme.
+Posição, cartaz pequeno, título, variação e os dois números: espectadores em destaque, com o ícone `users`, e a receita por baixo, em `--mut`. Toda a linha abre a página do filme.
 
 ### Cartaz na galeria (`.bo-frow`)
 
@@ -152,6 +152,7 @@ Linha fina, marca à esquerda, "Sobre os dados" à direita, e uma linha pequena 
 
 ## 10. Números e datas
 
+- Espectadores e receita mostram-se juntos, nunca em vistas alternadas. Os espectadores são o número principal e a receita o secundário. Onde só há receita, ela é o número principal.
 - Formato `pt-PT`: vírgula decimal e espaço nos milhares.
 - Abreviaturas: "mil", "M" e "mM".
 - Percentagens com espaço antes do sinal: "33,7 %".
