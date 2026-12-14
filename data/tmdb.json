@@ -38,6 +38,19 @@
 "t": "200% Wolf",
 "y": "2024"
 },
+"2001-a-space-odyssey": {
+"d": "2026-12-14",
+"i": "tt0062622",
+"id": 62,
+"n": 13269,
+"p": "/pVCmLuATJ0lQs4Vx1zUJUN0if2A.jpg",
+"pt": "2001: Odisseia no Espaço",
+"r": 8.0,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "2001: A Space Odyssey",
+"y": "1968"
+},
 "2001-uma-odisseia-no-espaco": {
 "c": [
 {
@@ -3794,6 +3807,19 @@
 "s": "review",
 "v": 2
 },
+"dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb": {
+"c": [
+{
+"id": 935,
+"o": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+"t": "Dr. Estranhoamor",
+"y": "1964"
+}
+],
+"d": "2026-12-14",
+"s": "review",
+"v": 2
+},
 "dracula": {
 "d": "2026-12-09",
 "i": "tt31434030",
@@ -3909,6 +3935,32 @@
 "s": "ok",
 "t": "Duas Vezes João Liberada",
 "y": "2026"
+},
+"dune": {
+"d": "2026-12-14",
+"i": "tt1160419",
+"id": 438631,
+"n": 16240,
+"p": "/obhGsx4PE9OzsVGtIfoLAIIWGNb.jpg",
+"pt": "Dune - Duna",
+"r": 7.8,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "Dune",
+"y": "2021"
+},
+"dune-part-two": {
+"d": "2026-12-14",
+"i": "tt15239678",
+"id": 693134,
+"n": 9249,
+"p": "/8LJJjLjAzAwXS40S5mx79PJ2jSs.jpg",
+"pt": "Dune - Duna: Parte Dois",
+"r": 8.1,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "Dune: Part Two",
+"y": "2024"
 },
 "dust-bunny": {
 "d": "2026-12-09",
@@ -5880,6 +5932,19 @@
 "rd": "2026-12-11",
 "s": "ok",
 "t": "Influenced",
+"y": "2026"
+},
+"ink": {
+"d": "2026-12-14",
+"i": "tt37967547",
+"id": 1532610,
+"n": 9,
+"p": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+"pt": "INK",
+"r": 6.9,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "INK",
 "y": "2026"
 },
 "insidious-out-of-the-further": {
@@ -8380,6 +8445,19 @@
 "s": "none",
 "v": 2
 },
+"o-canto-das-florestas": {
+"c": [
+{
+"id": 1309373,
+"o": "Le Chant des forêts",
+"t": "Le Chant des forêts",
+"y": "2025"
+}
+],
+"d": "2026-12-14",
+"s": "review",
+"v": 2
+},
 "o-caso-dos-estrangeiros": {
 "d": "2026-12-09",
 "i": "tt21272942",
@@ -9863,6 +9941,19 @@
 "t": "Podia Ter Esperado por Agosto",
 "y": "2024"
 },
+"polo-norte-a-descoberta-do-natal": {
+"d": "2026-12-14",
+"i": "tt35485979",
+"id": 1455670,
+"n": 1,
+"p": "/uL67I1J5NxxXzQqLWLBfTHOfhL4.jpg",
+"pt": "Pólo Norte - A Descoberta do Natal",
+"r": 6.0,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "Reisen mot Nord",
+"y": "2025"
+},
 "pompei-below-the-clouds": {
 "d": "2026-12-09",
 "i": "tt36874833",
@@ -10628,6 +10719,19 @@
 "s": "ok",
 "t": "Romería",
 "y": "2025"
+},
+"rose": {
+"d": "2026-12-14",
+"i": "tt25399154",
+"id": 1176962,
+"n": 78,
+"p": "/flnb7COkqD4dZNZiCacNkai22vz.jpg",
+"pt": "Rose",
+"r": 7.7,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "Rose",
+"y": "2026"
 },
 "rose-of-nevada": {
 "d": "2026-12-09",
@@ -11676,6 +11780,19 @@
 "t": "Tekkonkinkreet",
 "y": "2006"
 },
+"tender-loving-care": {
+"d": "2026-12-14",
+"i": "tt35638092",
+"id": 1370191,
+"n": 2,
+"p": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+"pt": "Tender Loving Care",
+"r": 6.0,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "Tender Loving Care",
+"y": "2026"
+},
 "teresa-a-madre-de-calcuta": {
 "c": [
 {
@@ -11968,6 +12085,19 @@
 "t": "The Death of Robin Hood",
 "y": "2026"
 },
+"the-debut": {
+"d": "2026-12-14",
+"i": "tt34718200",
+"id": 1391239,
+"n": 10,
+"p": "/kOrkuio6VQZdAuvRnMv4vOAz4RG.jpg",
+"pt": "The Debut",
+"r": 6.0,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "The Debut",
+"y": "2026"
+},
 "the-deputy": {
 "d": "2026-12-09",
 "i": "tt29494959",
@@ -12213,6 +12343,19 @@
 "s": "ok",
 "t": "The Hole",
 "y": "2026"
+},
+"the-holiday": {
+"d": "2026-12-14",
+"i": "tt0457939",
+"id": 1581,
+"n": 5927,
+"p": "/4TvrnjDdIACRp9Jy4KWO3VxrUrg.jpg",
+"pt": "O Amor Não Tira Férias",
+"r": 7.1,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "The Holiday",
+"y": "2006"
 },
 "the-housemaid": {
 "d": "2026-12-09",
@@ -13516,6 +13659,12 @@
 "t": "Todo lo que nunca fuimos",
 "y": "2026"
 },
+"tudo-pelo-prazer": {
+"c": [],
+"d": "2026-12-14",
+"s": "none",
+"v": 2
+},
 "tuner": {
 "d": "2026-12-09",
 "i": "tt33296751",
@@ -14490,6 +14639,19 @@
 "s": "ok",
 "t": "Yunan",
 "y": "2025"
+},
+"zero-a-d-the-birth-of-christ": {
+"d": "2026-12-14",
+"i": "tt34491649",
+"id": 1408207,
+"n": 10,
+"p": "/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+"pt": "Zero A.D.: The Birth of Christ",
+"r": 7.6,
+"rd": "2026-12-14",
+"s": "ok",
+"t": "Zero A.D.: The Birth of Christ",
+"y": "2026"
 },
 "zombie-land-saga-yumeginga-paradise": {
 "d": "2026-12-09",

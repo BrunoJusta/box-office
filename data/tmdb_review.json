@@ -950,9 +950,10 @@
  {
   "film": "minotaur",
   "titulos": [
-   "Minotaur"
+   "Minotaur",
+   "Minotauro"
   ],
-  "ano": null,
+  "ano": 2026,
   "candidatos": [
    {
     "id": 18870,
@@ -1277,21 +1278,6 @@
     "o": "Private Life",
     "t": "Vida Privada",
     "y": "2018"
-   }
-  ]
- },
- {
-  "film": "2001-uma-odisseia-no-espaco",
-  "titulos": [
-   "2001: Uma Odisseia no Espaço"
-  ],
-  "ano": 1968,
-  "candidatos": [
-   {
-    "id": 62,
-    "o": "2001: A Space Odyssey",
-    "t": "2001: Odisseia no Espaço",
-    "y": "1968"
    }
   ]
  },
@@ -3431,6 +3417,37 @@
     "o": "Barry Lyndon",
     "t": "Barry Lyndon",
     "y": "1975"
+   }
+  ]
+ },
+ {
+  "film": "o-canto-das-florestas",
+  "titulos": [
+   "O Canto das Florestas"
+  ],
+  "ano": 2026,
+  "candidatos": [
+   {
+    "id": 1309373,
+    "t": "Le Chant des forêts",
+    "o": "Le Chant des forêts",
+    "y": "2025"
+   }
+  ]
+ },
+ {
+  "film": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb",
+  "titulos": [
+   "Dr. Strangelove Or: How I Learned To Stop Worrying And Love The Bomb",
+   "Dr. Estranhoamor"
+  ],
+  "ano": 1974,
+  "candidatos": [
+   {
+    "id": 935,
+    "t": "Dr. Estranhoamor",
+    "o": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "y": "1964"
    }
   ]
  }

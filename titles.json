@@ -18,10 +18,10 @@
   "title": "200% Lobo"
  },
  "2001-uma-odisseia-no-espaco": {
-  "auto": "pt",
-  "film": "2001-uma-odisseia-no-espaco",
+  "auto": "original",
+  "film": "2001-a-space-odyssey",
   "pt": "2001: Uma Odisseia no Espaço",
-  "title": "2001: Uma Odisseia no Espaço"
+  "title": "2001: A Space Odyssey"
  },
  "28-anos-depois-o-templo-dos-ossos": {
   "auto": "pt",
@@ -259,6 +259,12 @@
   "pt": "A Ovelha Choné: Trapalhada na Quinta",
   "title": "A Ovelha Choné: Trapalhada na Quinta"
  },
+ "a-paixao-de-cristo": {
+  "auto": "original",
+  "film": "the-passion-of-the-christ",
+  "pt": "A Paixão de Cristo",
+  "title": "The Passion of the Christ"
+ },
  "a-pequena-amelie": {
   "auto": "pt",
   "film": "a-pequena-amelie",
@@ -386,7 +392,7 @@
   "title": "Ainda Funciona?"
  },
  "alem-do-horizonte-a-travessia": {
-  "auto": "pt",
+  "auto": "nacional",
   "film": "alem-do-horizonte-a-travessia",
   "pt": "Além do Horizonte - A Travessia",
   "title": "Além do Horizonte - A Travessia"
@@ -1092,6 +1098,12 @@
   "pt": "Doze Homens em Fúria",
   "title": "Doze Homens em Fúria"
  },
+ "dr-estranhoamor": {
+  "auto": "original",
+  "film": "dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb",
+  "pt": "Dr. Estranhoamor",
+  "title": "Dr. Strangelove Or: How I Learned To Stop Worrying And Love The Bomb"
+ },
  "dracula": {
   "auto": "original",
   "film": "dracula",
@@ -1121,6 +1133,18 @@
   "film": "duas-vezes-joao-liberada",
   "pt": "Duas Vezes João Liberada",
   "title": "Duas Vezes João Liberada"
+ },
+ "dune": {
+  "auto": "original",
+  "film": "dune",
+  "pt": "Dune",
+  "title": "Dune"
+ },
+ "dune-duna-parte-dois": {
+  "auto": "original",
+  "film": "dune-part-two",
+  "pt": "Dune – Duna: Parte Dois",
+  "title": "Dune: Part Two"
  },
  "ebenezer-um-conto-de-natal": {
   "film": "ebenezer",
@@ -1959,6 +1983,12 @@
   "pt": "Mínimos e Monstros",
   "title": "Minions & Monsters"
  },
+ "minotauro": {
+  "auto": "original",
+  "film": "minotaur",
+  "pt": "Minotauro",
+  "title": "Minotaur"
+ },
  "miroirs-no-3": {
   "auto": "original",
   "film": "miroirs-no-3",
@@ -2214,6 +2244,12 @@
   "film": "o-canto-das-arvores-esquecidas",
   "pt": "O Canto das Árvores Esquecidas",
   "title": "O Canto das Árvores Esquecidas"
+ },
+ "o-canto-das-florestas": {
+  "auto": "pt",
+  "film": "o-canto-das-florestas",
+  "pt": "O Canto das Florestas",
+  "title": "O Canto das Florestas"
  },
  "o-caso-dos-estrangeiros": {
   "auto": "pt",
@@ -2780,6 +2816,12 @@
   "pt": "Podia Ter Esperado por Agosto",
   "title": "Podia Ter Esperado por Agosto"
  },
+ "polo-norte-a-descoberta-do-natal": {
+  "auto": "pt",
+  "film": "polo-norte-a-descoberta-do-natal",
+  "pt": "Pólo Norte - A Descoberta do Natal",
+  "title": "Pólo Norte - A Descoberta do Natal"
+ },
  "por-mais-um-dia": {
   "auto": "nacional",
   "film": "por-mais-um-dia",
@@ -3308,6 +3350,12 @@
   "film": "tudo-o-que-nunca-fomos",
   "pt": "Tudo o Que Nunca Fomos",
   "title": "Tudo o Que Nunca Fomos"
+ },
+ "tudo-pelo-prazer": {
+  "auto": "pt",
+  "film": "tudo-pelo-prazer",
+  "pt": "Tudo Pelo Prazer",
+  "title": "Tudo Pelo Prazer"
  },
  "tuner-ouvido-absoluto-mao-leve": {
   "auto": "pt",
