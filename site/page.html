@@ -11,6 +11,7 @@
 .bo-shell{display:grid;gap:20px}
 .bo-side{display:flex;flex-direction:column;gap:14px;min-width:0}
 .bo-brand{font-size:13px;font-weight:600;letter-spacing:-0.01em}
+.bo-brand,.bo-footn{display:inline-flex;align-items:center;min-height:40px;color:inherit;text-decoration:none;border-radius:8px;cursor:pointer}
 .bo-tabs{display:flex;gap:16px;align-items:baseline}
 .bo-tab{border:0;background:none;padding:4px 0;font-size:26px;font-weight:300;letter-spacing:-0.03em;cursor:pointer;color:var(--soft);min-height:44px}
 .bo-tab[aria-pressed='true']{color:var(--ink)}
@@ -469,7 +470,7 @@ span.bo-dsite{text-decoration:none}
 <div class='bo-shell'>
 <aside class='bo-side' id='filtros'>
 <div class='bo-top'>
-<div class='bo-brand'>box office</div>
+<a class='bo-brand' href='./' data-home aria-label='box office, página inicial'>box office</a>
 <div class='bo-pages' role='group' aria-label='Página'><button type='button' class='bo-tg' data-page='rank' aria-pressed='true'>Ranking</button><button type='button' class='bo-tg' data-page='films' aria-pressed='false'>Filmes</button><button type='button' class='bo-tg' id='bo-navmore' popovertarget='bo-menu' aria-pressed='false'><span>Mais</span><span class='bo-ic' data-draw='ic' data-ic='chev'></span></button></div>
 <div class='bo-cal bo-menu' id='bo-menu' popover><button type='button' class='bo-mitem' data-goto='records'>Recordes do ano</button><button type='button' class='bo-mitem' data-goto='dist'>Distribuidoras</button><button type='button' class='bo-mitem' data-goto='pt'>Cinema português</button><button type='button' class='bo-mitem' data-goto='soon'>Próximas estreias</button><button type='button' class='bo-mitem' data-goto='hist'>Desde 2004</button></div>
 <form class='bo-searchbox' id='pesquisa' role='search'>
@@ -541,7 +542,7 @@ span.bo-dsite{text-decoration:none}
 <div class='bo-scroll'><table class='bo-table' id='tabela-totais' data-source='market' data-row-key='id'><thead><tr><th data-field='period_label'>Período</th><th data-field='admissions'>Espectadores</th><th data-field='gross'>Receita</th></tr></thead><tbody data-draw='mrows'></tbody></table></div>
 </div>
 
-<footer class='bo-foot'><div class='bo-foot1'><span class='bo-footn'>box office</span><button type='button' class='bo-footb' data-about>Sobre os dados</button></div>
+<footer class='bo-foot'><div class='bo-foot1'><a class='bo-footn' href='./' data-home aria-label='box office, página inicial'>box office</a><button type='button' class='bo-footb' data-about>Sobre os dados</button></div>
 <p class='bo-foot2'><span data-draw='footupd'></span>Dados do <a href='https://www.ica-ip.pt/pt/downloads/box-office/' target='_blank' rel='noopener'>ICA</a>, <a href='https://www.the-numbers.com/' target='_blank' rel='noopener'>The Numbers</a> e <a href='https://www.themoviedb.org/' target='_blank' rel='noopener'>TMDB</a></p></footer>
 <dialog class='bo-about' id='bo-about' aria-labelledby='bo-about-t'>
 <button type='button' class='bo-round bo-x' id='bo-about-x' aria-label='Fechar'><span class='bo-ic' data-draw='ic' data-ic='x'></span></button>
@@ -682,6 +683,7 @@ document.querySelectorAll('#bo-fmore').forEach(function(b){b.addEventListener('c
 document.querySelectorAll('[data-about]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#bo-about').forEach(function(d){if(d.showModal)d.showModal();});});});
 document.querySelectorAll('#bo-about').forEach(function(d){d.addEventListener('click',function(ev){if(ev.target===d)d.close();});});
 document.querySelectorAll('#bo-about-x').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#bo-about').forEach(function(d){d.close();});});});
+document.querySelectorAll('[data-home]').forEach(function(a){a.addEventListener('click',function(ev){if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button)return;ev.preventDefault();document.querySelectorAll('#bo-q').forEach(function(i){i.value='';});dash.setParams({page:'rank',q:'',film:'',fall:false,view:'',sort:'rank',all:false,ano:'',dw:'',hm:'',hy:'',fs:'',fy:''});window.scrollTo(0,0);});});
 document.querySelectorAll('[data-goto]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#bo-q').forEach(function(i){i.value='';});document.querySelectorAll('#bo-menu').forEach(function(m){if(m.hidePopover)m.hidePopover();});dash.setParams({page:b.getAttribute('data-goto'),q:'',film:'',fall:false});window.scrollTo(0,0);});});
 document.querySelectorAll('#bo-menu').forEach(function(p){p.addEventListener('toggle',function(ev){if(ev.newState!=='open')return;var r=null;document.querySelectorAll('#bo-navmore').forEach(function(b){r=b.getBoundingClientRect();});p.style.inset=(r&&window.innerWidth>=700)?(Math.round(r.bottom)+8)+'px auto auto '+Math.max(12,Math.round(r.left))+'px':'';});});
 var timer=null;
