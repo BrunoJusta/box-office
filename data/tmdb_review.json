@@ -1024,6 +1024,39 @@
   ]
  },
  {
+  "film": "the-innocent",
+  "titulos": [
+   "The Innocent"
+  ],
+  "ano": null,
+  "candidatos": [
+   {
+    "id": 91390,
+    "t": "O Inocente",
+    "o": "The Innocent",
+    "y": "1993"
+   },
+   {
+    "id": 402838,
+    "t": "The Innocent",
+    "o": "The Innocent",
+    "y": "1994"
+   },
+   {
+    "id": 388588,
+    "t": "The Innocent",
+    "o": "The Innocent",
+    "y": "1985"
+   },
+   {
+    "id": 534635,
+    "t": "The Innocent",
+    "o": "The Innocent",
+    "y": "2001"
+   }
+  ]
+ },
+ {
   "film": "paul-mccartney-man-on-the-run",
   "titulos": [
    "Paul McCartney: Man on the Run"
@@ -3429,8 +3462,8 @@
   "candidatos": [
    {
     "id": 1309373,
-    "t": "Le Chant des forêts",
     "o": "Le Chant des forêts",
+    "t": "Le Chant des forêts",
     "y": "2025"
    }
   ]
@@ -3445,8 +3478,8 @@
   "candidatos": [
    {
     "id": 935,
-    "t": "Dr. Estranhoamor",
     "o": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "t": "Dr. Estranhoamor",
     "y": "1964"
    }
   ]
