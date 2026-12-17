@@ -3955,6 +3955,19 @@
 "t": "Dune",
 "y": "2021"
 },
+"dune-duna-parte-tres": {
+"c": [
+{
+"id": 1170608,
+"o": "Dune: Part Three",
+"t": "Duna: Parte Três",
+"y": "2026"
+}
+],
+"d": "2026-12-17",
+"s": "review",
+"v": 2
+},
 "dune-part-two": {
 "d": "2026-12-14",
 "i": "tt15239678",
@@ -14179,6 +14192,19 @@
 "s": "ok",
 "t": "Past Lives",
 "y": "2023"
+},
+"vingadores-doomsday": {
+"d": "2026-12-17",
+"i": "tt21357150",
+"id": 1003596,
+"n": 271,
+"p": "/s6orZYtTN3MUKrUUogT4vnHIWGh.jpg",
+"pt": "Vingadores: Doomsday",
+"r": 6.8,
+"rd": "2026-12-17",
+"s": "ok",
+"t": "Avengers: Doomsday",
+"y": "2026"
 },
 "vingadores-endgame": {
 "d": "2026-12-09",

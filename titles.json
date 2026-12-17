@@ -1146,6 +1146,12 @@
   "pt": "Dune – Duna: Parte Dois",
   "title": "Dune: Part Two"
  },
+ "dune-duna-parte-tres": {
+  "auto": "pt",
+  "film": "dune-duna-parte-tres",
+  "pt": "Dune - Duna: Parte Três",
+  "title": "Dune - Duna: Parte Três"
+ },
  "ebenezer-um-conto-de-natal": {
   "film": "ebenezer",
   "pt": "Ebenezer - Um Conto de Natal",
@@ -3499,6 +3505,12 @@
   "film": "vidas-passadas",
   "pt": "Vidas Passadas",
   "title": "Vidas Passadas"
+ },
+ "vingadores-doomsday": {
+  "auto": "pt",
+  "film": "vingadores-doomsday",
+  "pt": "Vingadores: Doomsday",
+  "title": "Vingadores: Doomsday"
  },
  "vingadores-endgame": {
   "auto": "pt",
