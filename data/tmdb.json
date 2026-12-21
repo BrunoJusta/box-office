@@ -1748,6 +1748,19 @@
 "t": "Avatar: Fire and Ash",
 "y": "2025"
 },
+"avengers-doomsday": {
+"d": "2026-12-21",
+"i": "tt21357150",
+"id": 1003596,
+"n": 951,
+"p": "/s6orZYtTN3MUKrUUogT4vnHIWGh.jpg",
+"pt": "Vingadores: Doomsday",
+"r": 6.7,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "Avengers: Doomsday",
+"y": "2026"
+},
 "avengers-endgame": {
 "d": "2026-12-09",
 "i": "tt4154796",
@@ -2200,6 +2213,19 @@
 "s": "ok",
 "t": "Blue Moon",
 "y": "2025"
+},
+"blue-velvet": {
+"d": "2026-12-21",
+"i": "tt0090756",
+"id": 793,
+"n": 4109,
+"p": "/1Nlq42CnLmkXzj7TN58c3VjlwLn.jpg",
+"pt": "Veludo Azul",
+"r": 7.6,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "Blue Velvet",
+"y": "1986"
 },
 "bodyhackers": {
 "c": [
@@ -2997,6 +3023,19 @@
 "rd": "2026-12-11",
 "s": "ok",
 "t": "Clika",
+"y": "2026"
+},
+"closure": {
+"d": "2026-12-21",
+"i": "",
+"id": 1788138,
+"n": 0,
+"p": "/44TthimBwmXKsddiZFA77usJsdj.jpg",
+"pt": "Closure",
+"r": 0.0,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "Closure",
 "y": "2026"
 },
 "club-kid": {
@@ -3967,6 +4006,19 @@
 "d": "2026-12-17",
 "s": "review",
 "v": 2
+},
+"dune-part-three": {
+"d": "2026-12-21",
+"i": "tt31378509",
+"id": 1170608,
+"n": 495,
+"p": "/pNnawHPcSJTqdf5d3HnEpN2q1ER.jpg",
+"pt": "Duna: Parte Três",
+"r": 7.4,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "Dune: Part Three",
+"y": "2026"
 },
 "dune-part-two": {
 "d": "2026-12-14",
@@ -5229,6 +5281,19 @@
 "d": "2026-12-09",
 "s": "review",
 "v": 2
+},
+"gradiva": {
+"d": "2026-12-21",
+"i": "tt36107185",
+"id": 1154730,
+"n": 78,
+"p": "/n6Lm6EzFSErLCyBp2RbAW1hQGkh.jpg",
+"pt": "Gradiva",
+"r": 7.2,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "La Gradiva",
+"y": "2026"
 },
 "greenland-2-migration": {
 "d": "2026-12-09",
@@ -6615,6 +6680,19 @@
 "t": "La bola negra",
 "y": "2026"
 },
+"la-gradiva": {
+"d": "2026-12-21",
+"i": "tt36107185",
+"id": 1154730,
+"n": 78,
+"p": "/n6Lm6EzFSErLCyBp2RbAW1hQGkh.jpg",
+"pt": "Gradiva",
+"r": 7.2,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "La Gradiva",
+"y": "2026"
+},
 "la-grazia": {
 "d": "2026-12-09",
 "i": "tt34886821",
@@ -6734,6 +6812,19 @@
 "pt": "Lawrence da Arábia",
 "r": 8.0,
 "rd": "2026-12-11",
+"s": "ok",
+"t": "Lawrence of Arabia",
+"y": "1962"
+},
+"lawrence-of-arabia": {
+"d": "2026-12-21",
+"i": "tt0056172",
+"id": 947,
+"n": 3735,
+"p": "/aTWL47PtzOjQw6FAdOezZALiGWw.jpg",
+"pt": "Lawrence da Arábia",
+"r": 8.0,
+"rd": "2026-12-21",
 "s": "ok",
 "t": "Lawrence of Arabia",
 "y": "1962"
@@ -11948,6 +12039,19 @@
 "t": "The Amazing Digital Circus: The Last Act",
 "y": "2026"
 },
+"the-angry-birds-movie-3": {
+"d": "2026-12-21",
+"i": "tt32557122",
+"id": 1300926,
+"n": 2,
+"p": "/2pm1kfs6lsuiKoggKD8mI09Ak51.jpg",
+"pt": "Angry Birds 3: O Filme",
+"r": 8.0,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "The Angry Birds Movie 3",
+"y": "2026"
+},
 "the-baltimorons": {
 "d": "2026-12-09",
 "i": "tt35520290",
@@ -12323,6 +12427,19 @@
 "s": "ok",
 "t": "The Gallerist",
 "y": "2026"
+},
+"the-grand-budapest-hotel": {
+"d": "2026-12-21",
+"i": "tt2278388",
+"id": 120467,
+"n": 16928,
+"p": "/1ZptMBuzggnTqUVx9QTIKiY0Pn0.jpg",
+"pt": "Grand Budapest Hotel",
+"r": 8.0,
+"rd": "2026-12-21",
+"s": "ok",
+"t": "The Grand Budapest Hotel",
+"y": "2014"
 },
 "the-great-experiment": {
 "d": "2026-12-09",

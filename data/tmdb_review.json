@@ -1162,21 +1162,6 @@
   ]
  },
  {
-  "film": "dracula-a-love-tale",
-  "titulos": [
-   "Dracula: A Love Tale"
-  ],
-  "ano": 2026,
-  "candidatos": [
-   {
-    "id": 1246049,
-    "o": "Dracula",
-    "t": "Drácula: Uma História de Amor",
-    "y": "2025"
-   }
-  ]
- },
- {
   "film": "pegasus-3-3",
   "titulos": [
    "Pegasus 3 (飞驰人生3)"
@@ -3481,21 +3466,6 @@
     "o": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
     "t": "Dr. Estranhoamor",
     "y": "1964"
-   }
-  ]
- },
- {
-  "film": "dune-duna-parte-tres",
-  "titulos": [
-   "Dune - Duna: Parte Três"
-  ],
-  "ano": null,
-  "candidatos": [
-   {
-    "id": 1170608,
-    "t": "Duna: Parte Três",
-    "o": "Dune: Part Three",
-    "y": "2026"
    }
   ]
  }

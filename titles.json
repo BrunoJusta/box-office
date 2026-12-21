@@ -469,6 +469,12 @@
   "pt": "Ângelo na Floresta Mágica",
   "title": "Ângelo na Floresta Mágica"
  },
+ "angry-birds-3-o-filme": {
+  "auto": "original",
+  "film": "the-angry-birds-movie-3",
+  "pt": "Angry Birds 3: O Filme",
+  "title": "The Angry Birds Movie 3"
+ },
  "aniki-bobo": {
   "auto": "pt",
   "film": "aniki-bobo",
@@ -494,7 +500,7 @@
   "title": "Antes do Anoitecer"
  },
  "aos-nossos-amigos": {
-  "auto": "pt",
+  "auto": "nacional",
   "film": "aos-nossos-amigos",
   "pt": "Aos Nossos Amigos",
   "title": "Aos Nossos Amigos"
@@ -1147,10 +1153,10 @@
   "title": "Dune: Part Two"
  },
  "dune-duna-parte-tres": {
-  "auto": "pt",
-  "film": "dune-duna-parte-tres",
+  "auto": "original",
+  "film": "dune-part-three",
   "pt": "Dune - Duna: Parte Três",
-  "title": "Dune - Duna: Parte Três"
+  "title": "Dune: Part Three"
  },
  "ebenezer-um-conto-de-natal": {
   "film": "ebenezer",
@@ -1467,6 +1473,18 @@
   "pt": "Good Luck, Have Fun, Don't Die - Boa Sorte, Diverte-te, Não Morras",
   "title": "Good Luck, Have Fun, Don't Die - Boa Sorte, Diverte-te, Não Morras"
  },
+ "gradiva": {
+  "auto": "pt",
+  "film": "gradiva",
+  "pt": "Gradiva",
+  "title": "Gradiva"
+ },
+ "grand-budapeste-hotel": {
+  "auto": "original",
+  "film": "the-grand-budapest-hotel",
+  "pt": "Grand Budapeste Hotel",
+  "title": "The Grand Budapest Hotel"
+ },
  "greenland-um-novo-comeco": {
   "auto": "pt",
   "film": "greenland-um-novo-comeco",
@@ -1757,10 +1775,10 @@
   "title": "Laguna"
  },
  "lawrence-da-arabia": {
-  "auto": "pt",
-  "film": "lawrence-da-arabia",
+  "auto": "original",
+  "film": "lawrence-of-arabia",
   "pt": "Lawrence da Arábia",
-  "title": "Lawrence da Arábia"
+  "title": "Lawrence of Arabia"
  },
  "leibniz-cronica-de-uma-pintura-perdida": {
   "auto": "pt",
@@ -3262,6 +3280,12 @@
   "pt": "The Hunger Games: Amanhecer na Ceifa",
   "title": "The Hunger Games: Sunrise on the Reaping"
  },
+ "the-incomer-o-intruso": {
+  "auto": "original",
+  "film": "the-incomer",
+  "pt": "The Incomer - O Intruso",
+  "title": "The Incomer"
+ },
  "the-loneliest-man-in-town": {
   "auto": "pt",
   "film": "the-loneliest-man-in-town",
@@ -3453,10 +3477,10 @@
   "title": "Vamo-nos Amar"
  },
  "veludo-azul": {
-  "auto": "pt",
-  "film": "veludo-azul",
+  "auto": "original",
+  "film": "blue-velvet",
   "pt": "Veludo Azul",
-  "title": "Veludo Azul"
+  "title": "Blue Velvet"
  },
  "veredas": {
   "auto": "pt",
@@ -3507,10 +3531,10 @@
   "title": "Vidas Passadas"
  },
  "vingadores-doomsday": {
-  "auto": "pt",
-  "film": "vingadores-doomsday",
+  "auto": "original",
+  "film": "avengers-doomsday",
   "pt": "Vingadores: Doomsday",
-  "title": "Vingadores: Doomsday"
+  "title": "Avengers: Doomsday"
  },
  "vingadores-endgame": {
   "auto": "pt",
