@@ -47,10 +47,10 @@
   "title": "La bola negra"
  },
  "a-casa-encantada": {
-  "auto": "pt",
-  "film": "a-casa-encantada",
+  "auto": "original",
+  "film": "spellbound",
   "pt": "A Casa Encantada",
-  "title": "A Casa Encantada"
+  "title": "Spellbound"
  },
  "a-comedia-de-deus": {
   "auto": "pt",
@@ -794,6 +794,12 @@
   "pt": "Casa Pequena",
   "title": "Casa Pequena"
  },
+ "casablanca": {
+  "auto": "original",
+  "film": "casablanca",
+  "pt": "Casablanca",
+  "title": "Casablanca"
+ },
  "caso-137": {
   "auto": "pt",
   "film": "caso-137",
@@ -1001,6 +1007,12 @@
   "film": "de-que-casa-eres",
   "pt": "¿De qué casa eres?",
   "title": "¿De qué casa eres?"
+ },
+ "de-repente": {
+  "auto": "pt",
+  "film": "de-repente",
+  "pt": "De Repente",
+  "title": "De Repente"
  },
  "dersu-uzala": {
   "auto": "pt",
@@ -1689,6 +1701,12 @@
   "film": "jules-e-jim",
   "pt": "Jules e Jim",
   "title": "Jules e Jim"
+ },
+ "jumanji-mundo-aberto": {
+  "auto": "original",
+  "film": "jumanji-open-world",
+  "pt": "Jumanji: Mundo Aberto",
+  "title": "Jumanji: Open World"
  },
  "jungle-beat-2-viagem-ao-passado": {
   "auto": "pt",
@@ -2746,6 +2764,12 @@
   "pt": "Palestina 36",
   "title": "Palestina 36"
  },
+ "paper-tiger-negocios-de-familia": {
+  "auto": "original",
+  "film": "paper-tiger",
+  "pt": "Paper Tiger - Negócios de Família",
+  "title": "Paper Tiger"
+ },
  "paraiso": {
   "auto": "pt",
   "film": "paraiso",
@@ -3244,6 +3268,12 @@
   "film": "tafiti-e-os-seus-amigos",
   "pt": "Tafiti e os Seus Amigos",
   "title": "Tafiti e os Seus Amigos"
+ },
+ "tempo-suspenso": {
+  "auto": "pt",
+  "film": "tempo-suspenso",
+  "pt": "Tempo Suspenso",
+  "title": "Tempo Suspenso"
  },
  "teresa-a-madre-de-calcuta": {
   "auto": "pt",
