@@ -1038,26 +1038,26 @@
   "candidatos": [
    {
     "id": 91390,
-    "o": "The Innocent",
     "t": "O Inocente",
+    "o": "The Innocent",
     "y": "1993"
    },
    {
     "id": 402838,
-    "o": "The Innocent",
     "t": "The Innocent",
+    "o": "The Innocent",
     "y": "1994"
    },
    {
     "id": 388588,
-    "o": "The Innocent",
     "t": "The Innocent",
+    "o": "The Innocent",
     "y": "1985"
    },
    {
     "id": 534635,
-    "o": "The Innocent",
     "t": "The Innocent",
+    "o": "The Innocent",
     "y": "2001"
    }
   ]
@@ -1315,26 +1315,26 @@
   "candidatos": [
    {
     "id": 592983,
-    "t": "O Feitiço",
     "o": "Spellbound",
+    "t": "O Feitiço",
     "y": "2024"
    },
    {
     "id": 4174,
-    "t": "A Casa Encantada",
     "o": "Spellbound",
+    "t": "A Casa Encantada",
     "y": "1945"
    },
    {
     "id": 16636,
-    "t": "Spellbound",
     "o": "Spellbound",
+    "t": "Spellbound",
     "y": "2002"
    },
    {
     "id": 162247,
-    "t": "Spellbound",
     "o": "Spellbound",
+    "t": "Spellbound",
     "y": "1941"
    }
   ]
@@ -3388,8 +3388,8 @@
   "candidatos": [
    {
     "id": 1309373,
-    "t": "Le Chant des forêts",
     "o": "Le Chant des forêts",
+    "t": "Le Chant des forêts",
     "y": "2025"
    }
   ]
@@ -3404,8 +3404,8 @@
   "candidatos": [
    {
     "id": 935,
-    "t": "Dr. Estranhoamor",
     "o": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+    "t": "Dr. Estranhoamor",
     "y": "1964"
    }
   ]
@@ -3419,8 +3419,8 @@
   "candidatos": [
    {
     "id": 1119625,
-    "t": "Hors du temps",
     "o": "Hors du temps",
+    "t": "Hors du temps",
     "y": "2024"
    }
   ]
@@ -3434,14 +3434,14 @@
   "candidatos": [
    {
     "id": 502615,
-    "t": "De repente",
     "o": "De repente",
+    "t": "De repente",
     "y": "2016"
    },
    {
     "id": 1788890,
-    "t": "De Repente",
     "o": "De Repente",
+    "t": "De Repente",
     "y": "2016"
    }
   ]

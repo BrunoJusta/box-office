@@ -115,8 +115,8 @@ m113;PT;month;mar 2026;5027754;759097;0;pt-month-mar-2026
 m114;PT;month;fev 2026;6023108;896610;0;pt-month-fev-2026
 m115;PT;month;jan 2026;7976650;1161376;0;pt-month-jan-2026
 m116;PT;year;1 jan a 23 dez 2026;83693210;11981625;0;pt-year-1-jan-a-23-dez-2026
-m117;US;week;25 a 27 dez 2026;271708656;22718115;1;us-week-25-a-27-dez-2026
-m118;US;week;18 a 20 dez 2026;462431541;38664845;1;us-week-18-a-20-dez-2026
+m117;US;week;25 a 27 dez 2026;271607510;22709658;1;us-week-25-a-27-dez-2026
+m118;US;week;18 a 20 dez 2026;462433949;38665046;1;us-week-18-a-20-dez-2026
 m119;US;week;11 a 13 dez 2026;66607152;5569160;1;us-week-11-a-13-dez-2026
 m120;US;week;4 a 6 dez 2026;74281980;6210868;1;us-week-4-a-6-dez-2026
 m121;US;week;27 a 29 nov 2026;142984043;11955188;1;us-week-27-a-29-nov-2026
@@ -167,7 +167,7 @@ m165;US;week;23 a 25 jan 2026;54334730;4543038;1;us-week-23-a-25-jan-2026
 m166;US;week;16 a 18 jan 2026;84581146;7072002;1;us-week-16-a-18-jan-2026
 m167;US;week;9 a 11 jan 2026;95809241;8010806;1;us-week-9-a-11-jan-2026
 m168;US;week;2 a 4 jan 2026;132309314;11062652;1;us-week-2-a-4-jan-2026
-m169;US;fullweek;18 a 24 dez 2026;675939291;56516663;1;us-fullweek-18-a-24-dez-2026
+m169;US;fullweek;18 a 24 dez 2026;677284910;56629173;1;us-fullweek-18-a-24-dez-2026
 m170;US;fullweek;11 a 17 dez 2026;92547116;7738053;1;us-fullweek-11-a-17-dez-2026
 m171;US;fullweek;4 a 10 dez 2026;101743674;8506996;1;us-fullweek-4-a-10-dez-2026
 m172;US;fullweek;27 nov a 3 dez 2026;181241045;15153934;1;us-fullweek-27-nov-a-3-dez-2026
@@ -218,7 +218,7 @@ m216;US;fullweek;23 a 29 jan 2026;71272898;5959272;1;us-fullweek-23-a-29-jan-202
 m217;US;fullweek;16 a 22 jan 2026;114776741;9596718;1;us-fullweek-16-a-22-jan-2026
 m218;US;fullweek;9 a 15 jan 2026;128038540;10705564;1;us-fullweek-9-a-15-jan-2026
 m219;US;fullweek;2 a 8 jan 2026;180233818;15069717;1;us-fullweek-2-a-8-jan-2026
-m220;US;month;dez 2026;870230081;72761713;1;us-month-dez-2026
+m220;US;month;dez 2026;871575700;72874223;1;us-month-dez-2026
 m221;US;month;nov 2026;844426908;70604257;1;us-month-nov-2026
 m222;US;month;out 2026;530954471;44394187;1;us-month-out-2026
 m223;US;month;set 2026;572300649;47851225;1;us-month-set-2026
@@ -230,4 +230,4 @@ m228;US;month;abr 2026;753342021;62988464;1;us-month-abr-2026
 m229;US;month;mar 2026;775525061;64843233;1;us-month-mar-2026
 m230;US;month;fev 2026;473827122;39617653;1;us-month-fev-2026
 m231;US;month;jan 2026;494321997;41331271;1;us-month-jan-2026
-m232;US;year;2026 até 27 dez;10164420019;849867899;1;us-year-2026-ate-27-dez
+m232;US;year;2026 até 27 dez;10165664492;849971950;1;us-year-2026-ate-27-dez
